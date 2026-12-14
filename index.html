@@ -84,7 +84,47 @@ canvas.mot{display:block;width:100%;max-width:260px;border-radius:10px;margin-bo
 .bc{width:100%;max-width:200px;display:block;border:1px solid #ccc;margin-top:6px}.tl{display:block;margin:0 auto}.sch{font-size:.84rem}.schh{display:flex;justify-content:space-between;border-bottom:2px solid #2b2415;padding-bottom:4px;margin-bottom:6px}.schg{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start}.schg>div:first-child{flex:1 1 200px}.chart{width:100%;max-width:340px;background:#fff;border:1px solid #d6c690;border-radius:6px;display:block;color:#2b2415}
 .v3c{display:flex;justify-content:center;background:radial-gradient(circle,#3a4252,#12161c);border-radius:14px;margin:6px 0}.v3c canvas{touch-action:none;border-radius:14px;max-width:100%}.v3u{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}#v3{z-index:60}#v3 .ovc{max-height:94vh}
 .rev{display:flex;gap:6px;margin:6px 0}.rv{flex:1;aspect-ratio:1;max-width:64px;border-radius:50%;border:2px solid #8a8f98;background:radial-gradient(circle at 30% 30%,#e4e7ec,#9aa0aa);color:#222;font-size:.7rem;font-weight:700}.rv.on{border-color:var(--ac);box-shadow:0 0 0 3px var(--ac2)}.slr{display:flex;align-items:center;gap:8px;font-size:.85rem;margin:4px 0}.slr input{flex:1}
-.szc{display:block;width:100%;max-width:300px;border-radius:12px;background:#222;margin:6px 0}.szb{display:flex;gap:8px;margin-top:8px}.szb button{flex:1;padding:10px;border-radius:10px;border:1px solid var(--bd);background:var(--card)}
+.szc{display:block;width:100%;max-width:300px;border-radius:12px;background:#222;margin:6px 0}.szb{display:flex;gap:8px;margin-top:8px}
+.tks{width:100%;max-width:440px;display:block;border-radius:10px;margin:6px 0}
+.tkcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:6px;margin:6px 0 10px}
+.tkcs .tkc{white-space:normal;text-align:center;border-radius:12px;padding:8px 6px;font-size:.85rem;line-height:1.2}
+.tkg{display:block}
+@media(min-width:760px){.tkg{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;align-items:start}.tkg .tks{margin-top:0}}
+.szc{margin:6px auto!important;max-width:340px!important}
+.szb button{white-space:nowrap;padding:10px 2px;font-size:.82rem;min-width:0}
+input[type=text],input:not([type]),textarea{font:inherit;padding:10px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--card);color:var(--tx);box-sizing:border-box}
+#pfn,#pfa1{display:block;width:100%;margin:4px 0 8px}
+.card .go,.card .go2{margin:4px 8px 6px 0}
+.lnav{position:sticky;top:0;z-index:20;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:6px 0 8px;margin:0 0 10px;background:var(--bg)}
+.lnb{display:flex;flex-direction:column;align-items:center;gap:2px;border:1px solid var(--bd);border-radius:12px;background:var(--card);color:var(--mu);padding:7px 2px;font-size:.72rem;min-width:0}
+.lnb b{font-size:1.2rem;line-height:1}
+.lnb.on{background:var(--ac2);color:var(--ac);border-color:var(--ac);font-weight:700}
+.lbt2{min-width:0;table-layout:fixed;width:100%;border-collapse:collapse;font-size:.85rem}
+.lbt2 th{font-size:.66rem;text-align:center;padding:6px 2px;color:var(--mu)}
+.lbt2 th:first-child{text-align:left}
+.lbt2 td{padding:2px}
+.lbt2 th:first-child,.lbn{width:94px}
+.lbn{position:sticky;left:0;background:var(--card);white-space:nowrap;padding:4px 4px 4px 0!important;z-index:1;font-size:.72rem;text-align:left;overflow:hidden;text-overflow:ellipsis}
+.lbc small{font-size:.6em;margin-left:1px}
+.lbc{width:100%;min-width:0;height:36px;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--tx);font-size:1rem;font-weight:700;padding:0}
+.lbc.em{color:var(--mu);font-weight:400}
+.lbc.ok{background:rgba(22,163,74,.2);border-color:#16a34a}
+.lbc.bad{background:rgba(220,38,38,.2);border-color:#dc2626}
+.lbc.alt{background:rgba(217,119,6,.22);border-color:#d97706}
+.tkm{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:6px 0}
+.tkm .tkc{text-align:center;white-space:normal}
+.tkc{border:1px solid var(--bd);border-radius:999px;padding:7px 12px;background:var(--card);color:var(--tx);white-space:nowrap;font-size:.9rem}
+.tkc.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.tkh{margin:6px 0 2px;font-size:1.05rem}
+.tkx{margin:8px 0;padding:10px;border-radius:10px;background:var(--ac2);color:var(--tx)}
+.tke{border-left:4px solid #d97706;padding:8px 10px;background:rgba(217,119,6,.12);border-radius:6px;margin:8px 0;color:var(--tx)}
+.tkq{margin:10px 0}
+.tko{display:block;width:100%;text-align:left;margin:6px 0;padding:10px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx)}
+.tko.bad{opacity:.45;text-decoration:line-through}
+.tkskip{margin-top:4px;border:0;background:none;color:var(--mu);text-decoration:underline;padding:6px}
+.tkfb{margin:8px 0;padding:8px 10px;border-radius:8px;background:var(--ac2);color:var(--tx)}
+.tkd{margin-top:10px}
+.szb button:disabled{opacity:.4}.szb button{flex:1;padding:10px;border-radius:10px;border:1px solid var(--bd);background:var(--card)}
 .apiw{flex-wrap:wrap}.apis{width:100%;max-width:340px;color:var(--tx)}.apit{font-size:.78rem;line-height:1.7;margin:6px 0}.apit span{margin-right:4px;white-space:nowrap}.lbr{overflow-x:auto}.apiw .rd{width:100%}
 html{font-size:calc(16px*var(--fs,1))}body{font-size:1rem}
 :root[data-cb="1"]{--ok:#0072b2;--bad:#d55e00}:root[data-cb="1"][data-theme="dark"],:root[data-cb="1"][data-skin="micro"]{--ok:#56b4e9;--bad:#e69f00}:root[data-cb="1"][data-skin="paper"]{--ok:#0072b2;--bad:#d55e00}:root[data-cb="1"][data-skin="paper"][data-theme="dark"]{--ok:#56b4e9;--bad:#e69f00}
@@ -92,14 +132,29 @@ html{font-size:calc(16px*var(--fs,1))}body{font-size:1rem}
 .drl{font-size:1.15rem;line-height:1.5}.boxes{display:flex;gap:6px;margin:8px 0}.boxes div{flex:1;text-align:center;font-size:.72rem;color:var(--mu)}.boxes b{display:block;color:var(--tx);font-size:1.1rem}.rate{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.rate button{padding:14px 6px;border-radius:12px;border:2px solid var(--bd);background:var(--card);font-size:.9rem}
 .wide{display:grid;grid-template-columns:minmax(340px,5fr) 7fr;gap:16px;align-items:start}.wl{position:sticky;top:60px;max-height:calc(100vh - 150px);overflow:auto}
 @media(min-width:1000px){main{max-width:1240px}.tabs{width:min(1240px,100%)}}
-main{padding-bottom:calc(150px + env(safe-area-inset-bottom,0px))}.nxf{position:fixed;left:12px;right:12px;bottom:calc(78px + env(safe-area-inset-bottom,0px));width:auto;margin:0;z-index:25;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+main{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}.nxf{position:fixed;left:12px;right:12px;bottom:calc(70px + env(safe-area-inset-bottom,0px));width:auto;margin:0;z-index:25;box-shadow:0 6px 18px rgba(0,0,0,.3)}
 @media(min-width:760px){main{max-width:900px}.tabs{left:50%;right:auto;width:min(900px,100%);transform:translateX(-50%);border:1px solid var(--bd);border-bottom:0;border-radius:16px 16px 0 0}.nxf{left:50%;right:auto;width:min(876px,calc(100% - 24px));transform:translateX(-50%)}.grid{grid-template-columns:repeat(3,1fr)}.agrid{grid-template-columns:repeat(4,1fr)}.ov{align-items:center}.ovc{border-radius:18px;padding-bottom:16px}.lbr .im.sq{max-width:360px}}
 .agrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.acard{border:2px solid var(--bd);border-radius:14px;padding:8px;background:var(--card);text-align:center}.acard.gpos{border-color:#7c3aed}.acard.gneg{border-color:#e0528a}.acard.lock{opacity:.55;filter:grayscale(1)}.acard .st{color:#f5b301;font-size:1.2rem;letter-spacing:2px}.acard .qm{font-size:2.5rem;color:var(--mu)}.acard .im{margin:0 auto 6px;max-width:100%}
 .wrap{overflow-x:auto}table{border-collapse:collapse;font-size:.82rem;min-width:760px;width:100%}
 th,td{padding:6px 8px;border-bottom:1px solid var(--bd);text-align:left}th{color:var(--mu)}td:first-child{font-style:italic;font-weight:600}
 .why{margin-top:8px;border-top:1px dashed var(--bd);padding-top:6px;font-size:.88rem}.why summary{cursor:pointer;font-weight:600}.why ul{margin:6px 0 6px 18px;padding:0}.why li{margin:3px 0}
+.rkl{font-size:.78rem;color:var(--mu);margin:0 0 6px}.rkl b{color:var(--tx)}
+.mas{display:flex;align-items:flex-end;gap:8px;margin:0 0 8px}.mas-s{width:64px;height:68px;flex:none}.bub{position:relative;background:var(--card);color:var(--tx);border:2px solid var(--bd);border-radius:14px;padding:8px 10px;font-size:.9rem;line-height:1.35}.bub b{font-weight:700}.bub:before{content:"";position:absolute;left:-9px;bottom:14px;width:14px;height:14px;background:var(--card);border-left:2px solid var(--bd);border-bottom:2px solid var(--bd);transform:rotate(45deg)}
+.mas.cheer .mas-s,.mas.wow .mas-s{animation:mhop .6s ease 2}@keyframes mhop{50%{transform:translateY(-8px)}}@media(prefers-reduced-motion:reduce){.mas .mas-s{animation:none!important}}
+.bgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:8px}.bg1{border:2px solid var(--bd);border-radius:12px;padding:6px;text-align:center;font-size:.82rem;background:var(--card)}.bg1 span{font-size:1.6rem;display:block}.bg1 i{display:block;font-style:normal;color:var(--mu);font-size:.72rem;margin-top:2px}.bg1.on{border-color:#f59e0b}.bg1.off{opacity:.45;filter:grayscale(1)}
+.pfl{display:flex;flex-wrap:wrap;gap:8px}.pfi{display:inline-flex;gap:4px}.pfb.on{background:#0f766e;color:#fff;border-color:#0f766e}.pfc{cursor:pointer;text-decoration:underline dotted}
+.nt textarea{width:100%;box-sizing:border-box;font:inherit;padding:6px 8px;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--tx);margin:6px 0 2px;resize:vertical}.nt .hint{margin:0}
+.cnl{margin:8px 0}.cn1{border-left:3px solid #f59e0b;padding:2px 8px;margin:6px 0}.cnt1{white-space:pre-wrap;word-break:break-word}
+#prt{position:fixed;inset:0;z-index:90;background:#dcdcdc;overflow:auto;color:#111;font-family:Inter,system-ui,sans-serif}#prt[hidden]{display:none}
+.prbar{position:sticky;top:0;z-index:2;background:#fff;padding:8px;display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;border-bottom:1px solid #bbb}
+.prpg{width:210mm;height:297mm;margin:10px auto;background:#fff;padding:8mm;box-sizing:border-box;display:flex;flex-direction:column;gap:6mm;box-shadow:0 1px 6px rgba(0,0,0,.25)}
+.prc{flex:1;border:1px solid #555;border-radius:3mm;padding:3.5mm;box-sizing:border-box;display:grid;grid-template-columns:54mm 1fr;gap:4mm;overflow:hidden;font-size:7.2pt;line-height:1.28;color:#111}
+.prc p{margin:0 0 1.6mm}.prl{display:flex;flex-direction:column;gap:2mm;min-width:0}.prh{color:#fff;border-radius:2mm;padding:1.5mm 2mm;font-size:9.5pt;font-weight:700}.prg svg{width:100%;height:27mm;display:block;border-radius:2mm}.prcol{display:flex;justify-content:center}.prcol svg{width:29mm;height:29mm}
+.prl table{border-collapse:collapse;width:100%;min-width:0;font-size:.92em;table-layout:fixed}.prl td{border-bottom:.2mm solid #ccc;padding:.15mm 1mm}.prl td:first-child{font-weight:700;width:42%}
+.prs{font-weight:700;font-size:8pt}.prr{min-width:0}.prln{border-bottom:.25mm solid #999;height:4.6mm}.prn2{margin-top:1.5mm!important}
+@media print{@page{size:A4;margin:0}html,body{background:#fff!important}body>*:not(#prt){display:none!important}#prt{position:static!important;background:#fff;overflow:visible;inset:auto}.prbar{display:none!important}.prpg{margin:0;box-shadow:none;page-break-after:always;break-after:page}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 .qh{margin-top:8px;border-top:1px dashed var(--bd);padding-top:6px;font-size:.88rem}.qh summary{cursor:pointer;font-weight:600;color:var(--ac)}.qh ul{margin:6px 0 6px 18px;padding:0}.qh li{margin:3px 0}.qh textarea,.bk textarea{width:100%;box-sizing:border-box;min-height:70px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx);padding:6px;font:inherit;font-size:.85rem}.bk label{display:block;margin:4px 0}.bkm{margin-top:8px;font-size:.88rem;font-weight:600}.bkm.er{color:var(--bad,#c0392b)}.bkm.ok{color:var(--ok)}.vf{display:inline-block;padding:1px 7px;border-radius:8px;font-size:.75rem;font-weight:600;border:1px solid var(--bd)}.vf.y{color:var(--ok);border-color:var(--ok)}
-.hint{font-size:.85rem;color:var(--mu)}h3{margin:0 0 8px;font-size:1rem}canvas.mic{display:block;width:100%;max-width:300px;aspect-ratio:1;border-radius:50%;background:#000;touch-action:none;cursor:grab;margin-bottom:6px}.pair{display:flex;gap:10px;flex-wrap:wrap}.pair .im{flex:1 1 140px}.zb{display:flex;gap:8px;margin-bottom:6px}.ct{min-width:0;font-size:.82rem;margin-top:8px}.ct td{padding:3px 6px;vertical-align:top}.ct td:first-child{font-style:normal;white-space:nowrap}.tabs{flex-wrap:wrap}.tab{flex:1 1 20%;padding:10px 6px}.lb{font-size:.78rem;color:var(--mu)}.lf{display:inline-block;padding:2px 8px;border-radius:8px;background:var(--ac2);font-style:italic}.q{display:inline-block;padding:2px 8px;border-radius:8px;border:1px solid var(--ac);font-weight:600}.nq{font-style:normal;text-align:left;border-radius:12px}.good{border-color:var(--ok)!important;background:var(--ac2)}#quiz .o:disabled{text-decoration:none;opacity:.85}#quiz .good:disabled{opacity:1}.bar{height:8px;border-radius:4px;background:var(--bd);overflow:hidden}.bar i{display:block;height:100%;background:var(--ok);font-style:normal}
+.hint{font-size:.85rem;color:var(--mu)}h3{margin:0 0 8px;font-size:1rem}canvas.mic{display:block;width:100%;max-width:300px;aspect-ratio:1;border-radius:50%;background:#000;touch-action:none;cursor:grab;margin-bottom:6px}.pair{display:flex;gap:10px;flex-wrap:wrap}.pair .im{flex:1 1 140px}.zb{display:flex;gap:8px;margin-bottom:6px}.ct{min-width:0;font-size:.82rem;margin-top:8px}.ct td{padding:3px 6px;vertical-align:top}.ct td:first-child{font-style:normal;white-space:nowrap}.tabs{flex-wrap:nowrap}.tab{flex:1 1 0;min-width:0;padding:6px 2px}.lb{font-size:.78rem;color:var(--mu)}.lf{display:inline-block;padding:2px 8px;border-radius:8px;background:var(--ac2);font-style:italic}.q{display:inline-block;padding:2px 8px;border-radius:8px;border:1px solid var(--ac);font-weight:600}.nq{font-style:normal;text-align:left;border-radius:12px}.good{border-color:var(--ok)!important;background:var(--ac2)}#quiz .o:disabled{text-decoration:none;opacity:.85}#quiz .good:disabled{opacity:1}.bar{height:8px;border-radius:4px;background:var(--bd);overflow:hidden}.bar i{display:block;height:100%;background:var(--ok);font-style:normal}
 </style>
 </head>
 <body>
@@ -111,7 +166,7 @@ th,td{padding:6px 8px;border-bottom:1px solid var(--bd);text-align:left}th{color
 </main>
 <script>
 var P="+",M="−",V="#7c3aed",N="#e11d48";
-function X(o){return Object.assign({camp:0,bm:M,hs:0,kS:"r",kB:"r",kG:0,op:6,nv:0,bc:6,a:"s",cs:5,ko:M,o:M,i:M,u:M,k:P,l:"kein Wachstum"},o)}
+function X(o){return Object.assign({py:M,gs:0,lf:"",mr:M,vp:M,mo:0,camp:0,bm:M,hs:0,kS:"r",kB:"r",kG:0,op:6,nv:0,bc:6,a:"s",cs:5,ko:M,o:M,i:M,u:M,k:P,l:"kein Wachstum"},o)}
 var B=[
 X({n:"Staphylococcus aureus",g:"Gram-positive Kokken in Haufen",gc:V,a:"h",ko:P,u:P,nv:24,h:"β-Hämolyse",cc:"#e3b73f",cs:7,cd:"Kuppelförmige, butterweiche Kolonien, oft goldgelb getönt, mit scharf begrenztem klarem β-Hof.",tip:"Katalase + und Koagulase + = S. aureus. Goldgelbe Kolonien, β-Hämolyse."}),
 X({n:"Staphylococcus epidermidis",g:"Gram-positive Kokken in Haufen",gc:V,a:"h",u:P,nv:24,h:"keine Hämolyse",cc:"#efe9da",cs:5,cd:"Porzellanweiße, trockene Kolonien, die fest am Agar haften. Kein Hof.",tip:"Koagulase-negativer Staphylokokkus (KNS), Hautflora, typisch bei Katheter-Infektionen."}),
@@ -129,7 +184,8 @@ X({n:"Candida albicans",g:"Gram-positive Hefezellen (Sprosszellen)",gc:V,a:"y",k
 X({n:"Haemophilus influenzae",g:"Gram-negative, kleine pleomorphe Stäbchen",gc:N,a:"s",sz:.6,o:P,am:1,nok:1,ch:1,h:"keine Hämolyse",cc:"#e4e1d6",cs:4,cd:"Nur auf Schokoladenagar: kleine, wasserklare, schwach gewölbte Kolonien. Auf Blutagar nur als Satelliten neben S. aureus.",tip:"Braucht X- und V-Faktor: Ammenphänomen +, Oxidase +, wächst auf Schokoladenagar. Indol und Urease je nach Biotyp, hier vereinfacht."}),
 X({n:"Neisseria meningitidis",g:"Gram-negative Diplokokken (Kaffeebohnenform)",gc:N,a:"d",o:P,nok:1,ch:1,h:"keine Hämolyse",cc:"#d6dde0",cs:5,cd:"Kuppelförmige, taufeuchte, bläulichgraue glasige Kolonien auf Schokoladen- oder Blutagar (CO₂), ohne Hof.",tip:"Oxidase + und Katalase +, gram-negative Diplokokken, wächst auf Schokoladenagar, Liquor-Erreger (Meningokokken)."}),
 X({n:"Enterobacter cloacae",g:"Gram-negative Stäbchen",gc:N,bm:P,kS:"y",kB:"y",kG:1,l:"Laktose + (rosa, oft schleimig)",h:"keine Hämolyse",cc:"#e4dfc9",cs:8,cd:"Große, gewölbte, cremefarbene Kolonien, leicht schleimig, aber weniger fadenziehend als bei Klebsiella.",tip:"Beweglich, Laktose +, Indol −, Urease meist −, VP +. Natürliche AmpC-Betalaktamase, nosokomialer Keim."}),
-X({n:"Shigella sonnei",g:"Gram-negative Stäbchen",gc:N,kB:"y",l:"Laktose − (farblos)",h:"keine Hämolyse",cc:"#d8d6c4",cs:5,cd:"Zwei Koloniegestalten nebeneinander: kleine, runde, glatte (Phase I) und größere, flache, gewellte (Phase II). Farblos bis grau.",tip:"Unbeweglich, Laktose −, Urease −, H₂S −, kein Gas im Kligler. Erreger der bakteriellen Ruhr, meldepflichtig."})
+X({n:"Shigella sonnei",g:"Gram-negative Stäbchen",gc:N,kB:"y",l:"Laktose − (farblos)",h:"keine Hämolyse",cc:"#d8d6c4",cs:5,cd:"Zwei Koloniegestalten nebeneinander: kleine, runde, glatte (Phase I) und größere, flache, gewellte (Phase II). Farblos bis grau.",tip:"Unbeweglich, Laktose −, Urease −, H₂S −, kein Gas im Kligler. Erreger der bakteriellen Ruhr, meldepflichtig."}),
+X({n:"Aspergillus fumigatus",g:"Schimmelpilz: septierte Hyphen mit Konidienträgern",gc:V,a:"m",mo:1,h:"keine Hämolyse",cc:"#7aa793",cs:12,cd:"Flache, samtig-staubige Kolonie, blaugrün mit weißem Rand. Wächst rasch und ist nach wenigen Tagen mehrere Zentimeter groß.",tip:"Schimmelpilz, keine Bakterie: septierte Hyphen, im Lactophenolblau säulenförmige Konidienköpfe. Wächst rasch bei 37 °C und noch bei 45–50 °C, auf MacConkey kein Wachstum."})
 ];
 var D={'Staphylococcus aureus':{m:'Violette Kokken in traubenartigen Haufen, ca. 1 µm.',c:'Mannit-Kochsalz-Agar (Chapman): gelber Umschlag durch Mannitvergärung. Baird-Parker: schwarze Kolonien mit klarem Hof.',i:'Haut- und Weichteilinfekte, Abszesse, Sepsis, Endokarditis. Toxine (TSST-1, Enterotoxin). MRSA beachten.'},
 'Staphylococcus epidermidis':{m:'Violette Kokken in Haufen, lockerer als S. aureus.',c:'Chapman-Agar: wächst (salztolerant), Mannit meist nicht vergoren, der Agar bleibt rot.',i:'Hautflora, häufiger Kontaminant in Blutkulturen, Biofilm auf Kathetern und Implantaten.'},
@@ -266,7 +322,7 @@ function e(x,y,rx,ry,an){s+='<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry
 if(b.a==="h")for(j=0;j<3;j++){x=30+j*45+r()*10;y=30+r()*40;for(i=0;i<9;i++)e(x+(r()-.5)*28,y+(r()-.5)*28,4.5,4.5,0)}
 else if(b.a==="k")for(j=0;j<3;j++)for(i=0;i<12;i++)e(14+i*11.5,20+j*30+Math.sin(i/2+j)*6,4.5,4.5,0);
 else if(b.a==="d")for(i=0;i<9;i++){x=15+r()*110;y=12+r()*76;a=r()*3.14;e(x,y,4.2,4.5,0);e(x+Math.cos(a)*9,y+Math.sin(a)*9,4.2,4.5,0)}
-else if(b.a==="y")for(i=0;i<9;i++)e(15+r()*120,12+r()*76,9,7.5,r()*180);else for(i=0;i<22;i++)e(10+r()*130,10+r()*80,8,2.6,r()*180);
+else if(b.a==="y")for(i=0;i<9;i++)e(15+r()*120,12+r()*76,9,7.5,r()*180);else if(b.a==="m"){for(j=0;j<5;j++){x=8+r()*30;y=14+j*18+r()*6;a=(r()-.5)*.5;s+='<path d="M'+x+' '+y+' q'+(40+r()*20)+' '+(a*60)+' '+(90+r()*30)+' '+(a*40+(r()-.5)*14)+'" fill="none" stroke="'+c+'" stroke-width="4.2" stroke-linecap="round"/><path d="M'+x+' '+y+' q'+(40+r()*20)+' '+(a*60)+' '+(90+r()*30)+' '+(a*40+(r()-.5)*14)+'" fill="none" stroke="#f1ece0" stroke-width="4.6" stroke-dasharray="1 15"/>'}}else for(i=0;i<22;i++)e(10+r()*130,10+r()*80,8,2.6,r()*180);
 return s+'</svg>'}
 var PX='a';
 function uu(n){return 'url(#'+PX+n+')'}
@@ -295,14 +351,14 @@ if(f.sf!=='d'&&f.sf!=='r')s+='<ellipse cx="'+(x-r*.32)+'" cy="'+(y-r*.4)+'" rx="
 if(b.nb)s+='<circle cx="'+x+'" cy="'+y+'" r="'+r*.25+'" fill="rgba(0,0,0,.28)"/><circle cx="'+x+'" cy="'+y+'" r="'+r*.25+'" fill="none" stroke="rgba(255,255,255,.3)" stroke-width=".6"/>';
 return s+'</g>'}
 function halo(b,x,y,r){var h=b.h.charAt(0),q=r+Math.max(7,r*.55);return(h==='β'?'<circle cx="'+x+'" cy="'+y+'" r="'+q+'" fill="'+uu('hb')+'"/>':'')+(h==='α'?'<circle cx="'+x+'" cy="'+y+'" r="'+(q-2)+'" fill="'+uu('ha')+'"/>':'')+(b.ps?'<circle cx="'+x+'" cy="'+y+'" r="'+(q+1)+'" fill="'+uu('hp')+'"/>':'')}
-function colPlate(b){PX='a';var r=R(b.n.length*13+3),cs=b.cs,i,x,y,n,h1=b.h.charAt(0),
+function colPlate(b){if(b.mo)return moldSvg(150,0,'B');PX='a';var r=R(b.n.length*13+3),cs=b.cs,i,x,y,n,h1=b.h.charAt(0),
 s='<svg viewBox="0 0 150 150" class="im sq zm">'+cdefs(b,cs,150)+'<g clip-path="'+uu('pc')+'"><circle cx="75" cy="75" r="70" fill="'+uu('ag')+'"/><circle cx="75" cy="75" r="70" fill="#000" filter="'+uu('nz')+'" opacity=".12"/>';
 if(b.pr){s+='<circle cx="75" cy="75" r="62" fill="'+b.cc+'" opacity=".16" filter="'+uu('sw')+'"/>';for(i=5;i>=1;i--)s+='<circle cx="75" cy="75" r="'+i*11+'" fill="none" stroke="'+b.cc+'" stroke-width="5" opacity=".42" filter="'+uu('sw')+'"/>';s+=col1(b,75,75,cs*1.4,1)}
 else{var sw=Math.max(2.4,cs*.55),hc=h1==='β'?'#e8a574':h1==='α'?'#7a8a30':b.ps?'#2fb5a0':'';
 ['M26 38Q75 26 124 40','M24 54Q75 46 126 56','M28 70Q75 66 122 72'].forEach(function(d,k){if(hc)s+='<path d="'+d+'" fill="none" stroke="'+hc+'" stroke-width="'+(sw+14)+'" stroke-linecap="round" opacity=".4" filter="'+uu('bw')+'"/>';s+='<path d="'+d+'" fill="none" stroke="'+hx(b.cc,k*.06)+'" stroke-width="'+sw*(1-k*.18)+'" stroke-linecap="round"'+(k?' stroke-dasharray="'+(k===1?'6 3':'2.5 5')+'"':'')+' opacity="'+(.8-k*.15)+'"/>'});
 n=cs>=9?4:cs<=4?9:7;for(i=0;i<n;i++){y=88+r()*34;x=75+(r()*2-1)*(Math.sqrt(Math.max(0,4000-Math.pow(y-75,2)))-cs);s+=halo(b,x,y,cs)+col1(b,x,y,cs)}}
 return s+'<circle cx="75" cy="75" r="70" fill="'+uu('vg')+'"/></g><circle cx="75" cy="75" r="69" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2"/><circle cx="75" cy="75" r="66" fill="none" stroke="rgba(0,0,0,.35)" stroke-width="1"/><path d="M28 48A52 52 0 0 1 58 22" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="4" stroke-linecap="round"/></svg>'}
-function colClose(b){PX='b';var r=Math.min(76,26+b.cs*4.4),k,
+function colClose(b){if(b.mo)return moldSvg(200,1,'B');PX='b';var r=Math.min(76,26+b.cs*4.4),k,
 s='<svg viewBox="0 0 200 200" class="im sq zm"><rect width="200" height="200" fill="#1c1c1c"/>'+cdefs(b,r,200)+'<g clip-path="'+uu('pc')+'"><rect width="200" height="200" fill="'+uu('ag')+'"/><rect width="200" height="200" fill="#000" filter="'+uu('nz')+'" opacity=".12"/>';
 if(b.pr){s+='<circle cx="100" cy="100" r="85" fill="'+b.cc+'" opacity=".16" filter="'+uu('sw')+'"/>';for(k=5;k>=1;k--)s+='<circle cx="100" cy="100" r="'+k*16+'" fill="none" stroke="'+b.cc+'" stroke-width="9" opacity=".45" filter="'+uu('sw')+'"/>';s+=col1(b,100,100,18,1)}
 else s+=halo(b,100,100,r)+col1(b,100,100,r)+halo(b,26,164,r*.3)+col1(b,26,164,r*.3,1)+halo(b,172,40,r*.26)+col1(b,172,40,r*.26,1);
@@ -318,17 +374,60 @@ function sim(b){var g=gp(b)||b.nok,m="#f3e7a8",svg='<svg viewBox="0 0 60 120" wi
 return tube("si",svg,g?NOG:'Beweglichkeit: '+(b.bm===P?'+ (diffuse Trübung um den Stich)':'− (Wachstum nur im Stichkanal)')+'<br>Indol: '+(b.i===P?'+ (roter Kovacs-Ring)':'− (kein Ring)')+'<br>H₂S: '+(b.hs?'+ (Schwärzung)':'−'))}
 function campPlate(b){var s='<svg viewBox="0 0 150 150" class="im sq"><circle cx="75" cy="75" r="70" fill="#8e2b2b"/><rect x="18" y="64" width="114" height="21" rx="8" fill="#b5654a" opacity=".5"/><rect x="20" y="70" width="110" height="9" rx="4" fill="#e3b73f"/>'+(b.camp?'<path d="M62 70L88 70L75 50Z" fill="#e8a27c" opacity=".9"/>':'')+'<rect x="71" y="22" width="8" height="45" rx="4" fill="'+b.cc+'"/></svg>';
 return s+'<div class="rb">'+(b.camp?'<span class="pos">positiv</span>: pfeilspitzenförmige Verstärkung der Hämolyse an der Berührungsstelle.':'<span class="neg">negativ</span>: keine Verstärkung der Hämolyse.')+'</div>'}
+function gpk(b){return gp(b)&&b.k===M}
+function entb(b){return b.gc===N&&b.o===M&&!b.nok}
+function moldSvg(vw,close,kind){var c=vw/2,r=R(77),cr=close?64:33,i,x,y,a,d,s='<svg viewBox="0 0 '+vw+' '+vw+'" class="im sq zm"><defs><radialGradient id="mg'+kind+'">'+(kind==='B'?'<stop offset="0" stop-color="#a8342f"/><stop offset=".8" stop-color="#86261f"/><stop offset="1" stop-color="#5c1713"/>':'<stop offset="0" stop-color="#f0e2b4"/><stop offset=".8" stop-color="#e6d39c"/><stop offset="1" stop-color="#c9b67c"/>')+'</radialGradient><filter id="mgd'+vw+'" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency=".06" numOctaves="2" seed="5" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="'+(cr*.28).toFixed(1)+'"/></filter><filter id="mgb'+vw+'"><feGaussianBlur stdDeviation="'+(cr*.07).toFixed(1)+'"/></filter><clipPath id="mgc'+vw+'"><circle cx="'+c+'" cy="'+c+'" r="'+(c-5)+'"/></clipPath></defs>';
+if(close)s='<svg viewBox="0 0 '+vw+' '+vw+'" class="im sq zm"><rect width="'+vw+'" height="'+vw+'" fill="#1c1c1c"/>'+s.slice(s.indexOf('<defs>'));
+s+='<g clip-path="url(#mgc'+vw+')"><circle cx="'+c+'" cy="'+c+'" r="'+(c-5)+'" fill="url(#mg'+kind+')"/>';
+s+='<ellipse cx="'+(c+cr*.12)+'" cy="'+(c+cr*.2)+'" rx="'+cr*1.1+'" ry="'+cr*.98+'" fill="#000" opacity=".28" filter="url(#mgb'+vw+')"/>';
+s+='<circle cx="'+c+'" cy="'+c+'" r="'+cr*1.12+'" fill="#f3f6f1" filter="url(#mgd'+vw+')" opacity=".95"/><circle cx="'+c+'" cy="'+c+'" r="'+cr*.96+'" fill="#9cc2b0" filter="url(#mgd'+vw+')"/><circle cx="'+c+'" cy="'+c+'" r="'+cr*.72+'" fill="#74a290"/><circle cx="'+c+'" cy="'+c+'" r="'+cr*.4+'" fill="#58836f"/>';
+for(i=0;i<(close?9:6);i++){a=i*.785+.2;s+='<line x1="'+c+'" y1="'+c+'" x2="'+(c+Math.cos(a)*cr*.92)+'" y2="'+(c+Math.sin(a)*cr*.92)+'" stroke="#4a7566" stroke-width="'+(close?1.6:.7)+'" opacity=".3"/>'}
+for(i=0;i<(close?260:110);i++){a=r()*6.28;d=Math.sqrt(r())*cr*.9;x=c+Math.cos(a)*d;y=c+Math.sin(a)*d;s+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+((close?1.3:.7)+r()*(close?1.6:.9)).toFixed(2)+'" fill="'+(i%3?'#b9d6c7':'#46705f')+'" opacity=".6"/>'}
+s+='<ellipse cx="'+(c-cr*.35)+'" cy="'+(c-cr*.42)+'" rx="'+cr*.3+'" ry="'+cr*.14+'" fill="#fff" opacity=".25" transform="rotate(-30 '+(c-cr*.35)+' '+(c-cr*.42)+')"/>';
+s+='</g><circle cx="'+c+'" cy="'+c+'" r="'+(c-6)+'" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="'+(close?3:2)+'"/>';
+if(close)s+='<text x="'+c+'" y="'+(vw-3)+'" text-anchor="middle" font-size="10" fill="#fff" opacity=".85">Lupe ca. 8×</text>';
+return s+'</svg>'}
+function sabCand(){var r=R(41),s='<svg viewBox="0 0 150 150" class="im sq zm"><defs><radialGradient id="sbA"><stop offset="0" stop-color="#f0e2b4"/><stop offset=".8" stop-color="#e6d39c"/><stop offset="1" stop-color="#c9b67c"/></radialGradient><radialGradient id="sbC" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fffdf2"/><stop offset=".7" stop-color="#f1e8cf"/><stop offset="1" stop-color="#cdbf97"/></radialGradient></defs><circle cx="75" cy="75" r="70" fill="url(#sbA)"/>',i,x,y,q,a,d;
+for(i=0;i<9;i++){q=4+r()*5;a=r()*6.28;d=Math.sqrt(r())*50;x=75+Math.cos(a)*d;y=75+Math.sin(a)*d;s+='<ellipse cx="'+(x+1)+'" cy="'+(y+1.6)+'" rx="'+q+'" ry="'+q*.9+'" fill="#000" opacity=".18"/><circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+q.toFixed(1)+'" fill="url(#sbC)"/>'}
+return s+'<circle cx="75" cy="75" r="69" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2"/></svg>'}
+function sabPlate(b){if(b.a==='m')return '<div class="pair">'+moldSvg(150,0,'S')+moldSvg(200,1,'S')+'</div><div class="rb"><b>Rasches Wachstum bei 37 °C:</b> blaugrüne, samtig-staubige Kolonie mit weißem Rand. Wächst auch noch bei 45–50 °C (thermotolerant). Platte nicht offen schütteln, die Sporen stauben.</div>';
+if(b.a==='y')return sabCand()+'<div class="rb"><b>Cremeweiße, pastöse Hefekolonien</b> mit hefeartigem Geruch nach 24 bis 48 h.</div>';
+return 'Kein auswertbares Wachstum: Der Sabouraud-Agar enthält Antibiotika, die Bakterien weitgehend hemmen. Der Nährboden dient dem Pilznachweis.'}
+function lpcb(b){if(b.a!=='m'&&b.a!=='y')return 'Nicht auswertbar. Das Lactophenol-Baumwollblau-Präparat ist für Pilze vorgesehen (Hyphen, Sporen, Sprosszellen).';
+var s='<svg viewBox="0 0 300 200" class="im" style="max-width:340px"><rect width="300" height="200" fill="#e8eff7"/>',i,j,k,x,y,a,B1='#2f5fa8',B2='#6f95d0',tx=function(t,x,y,an){return '<text x="'+x+'" y="'+y+'" font-size="9" fill="#26374d" text-anchor="'+(an||'start')+'">'+t+'</text>'};
+if(b.a==='m'){
+s+='<g fill="none" stroke="'+B2+'" stroke-width="7" stroke-linecap="round"><path d="M8 186 L292 190"/><path d="M70 188 L112 150 L150 118"/><path d="M215 190 L250 160 L276 128"/></g><g stroke="'+B1+'" stroke-width="1.4">';
+[30,52,95,128,175,200,240,268].forEach(function(v){s+='<line x1="'+v+'" y1="182" x2="'+v+'" y2="194"/>'});s+='</g>';
+function head(cx,top,sc){var g='<g transform="translate('+cx+' '+top+') scale('+sc+')"><path d="M-4 122 L-4.5 30 L4.5 30 L4 122" fill="'+B2+'" stroke="'+B1+'" stroke-width="1.5"/><path d="M0 4 C-20 4 -22 26 -5 32 L5 32 C22 26 20 4 0 4z" fill="'+B2+'" stroke="'+B1+'" stroke-width="1.5"/>';
+for(k=-4;k<=4;k++){g+='<g transform="rotate('+(k*9)+' 0 14)"><rect x="-2" y="-6" width="4" height="12" rx="2" fill="'+B1+'"/></g>';for(j=0;j<7;j++)g+='<circle cx="'+(k*4.8*(1-j*.035)).toFixed(1)+'" cy="'+(-12-j*6.2).toFixed(1)+'" r="2.2" fill="'+B1+'" opacity="'+(.85-j*.05).toFixed(2)+'"/>'}
+return g+'</g>'}
+s+=head(150,64,1)+head(236,112,.62);
+s+=tx('Konidienkette',178,26)+tx('Phialiden',186,70)+tx('Vesikel',178,98)+tx('Konidienträger',160,144)+tx('septierte Hyphe',14,168)}
+else{s+='<g fill="'+B2+'" stroke="'+B1+'" stroke-width="1.3">';[[70,60,16,12,20],[100,90,15,11,-10],[150,50,15,11,30],[210,80,16,12,0],[250,40,14,10,-30],[60,140,15,11,0],[130,150,16,12,15]].forEach(function(v){s+='<ellipse cx="'+v[0]+'" cy="'+v[1]+'" rx="'+v[2]+'" ry="'+v[3]+'" transform="rotate('+v[4]+' '+v[0]+' '+v[1]+')"/>'});
+[[84,78,6],[168,44,5],[146,152,5]].forEach(function(v){s+='<circle cx="'+v[0]+'" cy="'+v[1]+'" r="'+v[2]+'"/>'});
+for(i=0;i<5;i++)s+='<ellipse cx="'+(190+i*18)+'" cy="'+(150-i*6)+'" rx="13" ry="7" transform="rotate(-20 '+(190+i*18)+' '+(150-i*6)+')"/>';s+='</g>';
+s+=tx('Sprosszellen (Blastokonidien)',20,22)+tx('Pseudohyphe',215,190)}
+return s+'</svg><div class="rb">'+(b.a==='m'?'<b>Septierte Hyphen und säulenförmiger Konidienkopf:</b> einreihige Phialiden nur auf der oberen Vesikelhälfte, lange Konidienketten (Konidien 2–4 µm). Konidienträger 300–500 µm, birnenförmiges Vesikel 20–40 µm.':'<b>Sprosszellen und Pseudohyphen:</b> ovale Zellen mit Knospen, Zellketten mit Einschnürungen. Keine Konidienträger, keine echten septierten Hyphen mit Fruchtkörpern.')+'</div>'}
+function pyrSvg(b){var pos=b.py===P;return '<svg viewBox="0 0 160 70" class="im" style="max-width:220px"><rect x="6" y="8" width="148" height="54" rx="8" fill="#f4f1e8" stroke="#bdb59f"/><circle cx="50" cy="35" r="17" fill="'+(pos?'#d9366b':'#f2e8b4')+'" stroke="#8a7f60"/><text x="84" y="31" font-size="9" fill="#333">PYR-Disk</text><text x="84" y="44" font-size="9" fill="#333">+ Zimtaldehyd</text></svg>'}
+function gsSvg(b){var pos=b.gs===1,tb=function(x,clear,lb){return '<g transform="translate('+x+' 6)"><path d="M0 0h28v62a14 14 0 0 1-28 0z" fill="'+(clear?'#f4f0dc':'#d9cfa0')+'" fill-opacity="'+(clear?.35:.95)+'" stroke="#667"/><text x="14" y="94" font-size="8" fill="#333" text-anchor="middle">'+lb+'</text></g>'};return '<svg viewBox="0 0 200 104" class="im" style="max-width:240px"><rect width="200" height="104" fill="#f1ece0"/>'+tb(50,0,'NaCl')+tb(120,pos,'+ Galle')+'</svg>'}
+function lfSvg(b){var L=['A','B','C','D','F','G'],r=R(13),s='<svg viewBox="0 0 240 150" class="im" style="max-width:300px"><rect width="240" height="150" fill="#eef1f4"/>',i,j,x,y,a,d;
+L.forEach(function(g,i){x=40+(i%3)*80;y=36+Math.floor(i/3)*62;var ag=g===b.lf;s+='<circle cx="'+x+'" cy="'+y+'" r="22" fill="'+(ag?'#cfdbe8':'#e4ecf5')+'" stroke="#8798ab" stroke-width="1.5"/>';
+if(ag)for(j=0;j<14;j++){a=r()*6.28;d=Math.sqrt(r())*15;s+='<circle cx="'+(x+Math.cos(a)*d).toFixed(1)+'" cy="'+(y+Math.sin(a)*d).toFixed(1)+'" r="'+(2.2+r()*2).toFixed(1)+'" fill="#fff" stroke="#6f89a6" stroke-width=".8"/>'}
+s+='<text x="'+x+'" y="'+(y+36)+'" font-size="10" fill="#333" text-anchor="middle" font-weight="700">'+g+'</text>'});return s+'</svg>'}
+function mvSvg(b){var tb=function(x,col,lb,ring){return '<g transform="translate('+x+' 6)"><path d="M0 0h30v66a15 15 0 0 1-30 0z" fill="'+col+'" fill-opacity=".9" stroke="#667"/>'+(ring?'<rect x="1" y="2" width="28" height="9" fill="#d9366b" fill-opacity=".85"/>':'')+'<text x="15" y="98" font-size="8" fill="#333" text-anchor="middle">'+lb+'</text></g>'};return '<svg viewBox="0 0 200 106" class="im" style="max-width:240px"><rect width="200" height="106" fill="#f1ece0"/>'+tb(46,b.mr===P?'#d6372c':'#f0d438','Methylrot')+tb(124,b.vp===P?'#efe0d0':'#d8b66a','Voges-Proskauer',b.vp===P)+'</svg>'}
+
 var T=[
 {id:"g",gr:"Mikroskopie",lb:"Gram-Färbung",d:"Kristallviolett-Lugol bleibt in der dicken Mureinschicht (grampositiv, blau-violett). Gramnegative Zellen werden entfärbt und mit Fuchsin rot gegengefärbt.",f:function(b){return '<canvas class="mic" width="300" height="300" data-n="'+b.n+'"></canvas>'+micCtl()+'<div class="hint">Mit dem Finger ziehen, um das Präparat zu verschieben.</div><div class="rb">'+b.g+'. '+D[b.n].m+'</div>'}},
-{id:"na",gr:"Mikroskopie",lb:"Nativpräparat (ungefärbt)",d:"Frische, ungefärbte Probe zwischen Objektträger und Deckglas. Im Phasenkontrast erscheinen die Zellen kontrastreich, im Hellfeld sind sie kaum zu sehen (Kondensor zuziehen). Beurteilt werden Form, Lagerung, Eigenbewegung und Begleitzellen wie Hefen.",f:function(b){return '<canvas class="nat" width="300" height="300" data-n="'+b.n+'"></canvas><div class="zb"><button class="go2" data-nm="ph">Phasenkontrast</button><button class="go2" data-nm="hf">Hellfeld</button></div><div class="rb"><b>Form und Lagerung:</b> '+b.g.replace(/^Gram-[a-z]+,? /,'')+'. '+(b.bm===P?'<b>Eigenbewegung:</b> zielgerichtet, der Keim ist beweglich.':b.a==='y'?'Keine Eigenbewegung, die Hefen sprossen.':'Keine Eigenbewegung, nur Zittern an Ort (Brownsche Bewegung).')+''+'</div>'}},
+{id:"na",gr:"Mikroskopie",lb:"Nativpräparat (ungefärbt)",d:"Frische, ungefärbte Probe zwischen Objektträger und Deckglas. Im Phasenkontrast erscheinen die Zellen kontrastreich, im Hellfeld sind sie kaum zu sehen (Kondensor zuziehen). Beurteilt werden Form, Lagerung, Eigenbewegung und Begleitzellen wie Hefen.",f:function(b){return '<canvas class="nat" width="300" height="300" data-n="'+b.n+'"></canvas><div class="zb"><button class="go2" data-nm="ph">Phasenkontrast</button><button class="go2" data-nm="hf">Hellfeld</button></div><div class="rb"><b>Form und Lagerung:</b> '+b.g.replace(/^Gram-[a-z]+,? /,'')+'. '+(b.bm===P?'<b>Eigenbewegung:</b> zielgerichtet, der Keim ist beweglich.':b.a==='y'?'Keine Eigenbewegung, die Hefen sprossen.':b.a==='m'?'Keine Eigenbewegung, die Hyphen wachsen als verzweigtes Geflecht.':'Keine Eigenbewegung, nur Zittern an Ort (Brownsche Bewegung).')+''+'</div>'}},
 {id:"m",gr:"Mikroskopie",lb:"Beweglichkeit (hängender Tropfen)",d:"Tropfen auf Deckglas über einer Objektträger-Vertiefung. Echte Eigenbewegung (Geißeln) ist zielgerichtet, Zittern an Ort ist nur Brownsche Molekularbewegung.",f:function(b){return '<canvas class="mot" width="260" height="110" data-m="'+(b.bm===P?1:0)+'" data-r="'+(b.a==="s"?1:0)+'"></canvas><div class="rb">'+(b.bm===P?'beweglich: zielgerichtete Eigenbewegung':'unbeweglich: nur Zittern an Ort')+'</div>'}},
-{id:"c",gr:"Kultur",lb:"Koloniemorphologie & Hämolyse",d:"Schafblut-Agar, über Nacht bei 36 °C. Beurteilt werden Größe, Höhe, Form, Oberfläche, Farbe, Durchsichtigkeit, Konsistenz und Geruch (nur Reinkultur). Hämolyse: β = klarer Hof, α = grünlicher Hof, γ = kein Hof.",f:function(b){return '<div class="pair">'+colPlate(b)+colClose(b)+'</div><div class="rb"><b>'+b.h+'.</b> '+b.cd+'</div>'+ckTable(b)+'<div class="hint">Angaben für Schafblutagar nach 24 h bei 36 °C, sofern nicht anders genannt.</div>'}},
+{id:"c",gr:"Kultur",lb:"Koloniemorphologie & Hämolyse",d:"Schafblut-Agar, über Nacht bei 36 °C. Beurteilt werden Größe, Höhe, Form, Oberfläche, Farbe, Durchsichtigkeit, Konsistenz und Geruch (nur Reinkultur). Hämolyse: β = klarer Hof, α = grünlicher Hof, γ = kein Hof.",f:function(b){return '<div class="pair">'+colPlate(b)+colClose(b)+'</div><div class="rb"><b>'+b.h+'.</b> '+b.cd+'</div>'+ckTable(b)+'<div class="hint">'+(b.mo?'Angaben für Blutagar bei 36 °C nach 48 h. Pilzkulturen werden bis zu 7 Tage beobachtet und nur unter der Sicherheitswerkbank geöffnet.':'Angaben für Schafblutagar nach 24 h bei 36 °C, sofern nicht anders genannt.')+'</div>'}},
 {id:"ca",gr:"Kultur",lb:"CAMP-Test",d:"S. aureus wird als waagerechter Strich auf Blutagar ausgestrichen, der Testkeim senkrecht dazu (ohne Berührung). Der CAMP-Faktor von S. agalactiae (Gruppe B) verstärkt das β-Hämolysin von S. aureus: pfeilspitzenförmige Hämolysezone.",f:campPlate},
 {id:"am",gr:"Kultur",lb:"Ammenphänomen (Satellitentest)",d:"Haemophilus braucht X-Faktor (Hämin) und V-Faktor (NAD). S. aureus setzt auf Blutagar NAD frei: H. influenzae wächst nur als Satelliten rund um den Strich.",f:satPlate},
 {id:"ks",gr:"Kultur",lb:"Keimschlauchtest (Hefen)",d:"Hefezellen in Serum, 2–3 h bei 37 °C. Candida albicans bildet Keimschläuche (Hyphen ohne Einschnürung am Zellansatz).",f:function(b){return b.a==="y"?kstSvg(b):'Nicht auswertbar. Der Test ist nur für Hefen vorgesehen.'}},
 {id:"k",gr:"Schnelltests",lb:"Katalase",d:"H₂O₂-Tropfen auf einer Kolonie. Katalase spaltet H₂O₂ in Wasser und O₂, also sofort Bläschen.",f:function(b){return sg(b.k)+(b.k===P?' (Bläschen)':' (keine Bläschen)')}},
 {id:"ko",gr:"Schnelltests",lb:"Koagulase",d:"Kaninchenplasma plus Keim. Freie Koagulase lässt das Plasma gerinnen, Leitnachweis für S. aureus.",f:function(b){return sg(b.ko)}},
 {id:"o",gr:"Schnelltests",lb:"Oxidase",d:"Teststreifen: Cytochrom-c-Oxidase oxidiert das Reagenz zu einem blau-violetten Farbstoff.",f:function(b){return sg(b.o)}},
+{id:"lf",gr:"Schnelltests",lb:"Lancefield-Latex-Agglutination",d:"Latexpartikel tragen Antikörper gegen die Gruppenantigene A, B, C, D, F und G. Der Extrakt des Keims verklumpt nur mit dem passenden Reagenz. S. pyogenes gehört zur Gruppe A, S. agalactiae zu B, Enterokokken zu D. Pneumokokken besitzen keine Lancefield-Gruppe.",f:function(b){return gpk(b)?lfSvg(b)+'<div class="rb">'+(b.lf?'<b>Agglutination mit Reagenz '+b.lf+':</b> Gruppe '+b.lf:'<b>Keine Agglutination.</b> Keine Lancefield-Gruppe')+'</div>':'Nicht auswertbar. Der Test ist für katalase-negative grampositive Kokken vorgesehen.'}},
 {id:"i",gr:"Biochemie",lb:"Indol",d:"Tryptophanase spaltet Tryptophan zu Indol, das mit Kovacs-Reagenz einen roten Ring bildet.",f:function(b){return sg(b.i)}},
 {id:"u",gr:"Biochemie",lb:"Urease",d:"Harnstoff wird zu Ammoniak gespalten, der pH steigt, Christensen-Agar schlägt von gelb nach pink um.",f:function(b){return sg(b.u)}},
 {id:"l",gr:"Biochemie",lb:"MacConkey (Laktose)",d:"Gallesalze und Kristallviolett hemmen Grampositive. Laktose-Fermenter (Säure, Neutralrot schlägt um) bilden rosa Kolonien, oft mit Fällungshof der Gallesalze. Nicht-Fermenter bleiben farblos und durchscheinend. Kein Wachstum: meist Gram-positive oder anspruchsvolle Keime.",f:function(b){return macPlate(b)+'<div class="rb">'+b.l+'</div>'}},
@@ -342,7 +441,7 @@ var T=[
 ];
 var $=function(s){return document.querySelector(s)};
 var st={cur:null,done:[],wrong:[],pts:100,total:0,round:0,solved:false,streak:0,inc:{},fresh:null,fb:""};
-function pick(){var pv=wpick();if(pv===st.cur)pv=wpick();st.cur=pv;st.pf=PA[pv.n][Math.floor(Math.random()*PA[pv.n].length)];st.mr=pv.n==='Staphylococcus aureus'&&Math.random()<.35;st.bad=0;st.open=1;st.sOk=0;st.sM=0;st.kont=0;st.sf='';st.so=sampleOpts(st.pf.s);st.big=null;st.fpg=0;st.pg=0;st.fflip='';st.flip='';st.ct='a';st.done=[];st.wrong=[];st.pts=100;st.solved=false;st.inc={};st.fb="";ms={ox:0,oy:0,z:1,rv:2,f:50,fo:50,cd:80};st.round++;draw()}
+function pick(){var pv=wpick();if(pv===st.cur)pv=wpick();st.cur=pv;st.pf=PA[pv.n][Math.floor(Math.random()*PA[pv.n].length)];st.mr=pv.n==='Staphylococcus aureus'&&Math.random()<.35;st.bad=0;st.open=1;st.sOk=0;st.sM=0;st.kont=0;st.sf='';st.so=sampleOpts(st.pf.s);st.big=null;st.fpg=0;st.pg=0;st.fflip='';st.flip='';st.ct='a';st.done=[];st.wrong=[];st.pts=100;st.solved=false;st.inc={};st.fb="";st.nid=String(Date.now());st.note="";ms={ox:0,oy:0,z:1,rv:2,f:50,fo:50,cd:80};st.round++;draw()}
 function panelHtml(ct,b,n,lock){var h='',g='';
 if(ct==='u'){h+='<div class="card"><h3>Untersuchung wählen <span class="hint">(je −8 Punkte)</span></h3>'+(lock?'<div class="msg no">Wähle zuerst in der Akte das Probenmaterial.</div>':'');
 T.forEach(function(t){if(t.gr!==g){if(g)h+='</div>';g=t.gr;h+='<div class="gh">'+g+'</div><div class="grid">'}h+='<button class="t" data-t="'+t.id+'"'+(st.done.indexOf(t.id)>-1||st.solved||lock?' disabled':'')+'>'+(st.done.indexOf(t.id)>-1?'✓ ':'')+t.lb+'</button>'});h+='</div></div>'}
@@ -356,13 +455,13 @@ h+='</div><p class="hint">Falsche Antwort: −15 Punkte. '+(n||st.solved?'':'Fü
 h+=st.solved?'<button class="go nx">Nächster Fall →</button>':'<button class="go2 nx" data-skip="1">Fall überspringen (Serie startet neu)</button>'}
 return h}
 function draw(){var b=st.cur,wide=innerWidth>=1000,ct=st.ct||'a',n=st.done.length,lock=st.sm&&!st.sOk,
-h='<div class="hdr2"><span>Runde <b>'+st.round+'</b></span><span>Fall <b>'+st.pts+'</b></span><span>Gesamt <b>'+st.total+'</b></span><span>Serie <b>'+st.streak+'</b></span></div>',
+h='<div class="hdr2"><span>Runde <b>'+st.round+'</b></span><span>Fall <b>'+st.pts+'</b></span><span>Gesamt <b>'+st.total+'</b></span><span>Serie <b>'+st.streak+'</b></span></div>'+rankLine(),
 tb=[['a','🗂️ Akte',lock?'!':''],['u','🧪 Test',n?String(n):''],['b','📄 Befund',n?String(n):''],['d','🎯 Diagnose',st.solved?'✓':'']];
 if(wide&&ct==='a'){ct='u';st.ct='u'}
 h+='<div class="ctabs">'+tb.filter(function(x){return !(wide&&x[0]==='a')}).map(function(x){return '<button class="'+(x[0]===ct?'on':'')+'" data-ct="'+x[0]+'">'+x[1]+(x[2]?'<span class="bd">'+x[2]+'</span>':'')+'</button>'}).join('')+'</div>';
-if(wide)h+='<div class="wide"><div class="wl">'+folder()+sampleCard()+'</div><div class="wr">'+panelHtml(ct,b,n,lock)+'</div></div>';
-else if(ct==='a')h+=folder()+sampleCard()+'<button class="go" data-ct="u"'+(lock?' disabled':'')+'>Weiter zu den Untersuchungen →</button>';
-else h+=panelHtml(ct,b,n,lock);
+if(wide)h+='<div class="wide"><div class="wl">'+folder()+sampleCard()+noteCard()+'</div><div class="wr">'+panelHtml(ct,b,n,lock)+'</div></div>';
+else if(ct==='a')h+=folder()+sampleCard()+noteCard()+'<button class="go" data-ct="u"'+(lock?' disabled':'')+'>Weiter zu den Untersuchungen →</button>';
+else h+=panelHtml(ct,b,n,lock)+noteCard();
 $('#game').innerHTML=h;anim();animNat();initMic()}
 $("#game").addEventListener("click",function(e){
 var t=e.target.closest("[data-t]"),o=e.target.closest("[data-b]"),ic=e.target.closest("[data-inc]");
@@ -385,15 +484,18 @@ if(ic){st.inc[ic.dataset.inc]=1;st.fresh=ic.dataset.inc;draw();setTimeout(functi
 if(t&&!st.solved){st.done.push(t.dataset.t);st.big=t.dataset.t;st.pg=st.done.length;st.flip='n';st.ct='b';st.pts=Math.max(0,st.pts-8);draw()}
 var tl=e.target.closest("[data-tile]");if(tl&&!t&&!o){var tid=tl.dataset.tile;if(st.big===tid){if(e.target.closest(".th")){st.big=null;draw()}}else{st.big=tid;draw()}return}
 if(o&&!st.solved){var ix=+o.dataset.b;
-if(B[ix]===st.cur){st.nw=!((SS[st.cur.n]||{}).sv||(SS[st.cur.n]||{}).ok);if(!st.bad)rec(st.cur.n,1);svRec(st.cur.n);st.solved=true;st.total+=st.pts;st.streak++;st.fb='<div class="msg ok"><b>Richtig!</b>'+(st.nw?' 🃏 Neue Sammelkarte!':'')+' +'+st.pts+' Punkte<br><i>'+st.cur.n+'</i>: '+st.cur.tip+'<br><span class="hint">'+D[st.cur.n].i+'</span>'+(st.mr?'<br><b>Cefoxitin-resistent: MRSA</b> (Methicillin-resistenter S. aureus). Isolierung und Meldung beachten.':'')+'<br><b>Schnellster Weg:</b> '+pathOf(st.cur.n)+'<br><span class="hint"><b>Entdeckung:</b> '+SB[st.cur.n].e+'<br><b>Infektion:</b> '+SB[st.cur.n].w+'</span>'+whyHtml(st.pf)+'</div>'}
-else{if(!st.bad){st.bad=1;rec(st.cur.n,0)}st.wrong.push(ix);st.pts=Math.max(0,st.pts-15);st.streak=0;st.fb='<div class="msg no"><b>Leider nein.</b> Das passt nicht zu den bisherigen Befunden. Führe weitere Untersuchungen durch.</div>'}
+if(B[ix]===st.cur){var fz=diffF(st.cur.n),nt=st.done.length,bo=st.bad?0:nt<=1?30:nt===2?20:nt===3?10:0,gain=Math.round((st.pts+bo)*fz),ax,pz,xt='';st.nw=!((SS[st.cur.n]||{}).sv||(SS[st.cur.n]||{}).ok);if(!st.bad)rec(st.cur.n,1);svRec(st.cur.n);st.solved=true;st.total+=gain;st.streak++;ax=award(gain,nt);pz=praise(nt,bo,ax);
+if(ax.nb.length)xt+='<br>🏅 Neues Abzeichen: '+ax.nb.map(function(g){return g.ic+' '+g.n}).join(', ');if(ax.up>-1)xt+='<br>'+RANKS[ax.up][2]+' Neuer Rang: <b>'+RANKS[ax.up][1]+'</b>!';if(ax.rt)xt+='<br>🏆 Neuer Rekord bei den Gesamtpunkten: '+RC.bt;if(ax.rs)xt+='<br>🔥 Neue längste Serie: '+RC.bs;
+st.fb='<div class="msg ok">'+mbox(pz.m,pz.t,xt)+'<b>Richtig!</b>'+(st.nw?' 🃏 Neue Sammelkarte!':'')+' +'+gain+' Punkte<br><span class="hint">Rechnung: '+st.pts+' Basis'+(bo?' + '+bo+' Effizienz-Bonus':'')+' × '+fz2(fz)+' Schwierigkeit'+(nt<=3&&!st.bad?'':'')+'</span><br><i>'+st.cur.n+'</i>: '+st.cur.tip+'<br><span class="hint">'+D[st.cur.n].i+'</span>'+(st.mr?'<br><b>Cefoxitin-resistent: MRSA</b> (Methicillin-resistenter S. aureus). Isolierung und Meldung beachten.':'')+'<br><b>Schnellster Weg:</b> '+pathOf(st.cur.n)+'<br><span class="hint"><b>Entdeckung:</b> '+SB[st.cur.n].e+'<br><b>Infektion:</b> '+SB[st.cur.n].w+'</span>'+whyHtml(st.pf)+'</div>'}
+else{if(!st.bad){st.bad=1;rec(st.cur.n,0)}st.wrong.push(ix);st.pts=Math.max(0,st.pts-15);var ws=st.streak,cm=pk2(['Kein Problem, genau dafür ist das Üben da.','Fehler gehören dazu. Schau dir die Befunde noch einmal an.','Nicht aufgeben, du bist näher dran, als du denkst!','Gut versucht! Gleich klappt es.']);st.streak=0;if(ws>=3)cm+=' Deine Serie von '+ws+' ist zu Ende, aber du kannst sofort eine neue starten.';if(st.wrong.length>=2)cm+=' Tipp: Im Reiter Baum siehst du den Weg durch die Tests, und die Akte enthält Hinweise.';st.fb='<div class="msg no">'+mbox('think',cm)+'<b>Leider nein.</b> Das passt nicht zu den bisherigen Befunden. Führe weitere Untersuchungen durch.</div>'}
 draw()}});
 var ms={ox:0,oy:0,z:1,rv:2,f:50,fo:50,cd:80},mc={},nz;
 function cells(b){if(mc[b.n])return mc[b.n];var r=R(b.n.length*31+b.n.charCodeAt(2)),L=[],n,j,k,x,y,a;
-for(n=0;n<(b.a==="s"?600:b.a==="h"?80:b.a==="k"?40:200);n++){x=r()*1200;y=r()*1200;a=r()*6.28;
+for(n=0;n<(b.a==="s"?600:b.a==="h"?80:b.a==="k"?40:b.a==="m"?36:200);n++){x=r()*1200;y=r()*1200;a=r()*6.28;
 if(b.a==="h"){k=5+Math.floor(r()*9);for(j=0;j<k;j++)L.push([x+(r()-.5)*40,y+(r()-.5)*40,0,5+r()*1.2])}
 else if(b.a==="k"){k=6+Math.floor(r()*8);for(j=0;j<k;j++){a+=(r()-.5)*.5;x+=Math.cos(a)*9.5;y+=Math.sin(a)*9.5;L.push([x,y,0,4.6])}}
 else if(b.a==="d"){L.push([x,y,a,4.4]);L.push([x+Math.cos(a)*9,y+Math.sin(a)*9,a,4.4])}
+else if(b.a==="m"){k=8+Math.floor(r()*8);for(j=0;j<k;j++){a+=(r()-.5)*.35;x+=Math.cos(a)*16;y+=Math.sin(a)*16;L.push([x,y,a,3.2])}}
 else L.push([x,y,a,b.a==="y"?8:3.2])}
 return mc[b.n]=L}
 function micDraw(c){var b=c.b,x=c.getContext("2d"),W=1200,z=ms.z,S=c.width,g=gp(b),cl=g?"#4a2a78":"#e0709c",cd=g?"#2c1550":"#b84577",hl=g?"#9a78c8":"#f6b3cc";
@@ -403,7 +505,7 @@ x.save();x.translate(-((ms.ox*z)%96),-((ms.oy*z)%96));x.fillStyle=x.createPatter
 var bl=Math.abs(ms.f-ms.fo)/100*MB[ms.rv]*1.2;if('filter' in x)x.filter='blur('+bl.toFixed(1)+'px)';else{x.shadowColor=cl;x.shadowBlur=bl*2}
 cells(b).forEach(function(p){var dx=((p[0]-ms.ox)%W+W)%W,dy=((p[1]-ms.oy)%W+W)%W;if(dx>W-30)dx-=W;if(dy>W-30)dy-=W;var sx=dx*z,sy=dy*z;if(sx<-20||sy<-20||sx>S+20||sy>S+20)return;var r=p[3]*z;
 x.save();x.translate(sx,sy);x.rotate(p[2]);x.beginPath();
-if(b.a==="s")x.ellipse(0,0,7*z*(b.sz||1),3.2*z*(b.sz||1),0,0,6.3);else if(b.a==="d")x.ellipse(0,0,r*1.1,r*.92,0,0,6.3);else x.arc(0,0,r,0,6.3);
+if(b.a==="s")x.ellipse(0,0,7*z*(b.sz||1),3.2*z*(b.sz||1),0,0,6.3);else if(b.a==="d")x.ellipse(0,0,r*1.1,r*.92,0,0,6.3);else if(b.a==="m")x.ellipse(0,0,r*3.1,r*.95,0,0,6.3);else x.arc(0,0,r,0,6.3);
 x.fillStyle=cl;x.fill();x.lineWidth=z;x.strokeStyle=cd;x.stroke();x.beginPath();x.arc(-r*.2,-r*.25,r*.3,0,6.3);x.fillStyle=hl;x.globalAlpha=.4;x.fill();x.restore()});
 x.filter='none';x.shadowBlur=0;x.fillStyle='rgba(0,0,0,'+((1-ms.cd/100)*.5)+')';x.fillRect(0,0,S,S);
 var v=x.createRadialGradient(S/2,S/2,S*.35,S/2,S/2,S/2);v.addColorStop(0,"rgba(0,0,0,0)");v.addColorStop(1,"rgba(0,0,0,.45)");x.fillStyle=v;x.fillRect(0,0,S,S);x.restore()}
@@ -412,12 +514,13 @@ c.onpointerdown=function(e){d=[e.clientX,e.clientY];c.setPointerCapture(e.pointe
 c.onpointermove=function(e){if(!d)return;var k=c.width/c.getBoundingClientRect().width;ms.ox-=(e.clientX-d[0])*k/ms.z;ms.oy-=(e.clientY-d[1])*k/ms.z;d=[e.clientX,e.clientY];micDraw(c)};
 c.onpointerup=c.onpointercancel=function(){d=null}})}
 var NM='ph',af2;
-function natInit(c){var b=B.filter(function(x){return x.n===c.dataset.n})[0],r=R(b.n.length*19+5),L=[],i,j,k,n=b.a==='s'?16:b.a==='y'?9:10,e,lk;c.b=b;
+function natInit(c){var b=B.filter(function(x){return x.n===c.dataset.n})[0],r=R(b.n.length*19+5),L=[],i,j,k,n=b.a==='s'?16:b.a==='y'?9:b.a==='m'?6:10,e,lk;c.b=b;
 for(i=0;i<n;i++){e={x:r()*300,y:r()*300,a:r()*6.28,m:[]};
 if(b.a==='h'){k=5+Math.floor(r()*5);for(j=0;j<k;j++)e.m.push([(r()-.5)*22,(r()-.5)*22,4.5,4.5,0])}
 else if(b.a==='k'){k=5+Math.floor(r()*5);for(j=0;j<k;j++)e.m.push([(j-k/2)*9,Math.sin(j/1.5)*3,4.2,4.2,0])}
 else if(b.a==='d')e.m.push([-4.5,0,4.4,3.8,0],[4.5,0,4.4,3.8,0]);
 else if(b.a==='y'){e.m.push([0,0,9,7,0]);if(r()<.6)e.m.push([12,-3,4,3.4,0])}
+else if(b.a==='m'){k=8+Math.floor(r()*5);for(j=0;j<k;j++)e.m.push([(j-k/2)*13,Math.sin(j/1.7)*5,7,2.4,0])}
 else e.m.push([0,0,7*(b.sz||1),3*(b.sz||1),0]);
 L.push(e)}
 c.L=L;c.sp=[];
@@ -437,8 +540,44 @@ cs.forEach(function(c){c.p=[];for(var i=0;i<16;i++)c.p.push({x:Math.random()*c.w
 (function f(){cs.forEach(function(c){var x=c.getContext("2d"),m=c.dataset.m==="1",rod=c.dataset.r==="1";x.fillStyle="#26303c";x.fillRect(0,0,c.width,c.height);x.fillStyle="#e8edf3";
 c.p.forEach(function(p){if(m){p.a+=(Math.random()-.5)*.5;p.x+=Math.cos(p.a)*2;p.y+=Math.sin(p.a)*2}else{p.x+=(Math.random()-.5)*.9;p.y+=(Math.random()-.5)*.9}
 p.x=(p.x+c.width)%c.width;p.y=(p.y+c.height)%c.height;x.beginPath();if(rod)x.ellipse(p.x,p.y,6,2.4,p.a,0,6.3);else x.arc(p.x,p.y,3.6,0,6.3);x.fill()})});af=requestAnimationFrame(f)})()}
-var SK='kd-stats',SS={};try{SS=JSON.parse(localStorage.getItem(SK)||'{}')}catch(e){}
+var PR={list:[{id:'p1',name:'Ich'}],cur:'p1'};
+try{var pj=JSON.parse(localStorage.getItem('kd-profiles')||'null');if(pj&&Array.isArray(pj.list)){var pl=pj.list.filter(function(p){return p&&typeof p.id==='string'&&/^p\d{1,3}$/.test(p.id)&&typeof p.name==='string'&&p.name.trim()}).slice(0,8).map(function(p){return {id:p.id,name:p.name.replace(/[<>&"'`]/g,'').slice(0,20)}});if(pl.length){PR.list=pl;PR.cur=pl.some(function(p){return p.id===pj.cur})?pj.cur:pl[0].id}}}catch(e){}
+var PSF=PR.cur==='p1'?'':'-'+PR.cur;
+function prSave(){try{localStorage.setItem('kd-profiles',JSON.stringify(PR))}catch(e){}}
+var SK='kd-stats'+PSF,SS={};try{SS=JSON.parse(localStorage.getItem(SK)||'{}')}catch(e){}
 function rec(n,ok){var o=SS[n]||(SS[n]={ok:0,bad:0});if(ok)o.ok++;else o.bad++;try{localStorage.setItem(SK,JSON.stringify(SS))}catch(e){}}
+var RK='kd-rec'+PSF,RC={bt:0,bs:0,life:0,n:0,bd:{}};
+var RANKS=[[0,'Praktikum','🧫'],[300,'Azubi','🔬'],[800,'Laborassistenz','🧪'],[1600,'MTL','🥼'],[3000,'Erfahrene MTL','🎯'],[5000,'Schichtleitung','📋'],[8000,'Laborleitung','🏆']];
+var BDG=[{id:'first',ic:'🌱',n:'Erster Fall',d:'Löse deinen ersten Fall.'},{id:'clean',ic:'✨',n:'Sauberer Weg',d:'Richtig im ersten Versuch und mit höchstens 3 Tests.'},{id:'f5',ic:'🔥',n:'5 ohne Fehler',d:'5 Fälle hintereinander ohne falsche Antwort.'},{id:'f10',ic:'⚡',n:'10er-Serie',d:'10 Fälle hintereinander ohne falsche Antwort.'},{id:'all',ic:'🃏',n:'Alle '+B.length+' Keime',d:'Jeden Keim mindestens einmal gelöst.'},{id:'pro',ic:'⭐',n:'Profi-Karte',d:'Einen Keim auf 3 Sterne bringen.'},{id:'mrsa',ic:'🛡️',n:'MRSA erkannt',d:'Einen MRSA-Fall mit dem Cefoxitin-Test lösen.'},{id:'s25',ic:'🧫',n:'25 Fälle',d:'25 Fälle gelöst.'},{id:'s100',ic:'🏅',n:'100 Fälle',d:'100 Fälle gelöst.'},{id:'tech',ic:'🔧',n:'Techniker',d:'20 Fragen aus den Techniken richtig beantwortet.'}];
+function recClean(o){o=o&&typeof o==='object'?o:{};var r={bt:bkNum(o.bt,0,9999999),bs:bkNum(o.bs,0,99999),life:bkNum(o.life,0,99999999),n:bkNum(o.n,0,999999),bd:{},tq:{}};if(o.tq&&typeof o.tq==='object')Object.keys(o.tq).slice(0,400).forEach(function(k){if(/^[a-z]{2,3}_[sf]\d{1,2}$/.test(k))r.tq[k]=1});if(o.bd&&typeof o.bd==='object')BDG.forEach(function(g){if(o.bd[g.id]===1||o.bd[g.id]===true)r.bd[g.id]=1});return r}
+try{RC=recClean(JSON.parse(localStorage.getItem(RK)||'{}'))}catch(e){}
+var BT0=RC.bt,BS0=RC.bs,RTD=0,RSD=0;
+function recSave(){try{localStorage.setItem(RK,JSON.stringify(RC))}catch(e){}}
+function rankOf(p){var i=0;RANKS.forEach(function(r,k){if(p>=r[0])i=k});return i}
+function fz2(x){return String(x).replace('.',',')}
+function diffF(n){var L=pathOf(n).split(' → ').length,f=1+.1*(L-4),o=SS[n]||{ok:0,bad:0},t=o.ok+o.bad,a=t?o.ok/t:1;if(t>=3){if(a<.5)f+=.2;else if(a<.75)f+=.1;else if(a>=.9&&o.ok>=5)f-=.1}return Math.round(Math.min(1.5,Math.max(.8,f))*100)/100}
+function award(gain,nt){var old=rankOf(RC.life),pb=RC.bt,ps=RC.bs,got=0,pro=false,nb=[],k;
+RC.life+=gain;RC.n++;if(st.total>RC.bt)RC.bt=st.total;if(st.streak>RC.bs)RC.bs=st.streak;
+B.forEach(function(b){var o=SS[b.n]||{};if((o.sv||0)>0||o.ok>0)got++;if(o.ok>=5&&o.ok/Math.max(1,o.ok+(o.bad||0))>=.8)pro=true});
+k={first:true,clean:!st.bad&&nt<=3,f5:st.streak>=5,f10:st.streak>=10,all:got>=B.length,pro:pro,mrsa:!!st.mr&&st.cur.n==='Staphylococcus aureus'&&st.done.indexOf('cf')>-1,s25:RC.n>=25,s100:RC.n>=100};
+BDG.forEach(function(g){if(k[g.id]&&!RC.bd[g.id]){RC.bd[g.id]=1;nb.push(g)}});
+recSave();return {nb:nb,up:rankOf(RC.life)>old?rankOf(RC.life):-1,rt:BT0>0&&!RTD&&st.total>BT0?(RTD=1):0,rs:BS0>=3&&!RSD&&st.streak>BS0?(RSD=1):0}}
+function pk2(L){return L[Math.floor(Math.random()*L.length)]}
+function praise(nt,bo,ax){var s=st.streak,m=[3,5,10,15,20,25,30].indexOf(s)>-1;
+if(ax.nb.length||ax.up>-1||ax.rt||ax.rs)return {m:'wow',t:pk2(['Wahnsinn, das war richtig gut!','Mega! Darauf darfst du stolz sein.','Das ist ein echter Meilenstein!'])};
+if(m)return {m:'cheer',t:pk2(['🔥 '+s+' Fälle in Folge! Das sitzt.','Serie '+s+'! Du bist richtig im Flow.'])};
+if(!st.bad&&nt<=2)return {m:'cheer',t:pk2(['Stark! Nur '+nt+(nt===1?' Test':' Tests')+' gebraucht. Das ist echtes Laborgespür.','Sehr effizient: kurzer Weg, sicheres Ergebnis!'])};
+if(st.bad)return {m:'happy',t:pk2(['Drangeblieben und gelöst! Aus Fehlern lernt man am meisten.','Nach dem Fehler richtig kombiniert. Genau so lernt man.','Gut, dass du nicht aufgegeben hast!'])};
+return {m:'happy',t:pk2(['Sauber gelöst. Weiter so!','Richtig kombiniert, die Befunde passen zusammen.','Gut gemacht!','Das war solide Detektivarbeit.'])}}
+function mascot(m){var mo=m==='cheer'||m==='wow'?'<ellipse cx="244" cy="362" rx="26" ry="'+(m==='wow'?22:17)+'" fill="#1f2937"/><ellipse cx="244" cy="372" rx="15" ry="8" fill="#f472b6"/>':m==='think'?'<path d="M224 360 q20 -12 40 0" fill="none" stroke="#1f2937" stroke-width="9" stroke-linecap="round"/>':'<path d="M222 350 q22 24 44 0" fill="none" stroke="#1f2937" stroke-width="9" stroke-linecap="round"/>',
+ex=m==='wow'?'<path d="M96 120 l8 20 l22 2 l-17 14 l6 21 l-19 -12 l-19 12 l6 -21 l-17 -14 l22 -2 z" fill="#fbbf24"/><path d="M380 100 l6 14 l15 2 l-12 10 l4 15 l-13 -8 l-13 8 l4 -15 l-12 -10 l15 -2 z" fill="#fbbf24"/>':m==='cheer'?'<path d="M104 126 l6 14 l15 2 l-12 10 l4 15 l-13 -8 l-13 8 l4 -15 l-12 -10 l15 -2 z" fill="#fbbf24"/>':m==='think'?'<path d="M340 240 q14 22 0 34 q-14 -12 0 -34 z" fill="#7dd3fc"/>':'',
+br=m==='think'?'<path d="M178 262 q22 -14 44 -4" fill="none" stroke="#1f2937" stroke-width="7" stroke-linecap="round"/><path d="M308 262 q-22 -14 -44 -4" fill="none" stroke="#1f2937" stroke-width="7" stroke-linecap="round"/>':'';
+return '<svg class="mas-s" viewBox="70 80 380 400" aria-hidden="true"><g fill="#7c3aed"><circle cx="132" cy="262" r="22"/><circle cx="118" cy="330" r="20"/><circle cx="150" cy="392" r="20"/><circle cx="334" cy="414" r="20"/><circle cx="352" cy="226" r="22"/><circle cx="176" cy="214" r="18"/></g><ellipse cx="248" cy="440" rx="120" ry="14" fill="#000" opacity=".14"/><circle cx="244" cy="304" r="128" fill="#a78bfa"/><ellipse cx="205" cy="250" rx="52" ry="30" fill="#fff" opacity=".18"/><ellipse cx="200" cy="300" rx="27" ry="33" fill="#fff"/><ellipse cx="286" cy="300" rx="27" ry="33" fill="#fff"/><circle cx="207" cy="308" r="16" fill="#1f2937"/><circle cx="279" cy="308" r="16" fill="#1f2937"/><circle cx="213" cy="300" r="6" fill="#fff"/><circle cx="285" cy="300" r="6" fill="#fff"/><ellipse cx="160" cy="346" rx="19" ry="12" fill="#f9a8d4" opacity=".85"/><ellipse cx="328" cy="346" rx="19" ry="12" fill="#f9a8d4" opacity=".85"/>'+br+mo+'<ellipse cx="244" cy="206" rx="112" ry="26" fill="#7c4a1e"/><path d="M164 200 q4 -96 80 -96 q76 0 80 96 z" fill="#92602b"/><path d="M166 192 q78 22 156 0 l2 18 q-80 24 -160 0 z" fill="#1f2937"/><path d="M214 112 q30 -14 60 0" fill="none" stroke="#7c4a1e" stroke-width="10" stroke-linecap="round"/><line x1="392" y1="426" x2="426" y2="460" stroke="#92400e" stroke-width="26" stroke-linecap="round"/><circle cx="356" cy="388" r="56" fill="#fff" fill-opacity=".35"/><circle cx="356" cy="388" r="56" fill="none" stroke="#fbbf24" stroke-width="18"/>'+ex+'</svg>'}
+function mbox(m,t,x){return '<div class="mas '+m+'">'+mascot(m)+'<div class="bub"><b>'+t+'</b>'+(x||'')+'</div></div>'}
+function rankLine(){var i=rankOf(RC.life),nx=RANKS[i+1];return '<div class="rkl"><span class="pfc" data-pfgo="1" role="button">👤 '+esc(pfName())+'</span> · '+RANKS[i][2]+' <b>'+RANKS[i][1]+'</b> · '+RC.life+' P'+(nx?' · noch '+(nx[0]-RC.life)+' bis '+nx[1]:' · höchster Rang')+'</div>'}
+function rankCard(){var i=rankOf(RC.life),nx=RANKS[i+1],pc=nx?Math.round(100*(RC.life-RANKS[i][0])/(nx[0]-RANKS[i][0])):100,nb=Object.keys(RC.bd).length,
+sp=!RC.n?'Löse deinen ersten Fall, dann starten die Abzeichen!':nx?'Noch '+(nx[0]-RC.life)+' Punkte bis '+nx[2]+' '+nx[1]+'. Du schaffst das!':'Du bist Laborleitung! Mehr geht nicht, nur noch Rekorde jagen.';
+return '<div class="card"><h3>'+RANKS[i][2]+' Rang: '+RANKS[i][1]+'</h3>'+mbox(nb>=BDG.length?'wow':'happy',sp)+'<p class="hint">'+RC.life+' Punkte insgesamt'+(nx?'. Nächster Rang: '+nx[2]+' '+nx[1]+' ab '+nx[0]+' Punkten.':'.')+'</p><div class="bar"><i style="width:'+pc+'%"></i></div><p class="hint"><b>Rekorde:</b> Gesamtpunkte in einer Sitzung <b>'+RC.bt+'</b> · längste Serie <b>'+RC.bs+'</b> · gelöste Fälle <b>'+RC.n+'</b></p><h3 style="margin-top:10px">Abzeichen ('+nb+' von '+BDG.length+')</h3><div class="bgs">'+BDG.map(function(g){return '<div class="bg1 '+(RC.bd[g.id]?'on':'off')+'"><span>'+g.ic+'</span><b>'+g.n+'</b><i>'+g.d+'</i></div>'}).join('')+'</div></div>'}
 function wpick(){var w=B.map(function(b){var o=SS[b.n]||{ok:0,bad:0};return 1+4*(o.bad+1)/(o.ok+o.bad+2)}),t=w.reduce(function(a,c){return a+c},0),r=Math.random()*t,i=0;for(;i<B.length-1;i++){r-=w[i];if(r<=0)break}return B[i]}
 function shuf(a){return a.sort(function(){return Math.random()-.5})}
 function satPlate(b){var r=R(b.n.length*5),s='<svg viewBox="0 0 150 150" class="im sq"><circle cx="75" cy="75" r="70" fill="#8e2b2b"/><rect x="70" y="25" width="10" height="100" rx="5" fill="#e3b73f"/>',i,x,y,d,a;
@@ -496,6 +635,8 @@ if(/Ägypten/.test(tx))set('rei','Ägypten, vor vier Tagen zurückgekehrt (Stree
 if(/Kita/.test(tx))note('job','Kita-Ausbruch: Schmierinfektion über Spielzeug und Hände.');
 if(/Wohngemeinschaft/.test(tx))set('ort',pk(CT)+', Wohngemeinschaft','Enger Kontakt und gemeinsame Toilette: fäkal-orale Übertragung.');
 if(/Wohnheim/.test(tx))set('ort',pk(CT)+', Studentenwohnheim','Enger Kontakt in Gemeinschaftsunterkünften: Tröpfcheninfektion.');
+if(/Baustelle|Umbau/.test(tx))set('ort',pk(CT)+', Klinikum (Station neben einer Baustelle)','Bauarbeiten wirbeln Schimmelpilzsporen auf.');
+if(/Kompost/.test(tx))set('hob','Gärtnern, Kompost umsetzen','Im Kompost wachsen viele Schimmelpilze, die Sporen werden eingeatmet.');
 if(/Whirlpool/.test(tx))set('hob','Schwimmen, Whirlpool','Feuchtkeime wie Pseudomonas wachsen in Wasser und Whirlpools.');
 if(m=c.v.match(/nicht gegen (\S+) geimpft/))set('imp',m[1]+': nicht geimpft','Ohne Impfung fehlt der Schutz vor bekapselten Keimen.');
 else if(/[Nn]icht geimpft/.test(c.v))set('imp','keine Impfungen bisher','Fehlender Impfschutz erhöht das Risiko für bekapselte Keime (z. B. Hib, Pneumokokken, Meningokokken).');
@@ -506,7 +647,7 @@ if(/Pflegeheimbewohner|Pflegeheim,/.test(c.v))note('job','Pflegeheim: Katheter, 
 if(/Dialysepatientin/.test(c.v))note('job','Der Dialyse-Zugang ist eine Eintrittspforte für Hautkeime.');
 if(/Raucher/.test(c.v))note('sub','Rauchen schädigt die Flimmerhärchen der Atemwege.');
 if(/Alkohol/.test(c.v))note('sub','Alkoholkrankheit schwächt Abwehr und Lunge.');
-var MD=[[/Inhalationskortikoide/,'Inhalatives Kortikoid täglich','Kortikoide schwächen die Abwehr der Mundschleimhaut: Soor.'],[/Cephalosporine/,'Cephalosporin (Ceftriaxon) i. v.','Cephalosporine selektieren Keime mit AmpC-Betalaktamase (z. B. Enterobacter).'],[/Breitspektrum/,'Breitspektrum-Antibiotikum i. v.','Breitspektrum-Antibiotika fördern Pilze und resistente Keime.'],[/Antibiotika-Prophylaxe/,'perioperative Antibiotikaprophylaxe','Antibiotika selektieren resistente Keime der Flora.'],[/Antibiotikatherapie/,'Antibiotikum vor einer Woche (abgeschlossen)','Nach Antibiotika vermehren sich Hefen in der Schleimhautflora.'],[/Antibiotika/,'wiederholt Antibiotika','Wiederholte Antibiotika selektieren resistente Keime.'],[/Diabetes/,'Metformin 1000 mg 1-0-1','Diabetes schwächt Abwehr und Wundheilung.'],[/COPD|Asthma/,'Inhalativ: Salbutamol bei Bedarf','Chronische Lungenerkrankung: häufige Atemwegsinfekte.'],[/Chemotherapie/,'Chemotherapie nach Schema','Die Chemotherapie schwächt die Abwehr, der Port ist eine Eintrittspforte.'],[/Dialyse/,'Dialyse 3x pro Woche','Der Dialyse-Zugang ist eine Eintrittspforte.'],[/Herzklappe/,'Gerinnungshemmer (Marcumar)','Ein Herzklappenersatz erhöht das Risiko einer Endokarditis.']],q;
+var MD=[[/Inhalationskortikoide/,'Inhalatives Kortikoid täglich','Kortikoide schwächen die Abwehr der Mundschleimhaut: Soor.'],[/Cephalosporine/,'Cephalosporin (Ceftriaxon) i. v.','Cephalosporine selektieren Keime mit AmpC-Betalaktamase (z. B. Enterobacter).'],[/Kortikoid|Kortison|Prednis/,'Hochdosierte Kortikoide','Kortikoide schwächen die Abwehr und fördern das Wachstum von Pilzen.'],[/Breitspektrum/,'Breitspektrum-Antibiotikum i. v.','Breitspektrum-Antibiotika fördern Pilze und resistente Keime.'],[/Antibiotika-Prophylaxe/,'perioperative Antibiotikaprophylaxe','Antibiotika selektieren resistente Keime der Flora.'],[/Antibiotikatherapie/,'Antibiotikum vor einer Woche (abgeschlossen)','Nach Antibiotika vermehren sich Hefen in der Schleimhautflora.'],[/Antibiotika/,'wiederholt Antibiotika','Wiederholte Antibiotika selektieren resistente Keime.'],[/Diabetes/,'Metformin 1000 mg 1-0-1','Diabetes schwächt Abwehr und Wundheilung.'],[/COPD|Asthma/,'Inhalativ: Salbutamol bei Bedarf','Chronische Lungenerkrankung: häufige Atemwegsinfekte.'],[/Chemotherapie/,'Chemotherapie nach Schema','Die Chemotherapie schwächt die Abwehr (Neutropenie), der Port ist eine Eintrittspforte.'],[/Dialyse/,'Dialyse 3x pro Woche','Der Dialyse-Zugang ist eine Eintrittspforte.'],[/Herzklappe/,'Gerinnungshemmer (Marcumar)','Ein Herzklappenersatz erhöht das Risiko einer Endokarditis.']],q;
 for(q=0;q<MD.length;q++)if(MD[q][0].test(c.v)){set('med',MD[q][1],MD[q][2]);break}
 o.rel=rel;return o}
 function whyHtml(c){var x=cx(c),L={pet:'Tierkontakt',rei:'Reise',ort:'Wohnort',hob:'Hobbys',al:'Allergien',imp:'Impfstatus',med:'Dauermedikation',sub:'Rauchen/Alkohol',job:'Beruf'},used={},h,th;
@@ -558,7 +699,7 @@ if(n)h+='<div class="fnav"><button data-pg="'+(pg-1)+'"'+(pg?'':' disabled')+'>�
 return h+'</div>'}
 function svRec(n){var o=SS[n]||(SS[n]={ok:0,bad:0});o.sv=(o.sv||0)+1;try{localStorage.setItem(SK,JSON.stringify(SS))}catch(e){}}
 function openOv(b){var o=SS[b.n]||{ok:0,bad:0},t=o.ok+o.bad,r=t?o.ok/t:0,s=o.ok>=5&&r>=.8?3:o.ok>=3&&r>=.6?2:1,d=D[b.n],k=SB[b.n];
-$('#ov').innerHTML='<div class="ovc"><div style="text-align:center">'+gram(b)+'<h3><i>'+b.n+'</i></h3><div style="color:#f5b301;font-size:1.3rem;letter-spacing:2px">'+'★'.repeat(s)+'☆'.repeat(3-s)+'</div><div class="hint">'+b.g+'</div></div><p>'+b.tip+' <button class="go2" data-say="ov">🔊</button></p><p><b>Entdeckung:</b> '+k.e+'</p><p><b>Gattung/Art:</b> '+k.g+'</p><p><b>Infektion:</b> '+k.w+'</p><p><b>Mikroskop:</b> '+d.m+'</p><p><b>Kolonie:</b> '+b.h+'. '+b.cd+'</p><p><b>Auf anderen Medien:</b> '+d.c+'</p><p><b>Abgrenzung:</b> '+AB[b.n]+'</p><p><b>Klinik:</b> '+d.i+'</p>'+ckTable(b)+qhHtml(b)+'<button class="go2" data-v3="cell" data-bn="'+B.indexOf(b)+'">🔄 Zelle in 3D</button> <button class="go2" data-v3="plate" data-bn="'+B.indexOf(b)+'">🔄 Petrischale in 3D</button><button class="go" data-x="1">Schließen</button></div>';$('#ov').hidden=false}
+$('#ov').innerHTML='<div class="ovc"><div style="text-align:center">'+gram(b)+'<h3><i>'+b.n+'</i></h3><div style="color:#f5b301;font-size:1.3rem;letter-spacing:2px">'+'★'.repeat(s)+'☆'.repeat(3-s)+'</div><div class="hint">'+b.g+'</div></div><p>'+b.tip+' <button class="go2" data-say="ov">🔊</button></p><p><b>Entdeckung:</b> '+k.e+'</p><p><b>Gattung/Art:</b> '+k.g+'</p><p><b>Infektion:</b> '+k.w+'</p><p><b>Mikroskop:</b> '+d.m+'</p><p><b>Kolonie:</b> '+b.h+'. '+b.cd+'</p><p><b>Auf anderen Medien:</b> '+d.c+'</p><p><b>Abgrenzung:</b> '+AB[b.n]+'</p><p><b>Klinik:</b> '+d.i+'</p>'+ckTable(b)+qhHtml(b)+cnHtml(b)+'<button class="go2" data-v3="cell" data-bn="'+B.indexOf(b)+'">🔄 Zelle in 3D</button> <button class="go2" data-v3="plate" data-bn="'+B.indexOf(b)+'">🔄 Petrischale in 3D</button><button class="go" data-x="1">Schließen</button></div>';$('#ov').hidden=false}
 $('#album').addEventListener('click',function(e){var c=e.target.closest('[data-al]');if(!c||c.classList.contains('lock'))return;openOv(B[+c.dataset.al])});
 $('#ov').addEventListener('click',function(e){if(e.target===this||e.target.closest('[data-x]'))this.hidden=true});
 var MB=[1.5,2.5,4,7];
@@ -605,10 +746,11 @@ pts=[];for(t=0;t<=1.001;t+=.02)pts.push(new T.Vector3(.07*Math.cos(t*30),t*1.7,.
 else if(b.a==='h'){for(i=0;i<9;i++)add(S,(r()-.5)*1.6,(r()-.5)*1.6,(r()-.5)*1.6,.4,.4,.4);sh2(1.5,1.5,1.5)}
 else if(b.a==='k'){for(i=0;i<8;i++)add(S,(i-3.5)*.62,Math.sin(i*.8)*.3,0,.31,.31,.31);sh2(2.7,.6,.6)}
 else if(b.a==='d'){add(S,-.42,0,0,.42,.4,.4);add(S,.42,0,0,.42,.4,.4);sh2(1.1,.65,.65)}
+else if(b.a==='m'){for(i=0;i<5;i++)add(new T.CylinderGeometry(.3,.3,.95,20),(i-2)*.97,Math.sin(i*1.3)*.12,0,1,1,1,Math.PI/2);sh2(3.1,.5,.5)}
 else{add(S,0,0,0,.95,.8,.8);add(S,1.1,.4,0,.38,.38,.38);sh2(1.7,1,1)}
-tx.innerHTML='<b>'+(gpos?'Gram-positiv: ':'Gram-negativ: ')+'</b>'+(gpos?'dicke Peptidoglycanschicht':'dünne Peptidoglycanschicht mit äußerer Membran')+'. Ziehe zum Drehen.';
+tx.innerHTML=(b.a==='y'||b.a==='m')?'<b>Pilzzelle: </b>Zellwand aus Chitin und Glucanen. Färbt sich im Gram-Präparat trotzdem violett. Ziehe zum Drehen.':'<b>'+(gpos?'Gram-positiv: ':'Gram-negativ: ')+'</b>'+(gpos?'dicke Peptidoglycanschicht':'dünne Peptidoglycanschicht mit äußerer Membran')+'. Ziehe zum Drehen.';
 ui.innerHTML=BT(['g','▶ Gram-Färbung'])+BT(['k','Kapselfärbung'])+BT(['f','Geißelfärbung'])+BT(['w','Zellwand-Querschnitt']);
-ui.onclick=function(e){var m=e.target.dataset.m,q=0;if(m==='g'){clearInterval(V3.iv);setS(0);V3.iv=setInterval(function(){q++;if(q>4){clearInterval(V3.iv);return}setS(q)},2400)}if(m==='k'){if(KAP)shell.visible=!shell.visible;else tx.innerHTML='<b>Keine Kapsel nachweisbar.</b>'}if(m==='f'){if(fgs.length)fgs.forEach(function(q){q.visible=!q.visible});else tx.innerHTML='<b>Keine Geißeln nachweisbar.</b>'}if(m==='w')tx.innerHTML=wallSvg(gpos)};
+ui.onclick=function(e){var m=e.target.dataset.m,q=0;if(m==='g'){clearInterval(V3.iv);setS(0);V3.iv=setInterval(function(){q++;if(q>4){clearInterval(V3.iv);return}setS(q)},2400)}if(m==='k'){if(KAP)shell.visible=!shell.visible;else tx.innerHTML='<b>Keine Kapsel nachweisbar.</b>'}if(m==='f'){if(fgs.length)fgs.forEach(function(q){q.visible=!q.visible});else tx.innerHTML='<b>Keine Geißeln nachweisbar.</b>'}if(m==='w')tx.innerHTML=(b.a==='y'||b.a==='m')?'<b>Pilzzellwand:</b> Chitin und β-Glucane statt Peptidoglycan. Pilze sind Eukaryoten mit Zellkern.':wallSvg(gpos)};
 tick=function(){mats.forEach(function(mt){mt.color.lerp(tc,.05)});fl.forEach(function(q){q.rotation.y+=.15});if(auto)ry+=.006}}
 else if(kind==='tubeK'||kind==='tubeS'){var isK=kind==='tubeK',gn2=gp(b)||b.nok,Yc=0xe8c52e,Rc=0xd9462b,meds=[],bubs=[],lit=false,y0=-.3,y1=.95,rr=.45,yt=1.1,cp=null,base=null,cut,surf,lp,hl,glass,rim,
 lat=function(rad,top){var pp=[new T.Vector2(rad,top)],q,an;for(q=0;q<=10;q++){an=q/10*Math.PI/2;pp.push(new T.Vector2(rad*Math.cos(an),-1.6-rad*Math.sin(an)))}return new T.LatheGeometry(pp,48)},
@@ -639,11 +781,11 @@ cv.onpointerup=cv.onpointercancel=function(){dr=null};
 var SZ={s:0,t:0,iv:0,pl:0},STP=['Öse im Brenner ausglühen, dann abkühlen lassen','Probenmaterial mit der kalten Öse aufnehmen','1. Quadrant: dicht im Zickzack ausstreichen','Öse ausglühen und abkühlen lassen','2. Quadrant: Mit der frischen Öse am Ende des 1. Ausstrichs ansetzen, Keime mitnehmen und im 2. Quadranten ausstreichen','Öse erneut ausglühen und abkühlen','3. Quadrant: Mit der frischen Öse am Ende des 2. Ausstrichs ansetzen, Keime mitnehmen und im 3. Quadranten ausstreichen','Platte kopfstehend (Deckel unten) 24 h bei 36 °C bebrüten: Einzelkolonien im 3. Quadranten'];
 function zig(x0,x1,y0,y1,n){var p=[],i;for(i=0;i<=n;i++)p.push([x0+(x1-x0)*i/n,i%2?y1:y0]);return p}
 var QP={2:zig(30,120,26,62,13),4:[[120,62]].concat(zig(118,84,82,128,10)),6:[[84,82]].concat(zig(80,26,86,128,9))};
-function szCard(){return '<div class="card"><h3>Ausstrich-Technik (Dreiquadranten)</h3><canvas id="szc" width="300" height="300" class="szc"></canvas><div id="szt" class="hint"></div><div class="szb"><button data-sz="p">▶ Abspielen</button><button data-sz="n">Weiter ▶</button><button data-sz="r">Neu</button></div></div>'}
+function szCard(){return '<div class="card"><h3>Ausstrich-Technik (Dreiquadranten)</h3><canvas id="szc" width="300" height="300" class="szc"></canvas><div id="szt" class="hint"></div><div class="szb"><button data-sz="p">▶ Start</button><button data-sz="n">Weiter ▶</button><button data-sz="r">↺ Neu</button></div></div>'}
 function drawSz(){var c=$('#szc');if(!c){clearInterval(SZ.iv);return}var x=c.getContext('2d'),s=SZ.s,t=SZ.t,r=R(7),i,tip=null,n,pos,ix,fr,p0,fy;
 x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,300,300);x.scale(2,2);x.beginPath();x.arc(75,75,70,0,6.3);x.fillStyle='#e9cf94';x.fill();x.strokeStyle='rgba(255,255,255,.7)';x.lineWidth=2;x.stroke();
 x.setLineDash([3,3]);x.strokeStyle='rgba(0,0,0,.25)';x.lineWidth=.8;x.beginPath();x.moveTo(8,72);x.lineTo(142,72);x.moveTo(75,72);x.lineTo(75,142);x.stroke();x.setLineDash([]);
-x.fillStyle='rgba(0,0,0,.4)';x.font='8px sans-serif';x.fillText('1',16,22);x.fillText('3',24,138);x.fillText('2',126,138);x.strokeStyle='rgba(140,100,40,.65)';x.lineWidth=1.2;
+x.fillStyle='rgba(255,255,255,.75)';x.font='8px sans-serif';x.fillText('1',16,22);x.fillText('3',24,138);x.fillText('2',126,138);x.strokeStyle='rgba(140,100,40,.65)';x.lineWidth=1.2;
 [2,4,6].forEach(function(k){var Q=QP[k];if(s>k){x.beginPath();Q.forEach(function(p,j){j?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1])});x.stroke()}else if(s===k){n=Q.length-1;pos=t*n;ix=Math.min(n-1,Math.floor(pos));fr=pos-ix;tip=[Q[ix][0]+(Q[ix+1][0]-Q[ix][0])*fr,Q[ix][1]+(Q[ix+1][1]-Q[ix][1])*fr];x.beginPath();for(i=0;i<=ix;i++)i?x.lineTo(Q[i][0],Q[i][1]):x.moveTo(Q[i][0],Q[i][1]);x.lineTo(tip[0],tip[1]);x.stroke()}});
 if(s===4||s===6){var sp=QP[s][0];x.strokeStyle='#e0528a';x.lineWidth=1;x.beginPath();x.arc(sp[0],sp[1],4+Math.sin(Date.now()/150),0,6.3);x.stroke();x.strokeStyle='rgba(140,100,40,.65)';x.lineWidth=1.2}
 if(s===7){x.fillStyle='rgba(120,90,50,.9)';for(i=0;i<260;i++){p0=QP[2][Math.floor(r()*QP[2].length)];x.fillRect(p0[0]+(r()-.5)*14,p0[1]+(r()-.5)*10,1.4,1.4)}for(i=0;i<110;i++){p0=QP[4][Math.floor(r()*QP[4].length)];x.fillRect(p0[0]+(r()-.5)*10,p0[1]+(r()-.5)*10,1.6,1.6)}for(i=0;i<9;i++){x.beginPath();x.arc(30+r()*40,90+r()*38,2.2,0,6.3);x.fillStyle='#f2e4c3';x.fill();x.strokeStyle='rgba(90,60,20,.6)';x.lineWidth=.6;x.stroke()}}
@@ -675,7 +817,7 @@ s+='</svg>';
 return '<div class="tw apiw'+(on?(st.fresh===id?' fresh':' on'):'')+'"><div style="width:100%;text-align:center">'+s+'<div class="clk">'+(on&&st.fresh!==id?'24 h':'0 h')+'</div></div>'+(on?'<div class="rd"><b>Profilnummer: '+apiProf(b)+'</b><br><span class="hint">Vergleiche die Nummer mit dem Profilindex im Reiter Lernen.</span><details class="ex"><summary>Was bedeutet das Ergebnis?</summary>'+EX.api+'</details></div>':'<button class="go2" data-inc="api">Beimpfen &amp; 24 h bebrüten (36 °C)</button>')+'</div>'}
 EX.api='<b>ONPG:</b> β-Galaktosidase (Laktose-Spaltung), gelb = +. <b>ADH, LDC, ODC:</b> Arginin-Dihydrolase sowie Lysin- und Ornithin-Decarboxylase, orange/rot = +. <b>CIT:</b> Citratverwertung, blau = +. <b>H₂S:</b> schwarzer Niederschlag. <b>URE:</b> Urease, rosa = +. <b>TDA:</b> Tryptophan-Desaminase, braunrot = +. <b>IND:</b> Indol, rosa Ring nach Kovacs. <b>VP:</b> Acetoin, rosa = +. <b>GEL:</b> Gelatinase, schwarze Partikel. <b>GLU bis ARA:</b> Säurebildung aus Zucker, blau wird gelb. <b>OX:</b> Oxidase (separater Test). Je drei Reaktionen werden zu einer Ziffer addiert (Werte 1, 2, 4), so entsteht die Profilnummer.';
 APD['Enterobacter cloacae']=['++-','++-','---','+-+','+-+','+++','++-'];APD['Shigella sonnei']=['+--','+--','---','--+','+--','---','---'];
-var SRK='kd-sr',SR={},DY=[0,1,3,7,14,30],DR={cur:null,show:0,v:0,ft:''};try{SR=JSON.parse(localStorage.getItem(SRK)||'{}')}catch(e){}
+var SRK='kd-sr'+PSF,SR={},DY=[0,1,3,7,14,30],DR={cur:null,show:0,v:0,ft:''};try{SR=JSON.parse(localStorage.getItem(SRK)||'{}')}catch(e){}
 function srSave(){try{localStorage.setItem(SRK,JSON.stringify(SR))}catch(e){}}
 function srDue(){var now=Date.now();return B.filter(function(b){var s=SR[b.n];return !s||s.due<=now}).sort(function(a,c){var oa=SS[a.n]||{ok:0,bad:0},oc=SS[c.n]||{ok:0,bad:0};return (oc.bad+1)/(oc.ok+oc.bad+2)-(oa.bad+1)/(oa.ok+oa.bad+2)})}
 function featText(b){var i,sub,m;for(i=0;i<300;i++){sub=FE.filter(function(){return Math.random()<.45});if(sub.length<2)continue;m=B.filter(function(x){return sub.every(function(f){return f[1](x)===f[1](b)})});if(m.length===1)break}if(i===300)sub=FE;return sub.map(function(f){return f[0]+' '+f[1](b)}).join(', ')}
@@ -696,16 +838,17 @@ function appCard(){return '<div class="card"><h3>Als App nutzen</h3><p class="hi
 function apiCard(){var h='<div class="card"><h3>API 20 E: Profilindex</h3><p class="hint">Aus den 20 Reaktionen plus Oxidase entsteht in Dreiergruppen (Werte 1, 2, 4) eine siebenstellige Profilnummer. Typische Profile der Keime im Spiel:</p><table class="lbtab">';Object.keys(APD).forEach(function(n){h+='<tr><td><i>'+n+'</i></td><td><b>'+apiProf({n:n})+'</b></td></tr>'});return h+'</table></div>'}
 var WS=innerWidth>=1000;window.addEventListener('resize',function(){var w=innerWidth>=1000;if(w!==WS){WS=w;if(st.cur&&!$('#game').hidden)draw()}});
 function renderAlbum(){var n=0,h='';B.forEach(function(b){var o=SS[b.n]||{ok:0,bad:0},t=o.ok+o.bad,r=t?o.ok/t:0,got=(o.sv||0)>0||o.ok>0,s=o.ok>=5&&r>=.8?3:o.ok>=3&&r>=.6?2:got?1:0;if(got)n++;
-h+='<div class="acard '+(gp(b)?'gpos':'gneg')+(got?'':' lock')+'" data-al="'+B.indexOf(b)+'">'+(got?gram(b)+'<b><i>'+b.n+'</i></b><div class="st">'+'★'.repeat(s)+'☆'.repeat(3-s)+'</div><div class="hint">'+b.g+'</div>':'<div class="qm">?</div><b>Noch nicht gelöst</b><div class="hint">Löse einen Fall mit diesem Keim.</div>')+'</div>'});
-$('#album').innerHTML='<div class="card"><h3>Sammelkarten-Album</h3><p class="hint">'+n+' von '+B.length+' Keimen gesammelt. Sterne: 1 = gelöst, 2 = sicher (3 richtig, 60 %), 3 = Profi (5 richtig, 80 %).</p><div class="bar"><i style="width:'+Math.round(100*n/B.length)+'%"></i></div></div><div class="agrid">'+h+'</div>'}
+h+='<div class="acard '+(gp(b)?'gpos':'gneg')+(got?'':' lock')+'" data-al="'+B.indexOf(b)+'">'+(got?gram(b)+'<b><i>'+b.n+'</i></b><div class="st">'+'★'.repeat(s)+'☆'.repeat(3-s)+'</div><div class="hint">'+b.g+'</div>'+(cnN(b)?'<div class="hint">📝 '+cnN(b)+'</div>':''):'<div class="qm">?</div><b>Noch nicht gelöst</b><div class="hint">Löse einen Fall mit diesem Keim.</div>')+'</div>'});
+$('#album').innerHTML=rankCard()+'<div class="card"><h3>Sammelkarten-Album</h3><p class="hint">'+n+' von '+B.length+' Keimen gesammelt. Sterne: 1 = gelöst, 2 = sicher (3 richtig, 60 %), 3 = Profi (5 richtig, 80 %).</p><div class="bar"><i style="width:'+Math.round(100*n/B.length)+'%"></i></div></div><div class="agrid">'+h+'</div>'}
 function statCard(){var h='<div class="card"><h3>Meine Lernstatistik</h3><p class="hint">Keime, die du oft falsch hast, kommen im Spiel und im Quiz häufiger dran. Gespeichert wird nur in diesem Browser (Sicherung siehe unten).</p>';
 B.forEach(function(b){var o=SS[b.n]||{ok:0,bad:0},t=o.ok+o.bad;h+='<div style="margin:8px 0"><i>'+b.n+'</i> <span class="hint">'+(t?o.ok+' richtig, '+o.bad+' falsch':'noch nicht geübt')+'</span><div class="bar"><i style="width:'+(t?Math.round(100*o.ok/t):0)+'%"></i></div></div>'});
-return h+'<button class="go2" id="rs">Statistik zurücksetzen</button></div>'}
-$('#learn').addEventListener('click',function(e){if(e.target.closest('#rs')){SS={};try{localStorage.removeItem(SK)}catch(x){}learn()}});
+return h+'<button class="go2" id="rs">Statistik, Rang und Abzeichen zurücksetzen</button></div>'}
+$('#learn').addEventListener('click',function(e){if(e.target.closest('#rs')){SS={};RC=recClean({});try{localStorage.removeItem(SK);localStorage.removeItem(RK)}catch(x){}learn()}});
 
 /* ---- Notizen, Quellen, Sichern ---- */
-var KN={};try{KN=JSON.parse(localStorage.getItem('kd-notes')||'{}')}catch(e){}
-function knSave(){try{localStorage.setItem('kd-notes',JSON.stringify(KN))}catch(e){}}
+var KNK='kd-notes'+PSF,KN={};try{KN=JSON.parse(localStorage.getItem(KNK)||'{}')}catch(e){}
+function knSave(){try{localStorage.setItem(KNK,JSON.stringify(KN))}catch(e){}}
+var CNK='kd-cn'+PSF,CN={};try{CN=cnClean(JSON.parse(localStorage.getItem(CNK)||'{}'))}catch(e){}
 function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 var QV={
 "Staphylococcus aureus":{v:"Cefoxitin-Screen 30 µg: S ≥ 22 mm, R < 22 mm (EUCAST, S. aureus-Tabelle v12.0, Jan. 2026).",s:["Hämolyse und Koagulase sind bei einzelnen Stämmen schwach oder fehlend (z. B. Koagulase-negative Varianten, Small-Colony-Variants).","MRSA wird im Labor zusätzlich über PBP2a/mecA bestätigt, nicht nur über den Hemmhof.","Pigment (goldgelb) ist stammabhängig."]},
@@ -737,30 +880,32 @@ h+='<textarea data-qn="'+B.indexOf(b)+'" maxlength="2000" placeholder="Eigene No
 function qhCount(){return B.filter(function(b){return KN[b.n]&&KN[b.n].c}).length}
 function quCard(){return '<div class="card"><h3>📚 Quellen und Hinweise</h3><p class="hint">Reaktionsmuster, Hemmhofgrenzen und Steckbriefe sind vereinfachte Lehrbuchwerte. Bei jedem Keim findest du unter „Quellen und Hinweise“, was vereinfacht ist, und kannst eigene Notizen machen.</p>'
 +'<p><b>Extern geprüft (Stand Dezember 2026):</b></p><ul class="hint"><li>Cefoxitin 30 µg bei S. aureus: S ≥ 22 mm, R &lt; 22 mm (EUCAST v12.0, 2026).</li><li>Optochin: Hof ≥ 14 mm bei 5 µg, 6–14 mm fraglich (Hersteller-Anleitung). Skripte nennen teils &gt; 13 mm.</li><li>Bacitracin und Novobiocin: Grenzwerte sind labor- und skriptabhängig, das Spiel nimmt ≥ 10 mm bzw. ≥ 16 mm.</li><li>Entdeckungsgeschichten: Namen und Jahre sind überwiegend gegen LPSN (Prokaryoten-Nomenklatur), CDC Etymologia und medizinhistorische Übersichten geprüft. Ungeprüftes steht bei jedem Keim extra.</li></ul>'
-+'<p class="hint"><b>Quellen:</b> <a href="https://lpsn.dsmz.de" target="_blank" rel="noopener noreferrer">LPSN (Nomenklatur)</a> · <a href="https://wwwnc.cdc.gov/eid/article/26/12/et-2612_article" target="_blank" rel="noopener noreferrer">CDC Etymologia: Salmonella</a> · <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5088015/" target="_blank" rel="noopener noreferrer">CDC Etymologia: Streptococcus</a> · <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4517708/" target="_blank" rel="noopener noreferrer">CDC Etymologia: E. coli</a> · <a href="https://historyofmedicine.com/subject?id=2412" target="_blank" rel="noopener noreferrer">Geschichte der Pneumokokken</a> · <a href="https://victorianweb.org/science/biology/bacteriology/chronology.html" target="_blank" rel="noopener noreferrer">Chronik der Bakteriologie</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11909613" target="_blank" rel="noopener noreferrer">Geschichte von Candida</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7916356/" target="_blank" rel="noopener noreferrer">Pyocyanin-Geschichte</a> · <a href="https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2019.01447/full" target="_blank" rel="noopener noreferrer">S. agalactiae (Frontiers 2019)</a> · <a href="https://www.eucast.org/fileadmin/eucast/pdf/disk_criteria/validation_2026/S._aureus_v_12.0_January_2026.pdf" target="_blank" rel="noopener noreferrer">EUCAST S. aureus v12.0 (2026)</a></p><p><b>Nicht extern geprüft:</b> API-20-E-Profile, die übrigen Reaktionsmuster und die Koloniebeschreibungen (aus allgemeinem Laborwissen).</p>'
++'<p class="hint"><b>Quellen:</b> <a href="https://lpsn.dsmz.de" target="_blank" rel="noopener noreferrer">LPSN (Nomenklatur)</a> · <a href="https://wwwnc.cdc.gov/eid/article/26/12/et-2612_article" target="_blank" rel="noopener noreferrer">CDC Etymologia: Salmonella</a> · <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5088015/" target="_blank" rel="noopener noreferrer">CDC Etymologia: Streptococcus</a> · <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4517708/" target="_blank" rel="noopener noreferrer">CDC Etymologia: E. coli</a> · <a href="https://historyofmedicine.com/subject?id=2412" target="_blank" rel="noopener noreferrer">Geschichte der Pneumokokken</a> · <a href="https://victorianweb.org/science/biology/bacteriology/chronology.html" target="_blank" rel="noopener noreferrer">Chronik der Bakteriologie</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11909613" target="_blank" rel="noopener noreferrer">Geschichte von Candida</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7916356/" target="_blank" rel="noopener noreferrer">Pyocyanin-Geschichte</a> · <a href="https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2019.01447/full" target="_blank" rel="noopener noreferrer">S. agalactiae (Frontiers 2019)</a> · <a href="https://aspergillus.org.uk/milestones-of-aspergillus-and-fungal-disease" target="_blank" rel="noopener noreferrer">Meilensteine Aspergillus</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3291468/" target="_blank" rel="noopener noreferrer">CDC Etymologia: Aspergillus</a> · <a href="https://www.altmeyers.org/de/dermatologie/aspergillus-fumigatus-14108" target="_blank" rel="noopener noreferrer">Altmeyers: A. fumigatus</a> · <a href="https://www.eucast.org/fileadmin/eucast/pdf/disk_criteria/validation_2026/S._aureus_v_12.0_January_2026.pdf" target="_blank" rel="noopener noreferrer">EUCAST S. aureus v12.0 (2026)</a></p><p><b>Nicht extern geprüft:</b> API-20-E-Profile, die übrigen Reaktionsmuster (auch PYR, Gallelöslichkeit, Lancefield-Gruppen, Methylrot und Voges-Proskauer) und die Koloniebeschreibungen (aus allgemeinem Laborwissen).</p>'
 +'<p class="hint">Für Prüfung und Praxis gilt immer euer Skript bzw. die Laborstandards. <span id="qhc">'+qhCount()+'</span> von '+B.length+' Keimen hast du abgeglichen.</p></div>'}
 function bkCard(){return '<div class="card bk"><h3>💾 Lernstand sichern</h3><p class="hint">Dein Lernstand liegt nur in diesem Browser. Speichere ihn als Datei und lade ihn auf einem anderen Gerät wieder ein.</p><button class="go2" id="bkx">Als Datei sichern</button> <button class="go2" id="bkt">Als Text anzeigen</button>'
 +'<p style="margin:10px 0 4px"><b>Einlesen</b></p><label><input type="radio" name="bkm" value="m" checked> Zusammenführen (jeweils der bessere Stand)</label><label><input type="radio" name="bkm" value="r"> Ersetzen (aktuellen Stand überschreiben)</label>'
 +'<input type="file" id="bkf" accept=".json,application/json,text/plain"><p class="hint">oder Text einfügen:</p><textarea id="bkta" placeholder="Gesicherten Text hier einfügen"></textarea><button class="go2" id="bki">Text einlesen</button><div class="bkm" id="bkmsg" role="status"></div></div>'}
-function bkData(){return {app:'keim-detektiv',v:1,date:new Date().toISOString(),stats:SS,sr:SR,ui:UI,notes:KN}}
+function bkData(){return {app:'keim-detektiv',v:1,date:new Date().toISOString(),stats:SS,sr:SR,ui:UI,notes:KN,rec:RC,cn:CN,profil:pfName()}}
 function bkName(){var d=new Date(),p=function(n){return ('0'+n).slice(-2)};return 'Keim-Detektiv-Lernstand-'+d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+'.json'}
 function bkMsg(t,er){var m=$('#bkmsg');if(m){m.textContent=t;m.className='bkm '+(er?'er':'ok')}}
 function bkNum(x,a,b){x=Number(x);return isFinite(x)?Math.min(b,Math.max(a,Math.round(x))):0}
 function bkParse(txt){var o;try{o=JSON.parse(txt)}catch(e){return {err:'Das ist keine gültige Sicherungsdatei (kein JSON).'}}
 if(!o||o.app!=='keim-detektiv'||typeof o.v!=='number')return {err:'Diese Datei stammt nicht aus dem Keim-Detektiv.'}
 if(o.v>1)return {err:'Die Datei stammt aus einer neueren Version.'}
-var names={};B.forEach(function(b){names[b.n]=1});var r={stats:{},sr:{},notes:{},ui:null},n;
+var names={};B.forEach(function(b){names[b.n]=1});var r={stats:{},sr:{},notes:{},ui:null,rec:null,cn:null},n;
 if(o.stats&&typeof o.stats==='object')Object.keys(o.stats).forEach(function(k){if(!names[k])return;var x=o.stats[k]||{};r.stats[k]={ok:bkNum(x.ok,0,99999),bad:bkNum(x.bad,0,99999),sv:bkNum(x.sv,0,99999)}});
 if(o.sr&&typeof o.sr==='object')Object.keys(o.sr).forEach(function(k){if(!names[k])return;var x=o.sr[k]||{},d=Number(x.due);r.sr[k]={box:bkNum(x.box,0,DY.length-1),due:isFinite(d)?Math.max(0,d):0}});
 if(o.notes&&typeof o.notes==='object')Object.keys(o.notes).forEach(function(k){if(!names[k])return;var x=o.notes[k]||{};r.notes[k]={c:x.c===true,t:typeof x.t==='string'?x.t.slice(0,2000):''}});
 if(o.ui&&typeof o.ui==='object'){var u=o.ui,f=Number(u.fs);r.ui={skin:['lab','micro','paper'].indexOf(u.skin)>=0?u.skin:'lab',theme:u.theme==='dark'?'dark':'light',fs:isFinite(f)?Math.min(1.5,Math.max(.85,f)):1,cb:u.cb===true}}
-n=Object.keys(r.stats).length+Object.keys(r.sr).length+Object.keys(r.notes).length;if(!n&&!r.ui)return {err:'In der Datei wurden keine passenden Daten gefunden.'}
+n=Object.keys(r.stats).length+Object.keys(r.sr).length+Object.keys(r.notes).length;if(o.rec&&typeof o.rec==='object')r.rec=recClean(o.rec);if(o.cn&&typeof o.cn==='object')r.cn=cnClean(o.cn);if(!n&&!r.ui&&!r.rec&&!(r.cn&&Object.keys(r.cn).length))return {err:'In der Datei wurden keine passenden Daten gefunden.'}
 return {data:r}}
 function bkApply(txt){var p=bkParse(txt);if(p.err){bkMsg(p.err,1);return}var r=p.data,rep=document.querySelector('input[name=bkm]:checked').value==='r';
-if(rep){SS={};SR={};KN={}}
+if(rep){SS={};SR={};KN={};CN={};RC=recClean({})}
 Object.keys(r.stats).forEach(function(k){var a=SS[k]||{ok:0,bad:0},b=r.stats[k];SS[k]={ok:Math.max(a.ok||0,b.ok),bad:Math.max(a.bad||0,b.bad),sv:Math.max(a.sv||0,b.sv)}});
 Object.keys(r.sr).forEach(function(k){var a=SR[k],b=r.sr[k];SR[k]=!a||b.box>a.box?b:a});
 Object.keys(r.notes).forEach(function(k){var a=KN[k],b=r.notes[k];KN[k]=!a?b:{c:a.c||b.c,t:a.t&&b.t&&a.t!==b.t?a.t+'\n'+b.t:(a.t||b.t)}});
+if(r.rec){var q=r.rec,bd={};BDG.forEach(function(g){if(RC.bd[g.id]||q.bd[g.id])bd[g.id]=1});RC={bt:Math.max(RC.bt,q.bt),bs:Math.max(RC.bs,q.bs),life:Math.max(RC.life,q.life),n:Math.max(RC.n,q.n),bd:bd,tq:Object.assign({},RC.tq,q.tq)};recSave()}
+if(r.cn){Object.keys(r.cn).forEach(function(k){var have={},L=CN[k]||[];L.forEach(function(x){have[x.id]=1});r.cn[k].forEach(function(x){if(!have[x.id])L.push(x)});CN[k]=L.slice(-30)});cnSave()}
 if(r.ui){UI=r.ui}
 try{localStorage.setItem(SK,JSON.stringify(SS))}catch(e){}srSave();knSave();applyUI();learn();bkMsg('Lernstand eingelesen ('+(rep?'ersetzt':'zusammengeführt')+').');}
 async function bkSave(){var txt=JSON.stringify(bkData(),null,1),d=null;
@@ -775,13 +920,13 @@ function qhEvents(root){root.addEventListener('change',function(e){var t=e.targe
 root.addEventListener('input',function(e){var t=e.target;if(t.dataset&&t.dataset.qn!==undefined){var b=B[+t.dataset.qn],o=KN[b.n]||(KN[b.n]={c:false,t:''});o.t=t.value.slice(0,2000);knSave()}})}
 qhEvents($('#learn'));qhEvents($('#ov'));
 function learn(){
-var h=statCard()+bkCard()+quCard()+szCard()+apiCard()+appCard()+'<div class="card"><h3>Überblick</h3><p class="hint">Seitlich wischen für die ganze Tabelle.</p><div class="wrap"><table><tr><th>Keim</th><th>Gram</th><th>Kat</th><th>Koag</th><th>Oxi</th><th>Hämolyse</th><th>Indol</th><th>Urease</th><th>Laktose</th><th>Beweglich</th><th>H₂S</th></tr>';
+var hm=profileCard()+statCard(),hx=bkCard()+prCard()+quCard()+appCard(),ht=techCard()+labCard(),h=apiCard()+'<div class="card"><h3>Überblick</h3><p class="hint">Seitlich wischen für die ganze Tabelle.</p><div class="wrap"><table><tr><th>Keim</th><th>Gram</th><th>Kat</th><th>Koag</th><th>Oxi</th><th>Hämolyse</th><th>Indol</th><th>Urease</th><th>Laktose</th><th>Beweglich</th><th>H₂S</th></tr>';
 B.forEach(function(b){h+='<tr><td>'+b.n+'</td><td>'+b.g.replace("Gram-","G")+'</td><td>'+b.k+'</td><td>'+b.ko+'</td><td>'+b.o+'</td><td>'+b.h+'</td><td>'+b.i+'</td><td>'+b.u+'</td><td>'+b.l+'</td><td>'+b.bm+'</td><td>'+(b.hs?P:M)+'</td></tr>'});
 h+='</table></div></div>';
 h+='<div class="card"><h3>Merkkasten: Kriterien zur Beschreibung der Koloniemorphologie</h3><table class="ct">';MKR.forEach(function(r){h+='<tr><td><b>'+r[0]+'</b></td><td>'+r[1]+'</td></tr>'});h+='</table></div>';
-B.forEach(function(b){h+='<div class="card '+(gp(b)?'gpos':'gneg')+'"><b><i>'+b.n+'</i></b><br><span class="hint">'+b.tip+'<br><b>Mikroskop:</b> '+D[b.n].m+'<br><b>Kolonie:</b> '+b.h+'. '+b.cd+'<br><b>Auf anderen Medien:</b> '+D[b.n].c+'<br><b>Abgrenzung:</b> '+AB[b.n]+'<br><b>Klinik:</b> '+D[b.n].i+'<br><b>Entdeckung:</b> '+SB[b.n].e+'<br><b>Gattung/Art:</b> '+SB[b.n].g+'<br><b>Infektion:</b> '+SB[b.n].w+'</span>'+ckTable(b)+qhHtml(b)+'</div>'});
+B.forEach(function(b){h+='<div class="card '+(gp(b)?'gpos':'gneg')+'"><b><i>'+b.n+'</i></b><br><span class="hint">'+b.tip+'<br><b>Mikroskop:</b> '+D[b.n].m+'<br><b>Kolonie:</b> '+b.h+'. '+b.cd+'<br><b>Auf anderen Medien:</b> '+D[b.n].c+'<br><b>Abgrenzung:</b> '+AB[b.n]+'<br><b>Klinik:</b> '+D[b.n].i+'<br><b>Entdeckung:</b> '+SB[b.n].e+'<br><b>Gattung/Art:</b> '+SB[b.n].g+'<br><b>Infektion:</b> '+SB[b.n].w+'</span>'+ckTable(b)+qhHtml(b)+cnHtml(b,1)+'</div>'});
 h+='<p class="hint">Zur Lernhilfe vereinfacht. Echte Stämme können abweichen (z. B. variable Urease, Hämolyse oder Bacitracin-Hemmhöfe). Maßgeblich sind eure Skripte und Laborstandards.</p>';
-$("#learn").innerHTML=h;initStreak()}
+$("#learn").innerHTML=lnav()+({tech:ht,ref:h,me:hm,more:hx})[LT];initStreak()}
 var TB=[['tg','game'],['tq','quiz'],['tu','drill'],['tb','tree'],['ta','album'],['tl','learn']];
 function tab(id){TB.forEach(function(x){$('#'+x[1]).hidden=x[0]!==id;$('#'+x[0]).classList.toggle('on',x[0]===id)});if(id==='tg'){anim();animNat()}if(id==='tl')learn();if(id==='ta')renderAlbum();if(id==='tu')drillNext();window.scrollTo(0,0);if(id==='tq'&&!qz.q)qnew()}
 TB.forEach(function(x){$('#'+x[0]).onclick=function(){tab(x[0])}});renderTree();
@@ -790,10 +935,314 @@ function applyUI(){var d=document.documentElement;d.setAttribute('data-skin',UI.
 [].forEach.call(document.querySelectorAll('.sk[data-k]'),function(b){b.classList.toggle('on',b.dataset.k===UI.skin)})}
 document.querySelector('.skins').onclick=function(e){var b=e.target.closest('.sk');if(!b)return;if(b.id==='dm'){if(UI.skin==='micro'){UI.skin='lab';UI.theme='light'}else UI.theme=UI.theme==='dark'?'light':'dark'}else if(b.id==='fm')UI.fs=Math.max(.85,(UI.fs||1)-.1);else if(b.id==='fp')UI.fs=Math.min(1.5,(UI.fs||1)+.1);else if(b.id==='cb')UI.cb=!UI.cb;else UI.skin=b.dataset.k;applyUI()};
 applyUI();$('#gear').onclick=function(){document.querySelector('.skins').classList.toggle('open')};
+/* ---- Erweiterung: Aspergillus und neue Techniken ---- */
+(function(){
+var set=function(n,o){var b=B.filter(function(x){return x.n===n})[0];if(b)Object.assign(b,o)};
+set('Streptococcus pyogenes',{py:P,lf:'A'});set('Streptococcus agalactiae',{lf:'B'});set('Streptococcus pneumoniae',{gs:1});set('Enterococcus faecalis',{py:P,lf:'D'});
+set('Escherichia coli',{mr:P});set('Klebsiella pneumoniae',{vp:P});set('Proteus mirabilis',{mr:P});set('Salmonella enterica',{mr:P});set('Enterobacter cloacae',{vp:P});set('Shigella sonnei',{mr:P});
+})();
+var AN='Aspergillus fumigatus';
+D[AN]={m:'Septierte Hyphen, im spitzen Winkel gabelig verzweigt, dazu Konidienträger mit Vesikel. Im Gram-Präparat nur unregelmäßig anfärbbar, besser sind Lactophenolblau oder Calcofluor.',c:'Sabouraud-Agar: rasches Wachstum, blaugrüne samtig-staubige Kolonie mit weißem Rand. Wächst bei 37 °C und noch bei 45–50 °C. Gelbgrün wäre A. flavus, schwarz A. niger. Auf MacConkey kein Wachstum.',i:'Invasive Lungenaspergillose bei Neutropenie, Aspergillom in Resthöhlen, allergische bronchopulmonale Aspergillose (ABPA) bei Asthma und Mukoviszidose.'};
+CK[AN]=["groß, nach 24 h 0,5–1 cm, nach 3–4 Tagen 3–6 cm (schnell wachsend)","flach bis niedrig, samtig-wollig mit Luftmyzel","rund, Rand weiß und fransig (Wachstumszone)","samtig bis staubig-pulvrig durch die Sporen, im Zentrum körnig","blaugrün bis graugrün, weißer Rand, Rückseite hell cremefarben","opak","watteartig-locker, haftet kaum; Sporen stauben beim Öffnen","muffig-erdig"];
+AB[AN]='Von A. flavus: blaugrün statt gelbgrün. Von A. niger: Sporen nicht schwarz. Von Candida: Hyphen mit Konidienköpfen statt Sprosszellen. Von Mucorales: schmale septierte Hyphen statt breiter, kaum septierter Bänder.';
+SB[AN]={e:'1729 beschrieb der Priester und Botaniker Pier Antonio Micheli die Gattung. Die Form des Sporenköpfchens erinnerte an einen Weihwasserwedel (Aspergill). Die Art A. fumigatus beschrieb Fresenius 1863. Den frühesten bekannten Fall einer Lungenaspergillose beschrieb John H. Bennett 1842.',g:'Gattung Aspergillus (lat. aspergere = ausstreuen, nach dem Weihwasserwedel). fumigatus = „geräuchert“, nach der rauchgrauen Sporenfarbe.',w:'Die Sporen sind überall in der Luft (Kompost, Heu, Blumenerde, Baustaub) und werden eingeatmet. Gesunde wehren sie ab. Gefahr bei Neutropenie, Transplantation, hochdosierten Kortikoiden, Lungenhöhlen, Asthma und Mukoviszidose. Keine Übertragung von Mensch zu Mensch.'};
+QD[AN]=[["Micheli 1729 (CDC Etymologia: Aspergillus). Fresenius 1863 und Bennett 1842 (aspergillus.org.uk, Meilensteine)."],["Die Deutung von „fumigatus“ als rauchgrau und der Namensbezug zum Weihwasserwedel stützen sich auf die Etymologia, die Micheli als Erstbeschreiber nennt, aber nicht ausdrücklich als Namensgeber."]];
+QV[AN]={s:["Im Gram-Präparat färben sich Hyphen oft nur unregelmäßig an. Für Pilze sind Lactophenolblau und Calcofluor üblich.","Wachstum bei 45–50 °C hilft bei der Artabgrenzung. Nicht extern geprüft.","Katalase und Urease sind für Schimmelpilze nicht Routine und hier als Lernhilfe vereinfacht.","Platten nie offen schütteln. Pilzkulturen werden nur unter der Sicherheitswerkbank geöffnet."],v:"Mikroskopie (Hyphen, Konidienträger, Vesikel, Phialiden, Konidien) nach altmeyers.org. Fresenius 1863 und Bennett 1842 nach aspergillus.org.uk."};
+QV['Streptococcus pyogenes'].s.push('Lancefield-Gruppe A. Nicht extern geprüft.');QV['Streptococcus agalactiae'].s.push('Lancefield-Gruppe B. Nicht extern geprüft.');QV['Streptococcus pneumoniae'].s.push('Keine Lancefield-Gruppe. Nicht extern geprüft.');QV['Enterococcus faecalis'].s.push('Lancefield-Gruppe D. Nicht extern geprüft.');
+
+PA[AN]=[{n:'Herr Lorenz',a:'61 Jahre',s:'Trachealsekret',k:'Fieber trotz Antibiotika und zunehmende Atemnot.',v:'Akute Leukämie, vor zehn Tagen Chemotherapie, liegt auf der Intensivstation, direkt nebenan läuft ein Umbau (Baustelle).',b:'Fieber 39,0 °C trotz Breitspektrum-Antibiotika, Atemnot, Neutropenie, im CT mehrere Rundherde mit Halo-Zeichen.'},{n:'Frau Köhler',a:'49 Jahre',s:'Sputum',k:'Husten mit zähem Auswurf und pfeifende Atmung.',v:'Mukoviszidose und Asthma, nimmt hochdosierte Kortikoide, im Auswurf braune Pfröpfe.',b:'Temperatur 37,6 °C, pfeifendes Atemgeräusch, zäher Auswurf mit bräunlichen Pfröpfen, im Röntgenbild flüchtige Infiltrate.'},{n:'Herr Sommer',a:'66 Jahre',s:'Sputum',k:'Husten mit Blut im Auswurf und Gewichtsverlust.',v:'Frühere Tuberkulose mit Resthöhle in der Lunge, Raucher, setzt im Garten regelmäßig den Kompost um.',b:'Temperatur 37,8 °C, blutig tingierter Auswurf, im CT Höhle mit rundem Pilzball (Aspergillom).'}];
+Object.assign(GL,{'Leukämie':'Bösartige Erkrankung der weißen Blutzellen. Die Abwehr ist stark geschwächt, vor allem in der Chemotherapie.','Mukoviszidose':'Angeborene Erkrankung mit zähem Schleim in Lunge und Darm. Häufige Lungeninfekte, auch durch Pilze.','Resthöhle':'Hohlraum in der Lunge nach einer früheren Erkrankung, zum Beispiel Tuberkulose. Dort können sich Pilze ansiedeln.','Halo-Zeichen':'Im CT ein heller Saum um einen Rundherd, typisch für eine frühe invasive Schimmelpilzinfektion.','Rundherde':'Rundliche Verschattungen in der Lunge im Röntgenbild oder CT.','Aspergillom':'Pilzball aus Hyphen in einer vorhandenen Lungenhöhle.'});
+FE.push(['Wuchsform',function(b){return b.a==='m'?'Hyphen (Schimmelpilz)':b.a==='y'?'Sprosszellen (Hefe)':'Bakterium'}]);
+TR[2].c.push(['Gram+ Hyphen (Schimmelpilz)',{t:'Koloniemorphologie (blaugrün, samtig-staubig)',c:[['säulenförmiger Konidienkopf, einreihige Phialiden',AN]]}]);
+QS.push({q:'Welche Lancefield-Gruppe hat Streptococcus pyogenes?',a:'Gruppe A',w:['Gruppe B','Gruppe C','Gruppe D']},);
+
+/* ---- Profile, Fallnotizen, Lernkarten ---- */
+function lj(k){try{var o=JSON.parse(localStorage.getItem(k)||'{}');return o&&typeof o==='object'?o:{}}catch(e){return {}}}
+function pfName(){var n='Ich';PR.list.forEach(function(p){if(p.id===PR.cur)n=p.name});return n}
+function pfClean(v){return String(v==null?'':v).replace(/[\u0000-\u001f<>&"'`]/g,'').trim().slice(0,20)}
+function pfSwitch(id){if(id===PR.cur||!PR.list.some(function(p){return p.id===id}))return;PR.cur=id;prSave();PSF=id==='p1'?'':'-'+id;SK='kd-stats'+PSF;SRK='kd-sr'+PSF;KNK='kd-notes'+PSF;RK='kd-rec'+PSF;CNK='kd-cn'+PSF;SS=lj(SK);SR=lj(SRK);KN=lj(KNK);CN=cnClean(lj(CNK));RC=recClean(lj(RK));BT0=RC.bt;BS0=RC.bs;RTD=0;RSD=0;st.total=0;st.streak=0;qz.s=0;qz.n=0;DR.cur=null;DR.show=0;pick()}
+function pfAdd(name){name=pfClean(name);if(!name)return 'Bitte einen Namen eingeben.';if(PR.list.length>=8)return 'Es sind höchstens 8 Profile möglich.';if(PR.list.some(function(p){return p.name.toLowerCase()===name.toLowerCase()}))return 'Dieser Name ist schon vergeben.';var m=0;PR.list.forEach(function(p){m=Math.max(m,+p.id.slice(1))});if(m>=999)return 'Keine freie Profil-Nummer.';PR.list.push({id:'p'+(m+1),name:name});prSave();pfSwitch('p'+(m+1));return 'Profil „'+name+'“ angelegt und ausgewählt.'}
+function pfRename(name){name=pfClean(name);if(!name)return 'Bitte einen Namen eingeben.';if(PR.list.some(function(p){return p.id!==PR.cur&&p.name.toLowerCase()===name.toLowerCase()}))return 'Dieser Name ist schon vergeben.';PR.list.forEach(function(p){if(p.id===PR.cur)p.name=name});prSave();return 'Umbenannt.'}
+function pfDel(id){if(id===PR.cur||PR.list.length<2)return;var sf=id==='p1'?'':'-'+id;['kd-stats','kd-sr','kd-notes','kd-rec','kd-cn'].forEach(function(k){try{localStorage.removeItem(k+sf)}catch(e){}});PR.list=PR.list.filter(function(p){return p.id!==id});prSave()}
+var PFM='',PFD='';
+function profileCard(){var h='<div class="card"><h3>👤 Profile</h3><p class="hint">Mehrere Personen können auf demselben Gerät lernen. Jedes Profil hat einen eigenen Lernstand mit Rang, Abzeichen, Notizen und Wiederholungen. Design und Schriftgröße gelten für alle.</p><div class="pfl">';
+PR.list.forEach(function(p){var on=p.id===PR.cur;h+='<span class="pfi"><button class="go2 pfb'+(on?' on':'')+'" data-pf="'+p.id+'">'+(on?'✓ ':'')+esc(p.name)+'</button>'+(!on?'<button class="go2" data-pfd="'+p.id+'" title="Profil löschen">'+(PFD===p.id?'Wirklich löschen?':'🗑')+'</button>':'')+'</span>'});
+h+='</div><p style="margin:10px 0 4px"><b>Aktuelles Profil umbenennen</b></p><input id="pfn" maxlength="20" value="'+esc(pfName())+'"> <button class="go2" id="pfr">Umbenennen</button>';
+if(PR.list.length<8)h+='<p style="margin:10px 0 4px"><b>Neues Profil</b></p><input id="pfa1" maxlength="20" placeholder="Name"> <button class="go2" id="pfa">Anlegen</button>';
+return h+'<p class="hint" id="pfm">'+esc(PFM)+'</p></div>'}
+function cnClean(o){var r={};if(!o||typeof o!=='object')return r;B.forEach(function(b){var L=o[b.n];if(!Array.isArray(L))return;var o2=[];L.slice(-30).forEach(function(x){if(!x||typeof x!=='object')return;var id=String(x.id||'').replace(/[^0-9a-z]/g,'').slice(0,24),t=typeof x.t==='string'?x.t.slice(0,1000):'';if(!id||!t.trim())return;o2.push({id:id,d:String(x.d||'').slice(0,24),p:String(x.p||'').slice(0,40),t:t})});if(o2.length)r[b.n]=o2});return r}
+function cnSave(){try{localStorage.setItem(CNK,JSON.stringify(CN))}catch(e){}}
+function cnN(b){return (CN[b.n]||[]).length}
+function cnPut(t){if(!st.cur||!st.pf)return;var n=st.cur.n,L=CN[n]||(CN[n]=[]),i=-1;L.forEach(function(x,k){if(x.id===st.nid)i=k});
+if(!t.trim()){if(i>-1)L.splice(i,1);if(!L.length)delete CN[n]}else if(i>-1)L[i].t=t;else{L.push({id:st.nid,d:fd(new Date()),p:st.pf.n,t:t});while(L.length>30)L.shift()}cnSave()}
+function cnHtml(b,ro){var L=CN[b.n]||[];if(!L.length)return '';return '<div class="cnl"><p><b>📝 Meine Fallnotizen</b></p>'+L.slice().reverse().map(function(x){return '<div class="cn1"><span class="hint">'+esc(x.d)+' · '+esc(x.p)+'</span><div class="cnt1">'+esc(x.t)+'</div>'+(ro?'':'<button class="go2" data-cnd="'+esc(x.id)+'" data-cb="'+B.indexOf(b)+'">Löschen</button>')+'</div>'}).join('')+'</div>'}
+function noteCard(){return '<div class="card nt"><label for="cnt"><b>📝 Meine Notiz zu diesem Fall</b></label><textarea id="cnt" maxlength="1000" rows="2" placeholder="Was fällt dir auf? Was willst du dir merken?">'+esc(st.note||'')+'</textarea><p class="hint">Wird automatisch beim Keim im Album gespeichert.</p></div>'}
+function prCards(){var pg='',cards=[];
+B.forEach(function(b,ix){var d=D[b.n],k=SB[b.n],rows=FE.map(function(x){return [x[0],x[1](b)]});rows.push(['MacConkey',b.l.replace(/ \(.*\)/,'')]);if(gpk(b)){rows.push(['Lancefield',b.lf||'keine Gruppe'])}
+var col=colPlate(b).replace(/(id="|url\(#)a([a-z]{2})/g,'$1a'+ix+'_$2'),tb='<table>'+rows.map(function(r){return '<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>'}).join('')+'</table>';
+cards.push('<div class="prc"><div class="prl"><div class="prh" style="background:'+(b.gc===V?'#6d3fb8':'#d23d78')+'"><i>'+esc(b.n)+'</i></div><div class="prg">'+gram(b)+'</div><div class="prcol">'+col+'</div>'+tb+'</div><div class="prr"><p class="prs">'+esc(b.g)+'</p><p><b>Merksatz:</b> '+esc(b.tip)+'</p><p><b>Kolonie:</b> '+esc(b.h)+'. '+esc(b.cd)+'</p><p><b>Mikroskop:</b> '+esc(d.m)+'</p><p><b>Auf anderen Medien:</b> '+esc(d.c)+'</p><p><b>Abgrenzung:</b> '+esc(AB[b.n])+'</p><p><b>Klinik:</b> '+esc(d.i)+'</p><p><b>Schnellster Weg:</b> '+esc(pathOf(b.n))+'</p><p><b>Infektion:</b> '+esc(k.w)+'</p><p class="prn2"><b>Eigene Notizen:</b></p><div class="prln"></div><div class="prln"></div><div class="prln"></div></div></div>')});
+for(var i=0;i<cards.length;i+=2)pg+='<div class="prpg">'+cards[i]+(cards[i+1]||'')+'</div>';return pg}
+function prFit(){[].forEach.call(document.querySelectorAll('#prt .prc'),function(c){var f=7.2;c.style.fontSize=f+'pt';while(c.scrollHeight>c.clientHeight+1&&f>5.4){f-=.2;c.style.fontSize=f.toFixed(1)+'pt'}if(c.scrollHeight>c.clientHeight+1){var l=c.querySelectorAll('.prln');if(l.length)l[l.length-1].remove()}})}
+function openPrint(){var o=$('#prt');if(!o){o=document.createElement('div');o.id='prt';document.body.appendChild(o)}o.innerHTML='<div class="prbar"><button class="go2" id="prp">🖨️ Drucken oder als PDF speichern</button><button class="go2" id="prx">Schließen</button><span class="hint" id="prm">Zwei Karten pro DIN-A4-Seite.</span></div>'+prCards();o.hidden=false;o.scrollTop=0;prFit()}
+function prCard(){return '<div class="card"><h3>🖨️ Lernkarten zum Ausdrucken</h3><p class="hint">Eine Karte pro Keim mit Bildern, Merkmalen, Abgrenzung und Platz für eigene Notizen. Zwei Karten pro DIN-A4-Seite, zum Abheften im Ordner.</p><button class="go2" id="prb">Lernkarten anzeigen</button></div>'}
+$('#game').addEventListener('input',function(e){if(e.target.id!=='cnt')return;st.note=e.target.value.slice(0,1000);cnPut(st.note)});
+$('#game').addEventListener('click',function(e){if(e.target.closest('[data-pfgo]')){LT='me';$('#tl').click()}});
+$('#learn').addEventListener('click',function(e){var b=e.target.closest('[data-ln]');if(!b)return;LT=b.dataset.ln;try{localStorage.setItem('kd-lt',LT)}catch(x){}learn();window.scrollTo(0,0)});
+$('#ov').addEventListener('click',function(e){var d=e.target.closest('[data-cnd]');if(!d)return;var b=B[+d.dataset.cb];if(!b)return;CN[b.n]=(CN[b.n]||[]).filter(function(x){return x.id!==d.dataset.cnd});if(!CN[b.n].length)delete CN[b.n];cnSave();openOv(b);renderAlbum()});
+$('#learn').addEventListener('click',function(e){var t=e.target,b;
+if(b=t.closest('[data-pf]')){pfSwitch(b.dataset.pf);PFD='';PFM='Profil „'+pfName()+'“ ist aktiv.';learn();return}
+if(b=t.closest('[data-pfd]')){if(PFD===b.dataset.pfd){pfDel(b.dataset.pfd);PFD='';PFM='Profil gelöscht.'}else PFD=b.dataset.pfd;learn();return}
+if(t.id==='pfr'){PFM=pfRename($('#pfn').value);learn();return}
+if(t.id==='pfa'){PFM=pfAdd($('#pfa1').value);learn();return}
+if(t.id==='prb')openPrint()});
+document.addEventListener('click',function(e){var t=e.target;if(t.id==='prx'){$('#prt').hidden=true}else if(t.id==='prp'){try{window.print()}catch(x){var m=$('#prm');if(m)m.textContent='Drucken ist hier nicht möglich. Öffne die Seite direkt im Browser.'}}});
+
+/* ===== Techniken Schritt für Schritt (nach dem Skript LF1/EPA2) ===== */
+function tkv(s){return '<svg viewBox="0 0 320 190" class="tks" role="img" aria-label="Illustration zum Arbeitsschritt"><rect width="320" height="190" rx="10" fill="#eef1f4"/>'+s+'</svg>'}
+function tkt(x,y,t,a,fs,f){return '<text x="'+x+'" y="'+y+'" font-size="'+(fs||10)+'" fill="'+(f||'#334')+'" text-anchor="'+(a||'middle')+'" font-family="sans-serif">'+t+'</text>'}
+function tkf(x,y){return '<rect x="'+(x-9)+'" y="'+(y+14)+'" width="18" height="8" rx="2" fill="#8a929b"/><ellipse cx="'+x+'" cy="'+y+'" rx="7" ry="13" fill="#ffb02e"/><ellipse cx="'+x+'" cy="'+(y+6)+'" rx="3" ry="6" fill="#4aa3ff"/>'}
+function tkl(x1,y1,x2,y2){return '<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="#555" stroke-width="2"/><circle cx="'+x2+'" cy="'+y2+'" r="3.5" fill="none" stroke="#555" stroke-width="1.5"/>'}
+function tksl(x,y,w,h){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="3" fill="#dfeaf2" stroke="#9fb3c4"/>'}
+function tkz(x0,x1,y0,y1,n){var p=[],k;for(k=0;k<=n;k++)p.push((x0+(x1-x0)*k/n).toFixed(1)+','+(k%2?y1:y0));return p.join(' ')}
+function tkpl(x,y,s){return '<polyline points="'+s+'" fill="none" stroke="rgba(140,100,40,.7)" stroke-width="1.4"/>'}
+function tkam(x,y,a){return '<g transform="translate('+x+' '+y+')"><path d="M0 0h10v32a5 5 0 0 1-10 0z" fill="#cfe8f2" stroke="#7aa" /><rect x="0" y="0" width="10" height="6" fill="#9bc"/>'+(a?'<path d="M-3 14l16 4" stroke="#c33" stroke-width="1.5"/>':'')+'</g>'}
+function tkdr(x,y,c){return '<path d="M'+x+' '+(y-6)+' q5 7 0 10 q-5 -3 0 -10z" fill="'+(c||'#7ec3f0')+'"/>'}
+
+function scRk(i){var s='',c=[[62,82,4,'#f4ead2'],[98,76,6,'#ff9aa8'],[70,120,5,'#f2d24a'],[100,112,4,'#f4ead2'],[56,106,3,'#ff9aa8'],[84,98,3,'#f2d24a']];
+s+='<circle cx="80" cy="100" r="56" fill="#e8cf98" stroke="#fff" stroke-width="3"/>';
+c.forEach(function(q){s+='<circle cx="'+q[0]+'" cy="'+q[1]+'" r="'+q[2]+'" fill="'+q[3]+'" stroke="rgba(90,60,20,.5)" stroke-width=".7"/>'});
+if(i===0||i===2)s+='<circle cx="98" cy="76" r="11" fill="none" stroke="#1d6fe0" stroke-width="2" stroke-dasharray="3 2"/>';
+if(i<3)s+=tkt(80,172,'Primärplatte (Mischkultur)');
+if(i===1)s+=tkf(190,118)+tkl(240,60,196,112);
+if(i===2)s+=tkl(150,12,100,70);
+if(i>=3){s+='<circle cx="240" cy="100" r="56" fill="#e8cf98" stroke="#fff" stroke-width="3"/>'+tkpl(0,0,tkz(204,276,70,98,14))+tkpl(0,0,tkz(210,270,112,134,12))+tkpl(0,0,tkz(222,262,142,148,6));
+ if(i===3)s+=tkl(300,30,262,76)+tkt(240,172,'Subkultur: frische Platte');
+ if(i===4)s+=tkt(240,172,'24 h bei 36 °C bebrüten')+tkt(240,186,'(kopfstehend)','middle',9)}
+if(i===5){[[215,128],[228,134],[240,126],[222,116],[248,138]].forEach(function(q){s+='<circle cx="'+q[0]+'" cy="'+q[1]+'" r="4" fill="#ff9aa8" stroke="rgba(90,60,20,.5)" stroke-width=".7"/>'});
+ [[200,166],[220,168],[240,166],[260,169],[280,167]].forEach(function(q,k){s+='<ellipse cx="'+q[0]+'" cy="'+q[1]+'" rx="9" ry="3.6" transform="rotate('+(k*17-30)+' '+q[0]+' '+q[1]+')" fill="#e0457a"/>'});s+=tkt(240,182,'Gram: nur eine Zellform','middle',9)}
+return s}
+
+function scGr(i){var s='',cp,cn,liq=null,cc=[[205,72],[219,66],[212,84],[228,77],[236,90],[224,96]],rr=[[205,120,-25],[228,126,15],[248,114,45],[262,130,-10],[238,140,60]],ug='#cfc9bc';
+if(i<5)cp=cn=ug;else if(i<7)cp=cn='#6b2fa0';else if(i<9)cp=cn='#3d1b66';else if(i<11){cp='#3d1b66';cn='#ece8dc'}else{cp='#6d3fb8';cn='#e0457a'}
+liq=i===5?'#5b2a86':i===7?'#6b4a1d':i===9?'#cfe0ee':i===11?'#e0457a':null;
+s+=tksl(14,70,140,56);
+if(i>=2)s+='<ellipse cx="84" cy="98" rx="36" ry="14" fill="'+(i===2?'#dbeaf5':'#cfc9bc')+'" opacity="'+(i===2?'.9':'.85')+'" stroke="'+(i===2?'#7aa':'none')+'"/>';
+if(liq)s+='<rect x="14" y="70" width="140" height="56" rx="3" fill="'+liq+'" opacity=".82"/>';
+if(i===0)s+=tkt(84,56,'Ethanol: säubern und entfetten');
+if(i===1)s+=tkt(26,86,'Nr. 1','start',9)+tkt(84,56,'Beschriften mit Bleistift');
+if(i===2)s+=tkl(150,60,100,95)+tkt(84,56,'Tropfen NaCl + Probe');
+if(i===3)s+=tkt(84,56,'Lufttrocknen');
+if(i===4)s+=tkf(84,156)+tkt(84,56,'3 mal rasch durch die Flamme');
+if(i===5)s+=tkt(84,56,'R1 Kristallviolett, 1 min');
+if(i===7)s+=tkt(84,56,'R2 Lugol, 1 min');
+if(i===9)s+=tkt(84,56,'R3 Alkohol-Aceton');
+if(i===11)s+=tkt(84,56,'R4 Safranin, 1 min');
+if(i===6||i===8||i===10||i===12){s+=tkt(84,56,'Mit Wasser abspülen');for(var k=0;k<4;k++)s+=tkdr(40+k*28,76+(k%2)*8)}
+if(i>=2){s+='<circle cx="240" cy="95" r="70" fill="#f4efe4" stroke="#556" stroke-width="3"/>';
+ cc.forEach(function(q){s+='<circle cx="'+q[0]+'" cy="'+q[1]+'" r="7" fill="'+cp+'" stroke="rgba(0,0,0,.25)" stroke-width=".6"/>'});
+ rr.forEach(function(q){s+='<ellipse cx="'+q[0]+'" cy="'+q[1]+'" rx="12" ry="4.6" transform="rotate('+q[2]+' '+q[0]+' '+q[1]+')" fill="'+cn+'" stroke="rgba(0,0,0,.25)" stroke-width=".6"/>'});
+ s+=tkt(232,55,'Gram+','middle',9)+tkt(205,150,'Gram−','middle',9)}
+if(i===13)s+=tkt(160,186,'1000× Öl: violett = Gram+, rosa = Gram−','middle',9);
+if(i<2)s+=tkt(235,100,'Mikroskop-Ansicht folgt','middle',10);
+return s}
+
+function scHt(i){var s='';
+if(i<=3){s+='<rect x="30" y="120" width="260" height="30" fill="#3b82c4"/><path d="M128 120 Q160 162 192 120Z" fill="#eef1f4" stroke="#3b82c4"/>'+'<ellipse cx="118" cy="116" rx="14" ry="5" fill="#d9d38a"/><ellipse cx="202" cy="116" rx="14" ry="5" fill="#d9d38a"/>'+tkt(60,108,'Vaseline','middle',9)+tkt(160,172,'Objektträger mit Hohlschliff','middle',9);
+ if(i===1){s+='<rect x="110" y="56" width="100" height="5" fill="#aad0f0" stroke="#7aa"/><path d="M140 56 Q160 34 180 56Z" fill="#2e8b3d"/>'+tkt(230,52,'Deckglas','start',9)+tkt(236,40,'+ Tropfen','start',9)}
+ if(i>=2){s+='<rect x="108" y="110" width="104" height="5" fill="#aad0f0" stroke="#7aa"/><path d="M140 115 Q160 146 180 115Z" fill="#2e8b3d"/>'+tkt(160,100,'hängender Tropfen','middle',9)}
+ if(i===2)s+=tkt(160,70,'↻ rasch umdrehen','middle',12,'#1d6fe0');
+ if(i===3)s+='<path d="M145 30h30v36l-6 10h-18l-6-10z" fill="#8895a3" stroke="#556"/>'+tkt(160,24,'Objektiv 40× (400fach)','middle',9)}
+else{s+='<circle cx="90" cy="92" r="64" fill="#f4efe4" stroke="#556" stroke-width="3"/><circle cx="230" cy="92" r="64" fill="#f4efe4" stroke="#556" stroke-width="3"/>';
+ [[66,70],[84,100],[60,110]].forEach(function(q,k){s+='<g><ellipse cx="'+q[0]+'" cy="'+q[1]+'" rx="9" ry="3.5" fill="#e0457a"/><animateTransform attributeName="transform" type="translate" values="0 0;22 -6;44 -12;0 0" dur="'+(3+k*.5)+'s" repeatCount="indefinite"/></g>'});
+ [[210,76],[236,104],[250,70]].forEach(function(q,k){s+='<g><ellipse cx="'+q[0]+'" cy="'+q[1]+'" rx="9" ry="3.5" fill="#e0457a"/><animateTransform attributeName="transform" type="translate" values="0 0;1.5 -1.5;-1.5 1;1 2;0 0" dur=".'+(5+k)+'s" repeatCount="indefinite"/></g>'});
+ s+=tkt(90,176,'gerichtet: beweglich','middle',9)+tkt(230,176,'Zittern: Brownsche Bewegung','middle',9)}
+return s}
+
+function scMk(i){var s='',a={0:'cd',1:'fk',2:'fs',3:'cd',4:'cz',5:'fs'}[i],h=function(k,w){return (a===k||(i===0&&k==='ck'))?'#1d6fe0':'#8a929b'},sw=function(k){return (a===k||(i===0&&k==='ck'))?3:1.2},r=R(9),k,j;
+s+='<rect x="64" y="14" width="18" height="24" fill="#b9a52e" stroke="#665" /><rect x="28" y="42" width="92" height="7" fill="#cfd5db" stroke="#8a929b"/><rect x="68" y="38" width="14" height="4" fill="#3b82c4"/>';
+s+='<rect x="52" y="58" width="46" height="16" rx="3" fill="#dfe3e8" stroke="'+h('cd')+'" stroke-width="'+sw('cd')+'"/><line x1="52" y1="68" x2="20" y2="76" stroke="'+h('cz')+'" stroke-width="'+(a==='cz'?4:2)+'"/>';
+s+='<rect x="48" y="112" width="54" height="9" rx="2" fill="#cfd5db" stroke="'+h('fs')+'" stroke-width="'+sw('fs')+'"/><rect x="28" y="124" width="104" height="26" rx="4" fill="#e6e8eb" stroke="#8a929b"/>';
+s+='<circle cx="134" cy="68" r="9" fill="#d0d4da" stroke="'+h('cd')+'" stroke-width="'+sw('cd')+'"/><circle cx="124" cy="138" r="11" fill="#c3c8cf" stroke="'+h('fk')+'" stroke-width="'+sw('fk')+'"/>';
+s+=tkt(88,28,'Objektiv','start',8)+tkt(75,86,'Kondensor','middle',8)+tkt(134,88,'Kondensortrieb','middle',8)+tkt(10,94,'Zentrierschraube','start',8)+tkt(75,109,'Leuchtfeldblende','middle',8)+tkt(124,162,'Fokustrieb','middle',8);
+s+='<defs><clipPath id="mkc"><circle cx="240" cy="95" r="62"/></clipPath><filter id="mkb"><feGaussianBlur stdDeviation="3"/></filter></defs><circle cx="240" cy="95" r="62" fill="#1b1b1f"/>';
+var spec='<g clip-path="url(#mkc)">';
+var bright=function(cx,cy,rad,f){return '<g clip-path="url(#mkc)"><circle cx="'+cx+'" cy="'+cy+'" r="'+rad+'" fill="#f1e8f4"'+(f?' filter="url(#mkb)"':'')+'/>'+dots(cx,cy,rad)+'</g>'};
+function dots(cx,cy,rad){var o='',q,x,y;for(q=0;q<70;q++){x=240+(r()-.5)*124;y=95+(r()-.5)*124;if(Math.pow(x-cx,2)+Math.pow(y-cy,2)<rad*rad*.8)o+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+(1.5+r()*2.5).toFixed(1)+'" fill="'+(r()>.4?'#7a3f8f':'#c56a9a')+'" opacity=".75"/>'}return o}
+if(i<=1)s+=bright(240,95,62,0);
+else if(i===2)s+=bright(265,73,17,1);
+else if(i===3)s+=bright(265,73,18,0);
+else if(i===4)s+=bright(240,95,22,0);
+else s+=bright(240,95,62,0)+'<path d="M196 51l8 8M284 51l-8 8M196 139l8-8M284 139l-8-8" stroke="#1d6fe0" stroke-width="2.5"/>';
+s+='<circle cx="240" cy="95" r="62" fill="none" stroke="#889" stroke-width="3"/>'+tkt(240,174,['Sehfeld mit Präparat','Sehfeld: Präparat scharf','Blende im Sehfeld (unscharf)','Blendenrand scharf, noch seitlich','Blende mittig zentriert','Blende bis zum Sehfeldrand geöffnet'][i],'middle',9);
+return s}
+
+function scOl(i){var s='',L={a:50,b:62,c:76},xs={a:125,b:160,c:195},tx_,ty_,act;
+s+='<rect x="40" y="152" width="240" height="8" fill="#cfd5db" stroke="#8a929b"/><rect x="95" y="142" width="130" height="8" fill="#dfeaf2" stroke="#9fb3c4"/><rect x="150" y="138" width="20" height="4" fill="#3b82c4"/>';
+if(i===0){act='b';tx_=0;ty_=28}else if(i===1||i===2){tx_=160-177.5;ty_=-6}else if(i<=4){act='c';tx_=160-xs.c;ty_=28}else{tx_=160-177.5;ty_=-6}
+if(i>=2&&i<=4)s+='<ellipse cx="160" cy="140" rx="12" ry="4" fill="#e8a317" opacity=".9"/>';
+if(i===5)s+='<rect x="130" y="128" width="60" height="9" fill="#fff" stroke="#9aa" transform="rotate(-8 160 132)"/>'+tkt(160,120,'Linsenpapier','middle',9);
+s+='<g transform="translate('+tx_+' '+ty_+')"><rect x="95" y="14" width="140" height="14" rx="4" fill="#8f98a3" stroke="#556"/>';
+[['a','10×'],['b','40×'],['c','100× Öl']].forEach(function(o){var hl=(act===o[0]);s+='<rect x="'+(xs[o[0]]-8)+'" y="28" width="16" height="'+L[o[0]]+'" fill="'+(o[0]==='c'?'#d6d0a0':'#b9bfc7')+'" stroke="'+(hl?'#1d6fe0':'#556')+'" stroke-width="'+(hl?3:1.2)+'"/>'+tkt(xs[o[0]],24,o[1],'middle',8)});
+s+='</g>';
+if(i===4){s+='<circle cx="290" cy="110" r="12" fill="#c3c8cf" stroke="#1d6fe0" stroke-width="3"/>'+tkt(290,138,'Feintrieb','middle',9)}
+if(i===1)s+=tkt(160,184,'Revolver weiterdrehen: kein Objektiv über dem Präparat','middle',9);
+if(i===2)s+=tkt(160,184,'1 Tropfen Immersionsöl','middle',9);
+return s}
+
+function scPap(i,k){var s='',pos=k==='ox'?'#16206e':'#0aa89a',neg=k==='ox'?'#fff':'#f8e5ea';
+s+=tksl(30,120,260,40);
+if(k==='ind'&&i===0)return s+tkf(160,70)+tkl(230,40,168,70)+tkt(160,180,'Öse im Brenner ausglühen oder Einmal-Öse nehmen','middle',9);
+if(k==='ox'&&i===0)return s+tkam(150,50,1)+tkt(160,40,'Ampulle leicht zusammendrücken, bis sie bricht','middle',9)+tkt(160,180,'Testreagenz','middle',9);
+if(k==='ind'&&i===1)s+=tkam(60,40,1);
+if(i===3){s+='<rect x="52" y="128" width="90" height="24" fill="#fff" stroke="#9aa" stroke-dasharray="3 2"/><rect x="178" y="128" width="90" height="24" fill="#fff" stroke="#9aa" stroke-dasharray="3 2"/>'+'<ellipse cx="97" cy="140" rx="24" ry="7" fill="'+pos+'" opacity=".95"/>'+'<ellipse cx="223" cy="140" rx="24" ry="7" fill="'+neg+'" stroke="#d9c" stroke-width=".5"/>'+tkt(97,118,k==='ox'?'OX+ blau-schwarz':'IND+ blau-grün','middle',10)+tkt(223,118,k==='ox'?'OX− keine Färbung':'IND− rosa / nichts','middle',10)+tkt(160,184,k==='ox'?'innerhalb von 30 Sekunden ablesen':'innerhalb von 2 Minuten ablesen','middle',9);return s}
+s+='<rect x="115" y="128" width="90" height="24" fill="#f1f3f5" stroke="#9aa" stroke-dasharray="3 2"/>';
+if(i>=1){[130,155,180].forEach(function(x){s+=tkdr(x,136,'#cfe8f2')});s+=tkt(12,112,'Filterblättchen mit Reagenz','start',9)}
+if(i===2){s+='<ellipse cx="160" cy="141" rx="20" ry="6" fill="#cfc9bc" opacity=".9"/>'+tkl(225,60,165,138)+tkt(160,180,k==='ox'?'Plastik-Öse, keine Metallöse':'Kolonie auf dem feuchten Papier verstreichen','middle',9)}
+return s}
+
+function scKoh(i){var s=tksl(30,120,260,40);
+if(i===0)return s+tkf(160,70)+tkl(230,40,168,70)+tkt(160,180,'Öse ausglühen (oder Einmal-Öse)','middle',9);
+if(i===1)return s+'<ellipse cx="160" cy="140" rx="30" ry="9" fill="#cfe6f5" stroke="#7aa"/>'+'<ellipse cx="160" cy="140" rx="12" ry="4" fill="#cfc9bc"/>'+tkl(230,70,166,140)+tkt(12,112,'Kolonie im Tropfen 3 % KOH verreiben','start',9);
+if(i===2)return s+'<ellipse cx="160" cy="140" rx="30" ry="9" fill="#cfe6f5" stroke="#7aa"/>'+'<path d="M160 140 C150 110 175 90 166 60" fill="none" stroke="#7a8da0" stroke-width="2"/>'+tkl(166,48,166,58)+tkt(160,184,'Suspension mit der Öse anheben','middle',9);
+return s+'<ellipse cx="100" cy="140" rx="26" ry="8" fill="#cfe6f5" stroke="#7aa"/><ellipse cx="220" cy="140" rx="26" ry="8" fill="#cfe6f5" stroke="#7aa"/>'+tkl(106,108,102,130)+'<path d="M220 140 C212 110 236 90 226 50" fill="none" stroke="#7a8da0" stroke-width="2"/>'+tkl(226,40,226,50)+tkt(100,100,'gr+ : wässrig','middle',10)+tkt(222,30,'gr− : zieht Fäden','middle',10)+tkt(160,184,'Fäden durch freigesetzte, klebrige DNA','middle',9)}
+
+function scUre(i){var s='',tube=function(x,fill,cap,lbl){return '<path d="M'+x+' 50 v90 a14 14 0 0 0 28 0 v-90z" fill="#f4f8fb" stroke="#8aa"/><path d="M'+x+' 90 v50 a14 14 0 0 0 28 0 v-50z" fill="'+fill+'"/>'+(cap?'<rect x="'+(x-2)+'" y="'+(cap===2?38:44)+'" width="32" height="8" rx="3" fill="#7c8a99"/>':'')+(lbl?tkt(x+14,172,lbl,'middle',9):'')};
+if(i===0)return s+tube(150,'#f0d37a',0,'Urease-Medium')+tkl(230,20,164,88)+tkt(160,24,'frische Kolonie übertragen','middle',9);
+if(i===1)return s+tube(150,'#f0d37a',2,'')+tkt(160,24,'Röhrchen locker verschließen','middle',10)+tkt(164,178,'Kappe locker, damit Luft nachströmt','middle',9);
+if(i===2)return s+'<rect x="80" y="30" width="160" height="130" rx="12" fill="#e9edf1" stroke="#8aa" stroke-width="2"/>'+tube(150,'#f0d37a',1,'')+tkt(160,22,'Brutschrank','middle',10)+tkt(160,176,'35–37 °C, 2–24 Stunden','middle',10);
+return s+tube(90,'#f0b26a',1,'URE− gelb/orange')+tube(210,'#d93f7a',1,'URE+ pink/rot')}
+
+function scKat(i){var s=tksl(30,110,260,50),L='<ellipse cx="90" cy="136" rx="22" ry="8" fill="#cfc9bc" opacity=".9"/>',b=function(cx,cy){var o='',q=[[0,0,6],[10,-6,5],[-9,-5,5],[3,-12,4],[16,3,4],[-15,4,4],[9,-17,3]];q.forEach(function(p){o+='<circle cx="'+(cx+p[0])+'" cy="'+(cy+p[1])+'" r="'+p[2]+'" fill="#bcd8f0" stroke="#6a9cc6"/>'});return o};
+s+=L;
+if(i===0)return s+tkl(150,60,96,130)+tkt(24,100,'Einzelkolonie verreiben','start',9)+tkt(160,180,'nicht von Blutagar abnehmen','middle',9);
+if(i===1)return s+'<path d="M90 98 q4 7 0 10 q-4 -3 0 -10z" fill="#bcd8f0" stroke="#6a9cc6"/><line x1="90" y1="30" x2="90" y2="92" stroke="#7a8da0" stroke-width="3"/>'+tkt(160,40,'3 % H₂O₂ zutropfen','middle',10)+tkt(90,152,'Probe','middle',9);
+if(i===2)return s+'<ellipse cx="220" cy="136" rx="22" ry="8" fill="#cfc9bc" opacity=".9"/>'+tkt(90,152,'Probe + H₂O₂','middle',9)+tkt(220,152,'Kontrolle: Wasser/NaCl','middle',9)+tkt(160,184,'Negativkontrolle darf nicht schäumen','middle',9);
+return s+'<ellipse cx="220" cy="136" rx="22" ry="8" fill="#cfc9bc" opacity=".9"/>'+b(90,132)+tkt(90,98,'KAT+ Schaum','middle',10)+tkt(220,98,'Kontrolle: kein Schaum','middle',10)+tkt(160,184,'rasche Schaumbildung = Katalase positiv','middle',9)}
+
+function scKoa(i){var s=tksl(30,110,260,50),cl=function(cx,cy,n){var o='',q,r=R(cx);for(q=0;q<n;q++)o+='<circle cx="'+(cx+(r()-.5)*40).toFixed(1)+'" cy="'+(cy+(r()-.5)*12).toFixed(1)+'" r="'+(1.5+r()*1.8).toFixed(1)+'" fill="#fffbe6" stroke="#b9a85a" stroke-width=".6"/>';return o};
+if(i===0)return s+tkf(250,50)+'<ellipse cx="110" cy="136" rx="24" ry="9" fill="#f4ecb0" stroke="#b9a85a"/>'+tkt(110,108,'Tropfen Kaninchenplasma','middle',9)+tkt(160,184,'Öse ausglühen, Plasma als Tropfen auf den Objektträger','middle',9);
+if(i===1)return s+'<ellipse cx="110" cy="136" rx="24" ry="9" fill="#f4ecb0" stroke="#b9a85a"/><ellipse cx="66" cy="136" rx="8" ry="4" fill="#cfc9bc"/>'+tkl(120,60,70,132)+tkt(150,104,'Kolonie daneben, langsam einreiben','start',9);
+if(i===2)return s+'<ellipse cx="110" cy="136" rx="24" ry="9" fill="#f4ecb0" stroke="#b9a85a"/><ellipse cx="226" cy="136" rx="24" ry="9" fill="#e6f0f6" stroke="#7aa"/><ellipse cx="196" cy="136" rx="7" ry="3.5" fill="#cfc9bc"/>'+tkt(110,108,'Probe','middle',9)+tkt(226,108,'Kontrolle (Wasser/NaCl)','middle',9)+tkt(160,184,'Kontrolle darf nicht verklumpen','middle',9);
+return s+'<ellipse cx="110" cy="136" rx="24" ry="9" fill="#f4ecb0" stroke="#b9a85a"/>'+cl(110,136,16)+'<ellipse cx="226" cy="136" rx="24" ry="9" fill="#f7f1cf" stroke="#b9a85a"/>'+tkt(110,108,'KOA+ Klümpchen','middle',10)+tkt(226,108,'KOA− milchig-trüb','middle',10)+tkt(160,184,'Verklumpung = Koagulase positiv','middle',9)}
+
+var TKS=[
+{id:'ds',t:'Dreiquadranten',ic:'🧫',p:'Ausstrich zur Gewinnung von Einzelkolonien.',st:[],fin:['An welcher Stelle der Platte liegen die Einzelkolonien?','Im 3. Quadranten',['Im 1. Quadranten','Genau am Rand des Deckels','Überall gleich dicht'],'Durch das Ausdünnen mit jeweils frisch ausgeglühter Öse werden die Keime pro Quadrant weniger, im 3. Quadranten liegen sie einzeln.'],err:''},
+{id:'rk',t:'Reinkultur',ic:'🔬',p:'Eine Reinkultur stammt von einer einzigen Kolonie ab und enthält nur eine Keimart.',sc:scRk,st:[['Einzelkolonie wählen','Auf der Primärplatte eine gut isolierte Einzelkolonie mit typischem Aussehen auswählen.',1],['Öse ausglühen','Impföse im Brenner ausglühen und abkühlen lassen.',1],['Kolonie abnehmen','Mit der kalten Öse nur diese eine Kolonie berühren, ohne Nachbarkolonien zu streifen.',1],['Subkultur anlegen','Auf einer frischen Platte im Dreiquadrantenausstrich verteilen.',1],['Bebrüten','Platte kopfstehend 18 bis 24 Stunden bei 36 °C bebrüten.',0],['Reinheit prüfen','Reinheitskontrolle: Alle Kolonien sehen gleich aus, im Gram-Präparat zeigt sich nur eine Zellform und -farbe.',1]],fin:['Woran erkennst du bei der Reinheitskontrolle eine Reinkultur?','Einheitliche Kolonien und im Gram-Präparat nur eine Zellform',['Mehrere Koloniefarben auf der Platte','Die Platte riecht stark','Besonders große Kolonien'],'Mischt sich ein zweites Kolonie-Aussehen oder eine zweite Zellform dazu, ist die Kultur verunreinigt und wird neu abgeimpft.'],err:'Nur eine Kolonie berühren. Streift die Öse Nachbarkolonien, entsteht wieder eine Mischkultur. Frische Kolonien verwenden, nicht zu alte.'},
+{id:'gr',t:'Gram-Färbung',ic:'🎨',p:'Differentialfärbung: Grampositive Bakterien halten den Farbstoffkomplex in der dicken Mureinschicht fest (violett), gramnegative werden entfärbt und mit Safranin rosa gegengefärbt.',sc:scGr,st:[['Entfetten','Objektträger mit Ethanol säubern und entfetten.',0],['Beschriften','Objektträger mit Bleistift beschriften.',0],['Probe verteilen','Einen Tropfen Wasser oder NaCl-Lösung auf den Objektträger geben und mit der Impföse eine Probe darin vermischen.',1],['Trocknen','Lufttrocknen lassen.',0],['Hitze fixieren','Objektträger 3 mal rasch durch die Brennerflamme ziehen.',1],['Kristallviolett','Ausstrich mit Kristallviolett (R1) überschichten und 1 Minute einwirken lassen.',1],['Spülen','Sorgfältig mit Wasser abspülen.',0],['Lugol','Mit Lugol (R2) überschichten und 1 Minute einwirken lassen.',1],['Spülen','Sorgfältig mit Wasser abspülen.',0],['Alkohol-Aceton','Mit Alkohol-Aceton (R3) entfärben.',1],['Spülen','Sorgfältig mit Wasser abspülen.',0],['Safranin','Mit Safranin (R4) überschichten und 1 Minute einwirken lassen.',1],['Spülen und trocknen','Mit Wasser abspülen, danach trocknen.',0],['Mikroskopieren','Mit Ölimmersion (1000fach) auswerten: Grampositive erscheinen violett, gramnegative rosa.',1]],fin:['Welcher Schritt entfärbt gramnegative Bakterien?','Alkohol-Aceton (R3)',['Kristallviolett (R1)','Lugol (R2)','Safranin (R4)'],'Gramnegative Zellen verlieren den Farbstoffkomplex, grampositive halten ihn fest. Sichere Nachweise sind Gram-Färbung und KOH-Test.'],err:'Zu langes Entfärben macht grampositive Zellen scheinbar gramnegativ. Zu dicke oder zu alte Ausstriche und zu schwaches Fixieren verfälschen das Bild.'},
+{id:'ht',t:'Hängender Tropfen',ic:'💧',p:'Nativpräparat zum Nachweis der Beweglichkeit lebender Bakterien. Der Objektträger mit Hohlschliff lässt den Tropfen frei am Deckglas hängen.',sc:scHt,st:[['Vaseline auftragen','Hohlschliffobjektträger bereitlegen und die Vertiefung mit Vaseline umranden. Der dichte Abschluss vermeidet Verdunstung.',1],['Tropfen aufs Deckglas','Aus der Flüssigkultur (nicht älter als 6 bis 8 Stunden) mit der Pipette einen kleinen Tropfen auf ein Deckglas geben.',1],['Umdrehen','Den Objektträger rasch umdrehen: Der Tropfen hängt jetzt frei in der Vertiefung.',1],['Mikroskopieren','Bei 400facher Vergrößerung mikroskopieren.',1],['Bewegung beurteilen','Echte Beweglichkeit ist eine gerichtete Ortsveränderung. Brownsche Molekularbewegung ist nur ein Zittern auf der Stelle.',0]],fin:['Woran erkennst du echte Beweglichkeit?','An gerichteter Ortsveränderung der Bakterien',['An Zittern auf der Stelle','Daran, dass alle Zellen gemeinsam in eine Richtung treiben','An einem Farbumschlag des Tropfens'],'Zittern auf der Stelle ist Brownsche Molekularbewegung, ein gemeinsames Driften ist nur Strömung. Vibrionen sind sehr schnell, Listerien zeigen eine taumelnde Bewegung.'],err:'Zu alte Kultur, ein undichter Vaselinerand (Verdunstung, Strömung) und Verwechseln von Zittern mit Beweglichkeit sind die häufigsten Fehler.'},
+{id:'mk',t:'Köhlern',ic:'🔭',p:'Köhlersche Beleuchtung: Leuchtfeldblende scharf abbilden und zentrieren, damit das Präparat gleichmäßig ausgeleuchtet und kontrastreich zu sehen ist.',sc:scMk,st:[['Kondensor hoch','Kondensor auf Hellfeldposition stellen und mit dem Kondensortrieb in den oberen Anschlag bringen. Leuchtfeldblende und Aperturblende vollständig öffnen.',1],['Scharf stellen','Präparat mit dem Fokussiertrieb scharf stellen. Der Fokus bleibt bei den weiteren Einstellungen erhalten.',1],['Leuchtfeldblende schließen','Leuchtfeldblende schließen, bis sie im Sehfeld sichtbar ist.',1],['Kondensor absenken','Bild der Leuchtfeldblende durch Absenken des Kondensors mit dem Kondensortrieb scharf stellen. Der Rand erscheint maximal scharf.',1],['Zentrieren','Bild der Leuchtfeldblende mit den Kondensor-Zentrierschrauben mittig justieren.',1],['Blende öffnen','Leuchtfeldblende so weit öffnen, bis ihr Rand gerade hinter dem Sehfeldrand verschwindet. Phasenkontrast wird danach getrennt eingestellt.',0]],fin:['Was wird durch das Absenken des Kondensors scharf gestellt?','Der Rand der Leuchtfeldblende',['Das Präparat','Die Aperturblende','Das Okular'],'Das Präparat wurde vorher mit dem Fokussiertrieb scharf gestellt. Der Kondensor bildet danach die Leuchtfeldblende scharf ab.'],err:'Wird zwischendurch am Fokussiertrieb gedreht, geht der Bezug verloren. Ist die Blende nicht zentriert, ist das Sehfeld ungleichmäßig ausgeleuchtet.'},
+{id:'ol',t:'Ölimmersion',ic:'🔍',p:'Das 100×-Objektiv wird mit Immersionsöl benutzt (1000fache Gesamtvergrößerung), zum Beispiel für die Gram-Färbung.',sc:scOl,st:[['Einstellen mit 40×','Präparat mit 4× und 10×, dann mit 40× scharf stellen und die interessante Stelle in die Mitte schieben.',1],['Objektiv wegschwenken','Revolver drehen, bis zwischen 40× und 100× kein Objektiv über dem Präparat steht.',1],['Öl auftropfen','Einen kleinen Tropfen Immersionsöl auf das Präparat geben.',1],['100× einschwenken','Das Ölimmersionsobjektiv einschwenken. Es taucht in den Ölfilm.',1],['Feintrieb','Nur mit dem Feintrieb scharf stellen. Kondensor oben, Aperturblende weit geöffnet.',1],['Aufräumen','Danach Objektiv und Präparat mit Linsenpapier reinigen. Öl nie auf Trockenobjektive bringen.',0]],fin:['Womit stellt man mit dem 100×-Ölimmersionsobjektiv scharf?','Nur mit dem Feintrieb',['Mit dem Grobtrieb','Mit dem Kondensortrieb','Mit der Aperturblende'],'Mit dem Grobtrieb können Objektiv und Präparat beschädigt werden.'],err:'Zu viel Öl, Luftblasen im Öl und vergessenes Reinigen verschlechtern das Bild. Öl auf dem 40×-Objektiv beschädigt es.'},
+{id:'ox',t:'Oxidase',ic:'🔵',p:'Nachweis der Cytochrom-c-Oxidase aus der Atmungskette. Das Reagenz färbt sich dabei blau-schwarz.',sc:function(i){return scPap(i,'ox')},st:[['Ampulle brechen','Ampulle mit dem Testreagenz leicht zusammendrücken, bis sie bricht.',1],['Filterpapier tränken','Ein Filterblättchen auf einem Objektträger platzieren und mit einigen Tropfen Reagenz befeuchten.',1],['Kolonie verstreichen','Mit der Impföse (keine Metallöse, sie führt zu unerwünschten Farbreaktionen) eine Kolonie auf dem feuchten Filterpapier verstreichen.',1],['Ablesen','Innerhalb von 30 Sekunden auswerten: blau-schwarz = OX+, keine oder verzögerte Färbung = OX−.',0]],fin:['Warum nimmt man beim Oxidase-Test keine Metallöse?','Metall kann Farbreaktionen auslösen, die nichts mit dem Enzym zu tun haben',['Metall verbrennt das Reagenz','Die Öse wird zu heiß','Das Filterpapier reißt'],'Beim Oxidase-Test können Metallösen oder alte Reagenzien Farbreaktionen auslösen, die mit dem eigentlichen Enzym nichts zu tun haben.'],err:'Metallöse und altes Reagenz geben Farbreaktionen ohne Enzym. Nach 30 Sekunden gilt ein Umschlag nicht mehr (verzögert = OX−).'},
+{id:'koh',t:'KOH-Test',ic:'🧴',p:'3 % KOH löst die Zellwand gramnegativer Bakterien auf, die DNA wird frei und die Suspension wird zähflüssig. Grampositive bleiben wässrig.',sc:scKoh,st:[['Öse ausglühen','Bunsenbrenner entzünden (keimarmer Arbeitsraum), Impföse ausglühen oder Einmal-Impföse verwenden.',1],['Kolonie verreiben','Eine Bakterienkolonie mit einem Tropfen 3 % KOH-Lösung auf einem Objektträger verreiben.',1],['Anheben','Die Suspension mit der Impföse anheben.',1],['Auswerten','Zähflüssig und Fäden = gramnegativ. Wässrig, keine Fäden = grampositiv.',0]],fin:['Was bedeutet es, wenn sich beim Anheben Fäden ziehen?','Gramnegativ: Die Zellwand löst sich auf und DNA wird frei',['Grampositiv: Die Zellwand ist besonders dick','Katalase positiv','Oxidase positiv'],'DNA ist klebrig. Gramnegative Bakterien werden aufgelöst, deshalb wird die Suspension fadenziehend.'],err:'Zu viel Bakterienmaterial kann falsch positive Ergebnisse (Fadenbildung) erzeugen, weil die Mischung dann auch ohne Zellwandauflösung fadenziehend wird.'},
+{id:'in',t:'Indol',ic:'🧪',p:'Tryptophanase spaltet Tryptophan zu Indol. Mit dem Reagenz (DMACA) entsteht ein blau/blaugrüner Farbumschlag.',sc:function(i){return scPap(i,'ind')},st:[['Öse ausglühen','Bunsenbrenner entzünden (keimarmer Arbeitsraum), Impföse ausglühen oder Einmal-Impföse nehmen.',1],['Reagenz auftragen','Ampulle mit dem Testreagenz leicht zusammendrücken, bis sie bricht. Ein Filterblättchen auf dem Objektträger mit einigen Tropfen Reagenz befeuchten.',1],['Kolonie verstreichen','Mit der Impföse eine Kolonie auf dem feuchten Filterpapier verstreichen.',1],['Ablesen','Innerhalb von 2 Minuten auswerten: blau/blaugrün = IND+, rosa oder kein Farbumschlag = IND−.',0]],fin:['Was kann beim Indol-Test ein falsch negatives Ergebnis verursachen?','Spätes Ablesen oder abgelaufenes Reagenz',['Zu frische Kultur','Ein zu kleines Filterblättchen','Ein zu kühler Raum'],'Nach 2 Minuten ist das Ergebnis nicht mehr zuverlässig, ein Reagenz nach Haltbarkeitsdatum kann nicht mehr reagieren.'],err:'Spätes Ablesen oder ein abgelaufenes Reagenz führen zu falsch negativen Ergebnissen.'},
+{id:'ur',t:'Urease',ic:'🟣',p:'Urease spaltet Harnstoff in Ammoniak und CO₂. Ammoniak erhöht den pH, der Indikator (Phenolrot) schlägt um.',sc:scUre,st:[['Frische Kolonie','Bunsenbrenner entzünden, Impföse ausglühen oder Einmal-Öse. Eine frische Kolonie auf das Urease-Testmedium (Urea-Agar oder -Brühe) übertragen.',1],['Verschließen','Röhrchen oder Testampulle locker verschließen.',1],['Bebrüten','Bei 35 bis 37 °C inkubieren.',1],['Ablesen','Nach 2 bis 24 Stunden: pink/rot = URE+, gelb/orange = URE−.',0]],fin:['Warum schlägt das Urease-Medium nach pink um?','Ammoniak aus der Harnstoffspaltung erhöht den pH',['CO₂ senkt den pH-Wert','Laktose wird zu Säure vergoren','Indol färbt das Medium'],'Urease spaltet Harnstoff zu Ammoniak und CO₂. Der pH steigt, der pH-Indikator wird pink.'],err:'Zu alte Kolonien, zu kurze oder zu lange Bebrütung verfälschen den Umschlag. Das Medium locker verschließen.'},
+{id:'ka',t:'Katalase',ic:'💨',p:'Katalase spaltet Wasserstoffperoxid (H₂O₂) in Wasser und Sauerstoff. Der Sauerstoff entweicht als Schaum.',sc:scKat,st:[['Kolonie verreiben','Bunsenbrenner entzünden, Impföse ausglühen. Eine Einzelkolonie auf einem sauberen Objektträger verreiben (nicht von Columbia-/Blutagar).',1],['H₂O₂ zutropfen','Testreagenz (3 % H₂O₂) tropfenweise dazugeben.',1],['Negativkontrolle','Kolonie mit Wasser oder NaCl-Lösung verreiben. Hier darf keine Schaumbildung passieren, sonst ist der Test nicht auswertbar.',1],['Ablesen','Rasche Schaumbildung = KAT+, keine oder verzögerte Schaumbildung = KAT−.',0]],fin:['Warum soll die Kolonie nicht von Blutagar genommen werden?','Erythrozyten können Schaum erzeugen und das Ergebnis falsch positiv machen',['Blutagar enthält Katalase-Hemmstoffe','Die Kolonien sind dort zu klein','Blutagar färbt das H₂O₂ gelb'],'Die Wahl des Mediums und die Inkubationszeit sind entscheidend. Blutagar kann durch Erythrozyten falsch positive Katalase-Ergebnisse zeigen.'],err:'Blutagar-Reste (Erythrozyten) geben falsch positiven Schaum. Eine schäumende Negativkontrolle macht den Test ungültig.'},
+{id:'ko',t:'Koagulase',ic:'🩸',p:'Nachweis der Koagulase (freie Koagulase oder Clumping-Faktor A) von S. aureus. Sie lässt Kaninchenplasma durch Fibrinausfällung verklumpen.',sc:scKoa,st:[['Plasmatropfen','Bunsenbrenner entzünden, Impföse ausglühen. Testreagenz (Kaninchenplasma) als Tropfen auf den Objektträger geben.',1],['Kolonie einreiben','Eine Einzelkolonie mit der Impföse daneben legen und langsam einreiben.',1],['Negativkontrolle','Kolonie mit Wasser oder NaCl-Lösung verreiben. Hier darf keine Klümpchenbildung passieren, sonst ist der Test nicht auswertbar.',1],['Ablesen','Klümpchen, Verklumpung = KOA+. Keine Klümpchen, milchig-trübe homogene Suspension = KOA−.',0]],fin:['Was gilt, wenn schon die Negativkontrolle verklumpt?','Der Test ist nicht auswertbar',['Der Keim ist Koagulase positiv','Der Keim ist Koagulase negativ','Der Test gilt als bestätigt'],'Die Kontrolle prüft, ob die Probe von selbst verklumpt (Autoagglutination).'],err:'Verklumpende Kontrolle: Test nicht auswertbar. Positive und negative Kontrollstämme regelmäßig mitlaufen lassen und Beobachtungen dokumentieren.'}
+];
+var LT='tech';try{var lt0=localStorage.getItem('kd-lt');if(['tech','ref','me','more'].indexOf(lt0)>-1)LT=lt0}catch(e){}
+function lnav(){return '<div class="lnav">'+[['tech','🧰','Techniken'],['ref','📖','Nachschlagen'],['me','📊','Mein Stand'],['more','⚙️','Mehr']].map(function(x){return '<button class="lnb'+(x[0]===LT?' on':'')+'" data-ln="'+x[0]+'"><b>'+x[1]+'</b>'+x[2]+'</button>'}).join('')+'</div>'}
+var TS={id:'ds',i:0,mode:0,ask:null,fb:'',wrong:[],fd:{},pl:0,iv:0};
+try{TS.mode=localStorage.getItem('kd-tmode')==='1'?1:0}catch(e){}
+function tkGet(){for(var k=0;k<TKS.length;k++)if(TKS[k].id===TS.id)return TKS[k];return TKS[0]}
+function tkShuf(a){a=a.slice();for(var k=a.length-1;k>0;k--){var j=Math.floor(Math.random()*(k+1)),t=a[k];a[k]=a[j];a[j]=t}return a}
+function tkAsk(kind){var T0=tkGet(),o,ex,sh;
+if(kind==='n'){var n=TS.i+1,c=T0.st[n][0];ex=[];T0.st.forEach(function(q){if(q[0]!==c&&ex.indexOf(q[0])<0)ex.push(q[0])});sh=tkShuf(ex).slice(0,3);o=tkShuf([{t:c,ok:1}].concat(sh.map(function(x){return {t:x,ok:0}})));return {kind:'n',qid:T0.id+'_s'+n,q:'Was kommt als Nächstes?',o:o,ex:''}}
+var f=T0.fin;o=tkShuf([{t:f[1],ok:1}].concat(f[2].map(function(x){return {t:x,ok:0}})));return {kind:'f',qid:T0.id+'_f1',q:f[0],o:o,ex:f[3]}}
+function tkNeedFin(){var T0=tkGet();if(TS.mode&&!TS.ask&&!TS.fd[T0.id]&&(T0.id==='ds'||TS.i===T0.st.length-1))TS.ask=tkAsk('f')}
+function tkAward(qid,pts){if(RC.tq[qid])return 0;var old=rankOf(RC.life);RC.tq[qid]=1;RC.life+=pts;if(Object.keys(RC.tq).length>=20)RC.bd.tech=1;recSave();try{draw()}catch(e){}return pts+(rankOf(RC.life)>old?1000*(rankOf(RC.life)+1):0)}
+function tkQHtml(){var a=TS.ask,h='';if(!TS.mode)return '';tkNeedFin();a=TS.ask;
+if(TS.fb)h+='<div class="tkfb">'+TS.fb+'</div>';
+if(!a)return h;
+h+='<div class="tkq"><b>'+(a.kind==='f'?'Abschlussfrage: ':'')+esc(a.q)+'</b>';
+a.o.forEach(function(o,k){h+='<button class="tko'+(TS.wrong.indexOf(k)>-1?' bad':'')+'" data-ta="'+k+'"'+(TS.wrong.indexOf(k)>-1?' disabled':'')+'>'+esc(o.t)+'</button>'});
+h+='<button class="tkskip" data-tskip="1">Überspringen</button></div>';return h}
+function tkSzBody(){return '<canvas id="szc" width="300" height="300" class="szc"></canvas><div id="szt" class="hint"></div><div class="szb"><button data-sz="p">▶ Start</button><button data-sz="n">Weiter ▶</button><button data-sz="r">↺ Neu</button></div>'}
+function tkInner(){var T0=tkGet(),h='<h3>Techniken Schritt für Schritt</h3><p class="hint">Nach deinem Arbeitsblatt (LF1/EPA2). Wähle eine Technik und geh sie Schritt für Schritt durch.</p>';
+h+='<div class="tkm"><button class="tkc'+(TS.mode?'':' on')+'" data-tm="0">👀 Nur anschauen</button><button class="tkc'+(TS.mode?' on':'')+'" data-tm="1">❓ Mit Fragen</button></div>';
+h+='<div class="tkcs">'+TKS.map(function(t){return '<button class="tkc'+(t.id===TS.id?' on':'')+'" data-tk="'+t.id+'">'+t.ic+' '+t.t+'</button>'}).join('')+'</div>';
+h+='<h4 class="tkh">'+T0.ic+' '+T0.t+'</h4><p class="hint">'+T0.p+'</p>';
+if(T0.id==='ds')h+=tkSzBody();
+else{var n=T0.st.length,i=TS.i,s=T0.st[i];h+='<div class="tkg"><div class="tkl">'+tkv(T0.sc(i))+'</div><div class="tkr">';
+ h+='<div class="tkx"><b>Schritt '+(i+1)+' von '+n+': '+esc(s[0])+'</b><br>'+esc(s[1])+'</div>';
+ h+='<div class="szb"><button data-ts="p"'+(i?'':' disabled')+'>◀ Zurück</button>'+(TS.mode?'':'<button data-ts="a">'+(TS.pl?'⏸ Stopp':'▶ Start')+'</button>')+'<button data-ts="n"'+(i<n-1&&!TS.ask?'':' disabled')+'>Weiter ▶</button><button data-ts="r">↺ Neu</button></div>';
+
+ if(i===n-1&&T0.err)h+='<div class="tke"><b>Typische Fehler:</b> '+esc(T0.err)+'</div>';h+='</div></div>'}
+h+='<div id="tkq">'+tkQHtml()+'</div>';
+h+='<details class="tkd"><summary>Wenn das Ergebnis unklar ist</summary><p class="hint">Erst die Durchführungsschritte prüfen: richtiges Reagenz, frische Kultur, Auswertungszeit eingehalten? Test mit bekanntem Kontrollstamm oder nach Laborrichtlinie wiederholen. Bleibt die Unsicherheit, im Team oder mit der Lehrperson besprechen. Positive und negative Kontrollen regelmäßig mitführen und alle Beobachtungen genau dokumentieren. Sichere Nachweise sind der KOH-Test und die Gram-Färbung. Bakterien verhalten sich nicht immer wie im Lehrbuch.</p></details>';
+return h}
+function techCard(){return '<div class="card" id="tcard">'+tkInner()+'</div>'}
+function tkRender(){var c=$('#tcard');if(!c){clearInterval(TS.iv);TS.pl=0;return}c.innerHTML=tkInner();if(TS.id==='ds')initStreak();else clearInterval(SZ.iv)}
+function tkQRender(){var q=$('#tkq');if(q)q.innerHTML=tkQHtml();var b=document.querySelector('#tcard [data-ts="n"]');if(b)b.disabled=!!TS.ask||TS.i>=tkGet().st.length-1}
+function tkStop(){clearInterval(TS.iv);TS.pl=0}
+document.addEventListener('click',function(e){var t=e.target,b,T0,n;if(!t.closest||!t.closest('#tcard'))return;
+if(b=t.closest('[data-tk]')){tkStop();TS.id=b.dataset.tk;TS.i=0;TS.ask=null;TS.fb='';TS.wrong=[];tkRender();return}
+if(b=t.closest('[data-tm]')){tkStop();TS.mode=+b.dataset.tm;try{localStorage.setItem('kd-tmode',String(TS.mode))}catch(x){}TS.ask=null;TS.fb='';TS.wrong=[];tkRender();return}
+T0=tkGet();n=T0.st.length;
+if(b=t.closest('[data-ts]')){var k=b.dataset.ts;TS.fb='';TS.wrong=[];
+ if(k==='p'){tkStop();TS.ask=null;if(TS.i>0)TS.i--}
+ else if(k==='r'){tkStop();TS.ask=null;TS.i=0}
+ else if(k==='a'){if(TS.pl){tkStop()}else{if(TS.i>=n-1)TS.i=0;TS.pl=1;TS.iv=setInterval(function(){if(!$('#tcard')||TS.id!==T0.id){tkStop();return}if(TS.i<n-1)TS.i++;else tkStop();tkRender()},2600)}}
+ else if(k==='n'&&!TS.ask&&TS.i<n-1){if(TS.mode&&T0.st[TS.i+1][2])TS.ask=tkAsk('n');else TS.i++}
+ tkRender();return}
+if(b=t.closest('[data-ta]')){var a=TS.ask;if(!a)return;var o=a.o[+b.dataset.ta];
+ if(o.ok){var g=tkAward(a.qid,a.kind==='f'?5:3),pt=g%1000,up=Math.floor(g/1000)-1;TS.fb='✅ Richtig!'+(pt?' +'+pt+' Punkte':' (schon früher gelöst, keine Punkte)')+(up>-1?' ⬆️ Neuer Rang: '+RANKS[up][1]+'!':'')+(a.ex?'<br><span class="hint">'+esc(a.ex)+'</span>':'');if(a.kind==='n')TS.i++;else TS.fd[T0.id]=1;TS.ask=null;TS.wrong=[];tkRender()}
+ else{TS.wrong.push(+b.dataset.ta);TS.fb='Nicht ganz. Versuch es noch einmal.';tkQRender()}
+ return}
+if(b=t.closest('[data-tskip]')){var a2=TS.ask;if(a2){if(a2.kind==='n')TS.i++;else TS.fd[T0.id]=1}TS.ask=null;TS.wrong=[];TS.fb='';tkRender()}});
+
+/* ===== Laborblatt zum Ausfüllen (nach LF1/EPA2, alle Keime der App) ===== */
+var LBC=['Oxidase','KOH','Indol','Urease','Katalase','Koagulase','Gram'],LBH=['Oxi','KOH','Indol','Ure','Kat','Koag','Gram'];
+/* Abweichungen und Hinweise laut Skript: v = Sollwert, alt = beide Eintragungen gelten, n = Hinweis */
+var LBO={
+'Staphylococcus aureus':{3:{alt:1,n:'Urease: laut Skript + (variabel). Beides ist möglich.'}},
+'Staphylococcus epidermidis':{3:{v:'−',alt:1,n:'Urease: laut Skript − (variabel, manchmal schwach +). Beides ist möglich.'}},
+'Enterococcus faecalis':{3:{v:'−',alt:1,n:'Urease: laut Skript − (schwach +). Beides ist möglich.'},4:{v:'−',alt:1,n:'Katalase: laut Skript − (manchmal schwach +). Beides ist möglich.'}},
+'Proteus mirabilis':{3:{n:'Urease: stark +, Proteus spaltet Harnstoff besonders schnell.'}},
+'Candida albicans':{3:{v:'+',alt:1,n:'Urease: euer Skript nennt +. In der App und vielen Lehrbüchern ist C. albicans urease-negativ. Beides wird akzeptiert.'},4:{v:'−',alt:1,n:'Katalase: laut Skript − (gelegentlich schwach +). Beides wird akzeptiert.'},6:{n:'Gram: grampositiv erscheinend (Hefepilz, keine Bakterie).'}},
+'Aspergillus fumigatus':{6:{n:'Gram: Hyphen färben sich nur unregelmäßig an, hier als grampositiv gewertet (Schimmelpilz).'}},
+'Bacillus cereus':{4:{n:'Katalase: positiv. Im Skript steht Bacillus subtilis mit dem gleichen Muster.'}}
+};
+function lbExp(b){var e=[b.o===P?'+':'−',b.gc===N?'+':'−',b.i===P?'+':'−',b.u===P?'+':'−',b.k===P?'+':'−',b.ko===P?'+':'−',b.gc===V?'+':'−'],o=LBO[b.n]||{},r=[],c,x;
+for(c=0;c<7;c++){x=o[c]||{};r.push({v:x.v||e[c],alt:!!x.alt,n:x.n||''})}return r}
+var LBX={};
+function lbKey(){return 'kd-lb'+PSF}
+function lbLoad(){var k=lbKey();if(LBX.k===k&&LBX.d)return LBX.d;var d={};try{d=JSON.parse(localStorage.getItem(k)||'{}')||{}}catch(e){}var o={};B.forEach(function(b){var a=d[b.n];if(Array.isArray(a)&&a.length===7)o[b.n]=a.map(function(v){return v==='+'||v==='−'?v:''})});LBX={k:k,d:o,chk:0,det:null};return o}
+function lbSave(){try{localStorage.setItem(lbKey(),JSON.stringify(LBX.d))}catch(e){}}
+function lbCell(b,r,c,v){var s=v||'·',cl='lbc',ex;if(LBX.chk&&v){ex=lbExp(b)[c];if(v===ex.v)cl+=' ok';else if(ex.alt&&v!==ex.v)cl+=' alt';else cl+=' bad';s+='<small>'+(cl.indexOf(' ok')>-1||cl.indexOf(' alt')>-1?'✓':'✗')+'</small>'}else if(!v)cl+=' em';
+return '<td><button class="'+cl+'" data-lr="'+r+'" data-lc="'+c+'" aria-label="'+esc(b.n)+', '+LBC[c]+': '+(v||'leer')+'">'+s+'</button></td>'}
+function lbHtml(){var d=lbLoad(),h='<h3>📝 Laborblatt zum Ausfüllen</h3><p class="hint">Wie im Praktikum: Trage für jeden Keim ein, ob der Test positiv (+) oder negativ (−) ausfällt. Tippe auf eine Zelle, um zwischen leer, + und − zu wechseln. „Prüfen“ vergleicht mit dem Erwartungsbild aus deinem Skript.</p>';
+h+='<div class="wrap"><table class="lbt2"><tr><th>Erreger</th>'+LBC.map(function(t,i){return '<th title="'+t+'">'+LBH[i]+'</th>'}).join('')+'</tr>';
+B.forEach(function(b,r){var a=d[b.n]||['','','','','','',''];h+='<tr><td class="lbn" title="'+esc(b.n)+'"><i>'+esc(b.n.replace(/^([A-Z])[a-z]+ /,'$1. '))+'</i></td>'+a.map(function(v,c){return lbCell(b,r,c,v)}).join('')+'</tr>'});
+h+='</table></div>';
+var fill=0;B.forEach(function(b){(d[b.n]||[]).forEach(function(v){if(v)fill++})});
+h+='<p class="hint">Ausgefüllt: <b>'+fill+'</b> von '+(B.length*7)+' Zellen.</p>';
+if(LBX.msg)h+='<div class="tkfb">'+LBX.msg+'</div>';
+if(LBX.det)h+='<div class="tkx">'+LBX.det+'</div>';
+h+='<div class="szb"><button data-lb="c">✔ Prüfen</button><button data-lb="s">👁 Lösung</button><button data-lb="r">↺ Leeren</button></div>';
+h+='<details class="tkd"><summary>Spickzettel: Prinzip der Tests</summary>'+['ox','koh','in','ur','ka','ko','gr'].map(function(id){var t=TKS.filter(function(x){return x.id===id})[0];return t?'<p class="hint"><b>'+t.t+':</b> '+t.p+'</p>':''}).join('')+'<p class="hint"><b>KOH und Gram sind die sichersten Nachweise.</b> Bakterien verhalten sich nicht immer wie im Lehrbuch, unklare Ergebnisse gehören in die Reflexion. Zellen mit „variabel“ oder „schwach +“ akzeptiert die App in beiden Richtungen.</p></details>';
+return h}
+function labCard(){return '<div class="card" id="lab">'+lbHtml()+'</div>'}
+function lbRender(){var c=$('#lab');if(c){var sx=c.querySelector('.wrap'),x=sx?sx.scrollLeft:0;c.innerHTML=lbHtml();var w=c.querySelector('.wrap');if(w)w.scrollLeft=x}}
+document.addEventListener('click',function(e){var t=e.target,b,d,r,c,bb,ex,ok,tot,pts,msg,all;if(!t.closest||!t.closest('#lab'))return;
+if(b=t.closest('[data-lr]')){d=lbLoad();r=+b.dataset.lr;c=+b.dataset.lc;bb=B[r];if(!d[bb.n])d[bb.n]=['','','','','','',''];
+ if(LBX.chk&&d[bb.n][c]){ex=lbExp(bb)[c];LBX.det='<b><i>'+esc(bb.n)+'</i> · '+LBC[c]+'</b><br>Soll: <b>'+ex.v+'</b>'+(ex.alt?' (die andere Eintragung gilt hier auch)':'')+(ex.n?'<br>'+esc(ex.n):'')+(c===1?'<br><span class="hint">KOH: Gramnegative werden aufgelöst, die Suspension zieht Fäden (+).</span>':'')}
+ else{var cur=d[bb.n][c];d[bb.n][c]=cur===''?'+':cur==='+'?'−':'';LBX.chk=0;LBX.det=null;LBX.msg=''}
+ lbSave();lbRender();return}
+if(b=t.closest('[data-lb]')){d=lbLoad();var k=b.dataset.lb;
+ if(k==='r'){LBX.d={};B.forEach(function(x){});LBX.chk=0;LBX.msg='';LBX.det=null;lbSave();lbRender();return}
+ if(k==='s'){B.forEach(function(x){d[x.n]=lbExp(x).map(function(q){return q.v})});LBX.chk=1;LBX.msg='Lösung eingetragen (ohne Punkte). Tippe auf eine Zelle für die Erklärung.';LBX.det=null;lbSave();lbRender();return}
+ ok=0;tot=0;pts=0;all=true;var rows=0;
+ B.forEach(function(x,i){var a=d[x.n]||[],rowok=a.length===7&&a.every(function(v){return v}),rok=true;if(!rowok)all=false;a.forEach(function(v,cc){if(!v)return;tot++;var q=lbExp(x)[cc];if(v===q.v||q.alt){ok++}else rok=false});
+  if(rowok&&rok){rows++;var g=tkAward('lb_s'+i,3);pts+=g%1000}else if(rowok)all=false;if(!rowok)all=false});
+ if(all&&rows===B.length){var g2=tkAward('lb_f1',10);pts+=g2%1000}
+ LBX.chk=1;LBX.det=null;msg=tot?'Richtig: <b>'+ok+'</b> von '+tot+' ausgefüllten Zellen.':'Noch nichts ausgefüllt.';
+ var miss=B.length*7-tot;if(tot&&miss)msg+=' Noch offen: '+miss+'.';if(pts)msg+=' ⭐ +'+pts+' Punkte';if(tot&&ok===tot&&!miss)msg+=' 🎉 Das ganze Blatt stimmt!';
+ msg+='<br><span class="hint">Grün = richtig, rot = falsch, ✓ bei orange = Wert ist laut Skript variabel. Tippe auf eine Zelle für die Erklärung.</span>';LBX.msg=msg;lbRender()}});
+
 learn();pick();
 </script>
 <script>
-try{if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}}catch(e){}
+try{if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}}catch(e){}
 </script>
 </body>
 </html>
