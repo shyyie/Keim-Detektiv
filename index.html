@@ -111,6 +111,35 @@ input[type=text],input:not([type]),textarea{font:inherit;padding:10px 12px;borde
 .lbc.ok{background:rgba(22,163,74,.2);border-color:#16a34a}
 .lbc.bad{background:rgba(220,38,38,.2);border-color:#dc2626}
 .lbc.alt{background:rgba(217,119,6,.22);border-color:#d97706}
+.kit{display:flex;gap:6px;margin:8px 0}.kit button{flex:1;min-width:0;border:2px solid var(--bd);border-radius:12px;background:var(--card);padding:4px 2px;color:var(--tx);text-align:center;font:inherit;cursor:pointer}.kit button.on{border-color:var(--ac);background:var(--ac2)}.kit button.ok{border-color:var(--ok)}.kit svg{display:block;margin:0 auto;width:40px;height:80px}
+.kir{display:flex;align-items:center;gap:8px;margin:6px 0;flex-wrap:wrap}.kir>b{flex:1 1 130px;font-size:.9rem}.kir small{font-weight:400}.kir .tkc{min-width:52px;text-align:center}.kir select{font:inherit;padding:6px;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--tx);max-width:100%}
+.kil{margin:6px 0 6px 18px;padding:0}.kichip{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;border:1px solid var(--bd)}
+.azr{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0;padding:4px 6px;border-radius:10px;border:1px solid transparent}.azr.bad{border-color:#d9462b;background:rgba(217,70,43,.12)}.azg{width:1.6em;text-align:center}.azc{border:1px solid var(--bd);border-radius:8px;padding:3px 7px;font-size:.82rem;background:var(--card)}.azc.p{background:var(--ac2);font-weight:700}.azc small{opacity:.7}.azr select{font:inherit;padding:5px;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--tx);margin-left:auto}.azd{margin-left:auto}
+.azn{font-size:2rem;font-weight:800;letter-spacing:.2em;text-align:center;margin:8px 0}
+.vrow{margin:8px 0;font-size:.88rem}.vbar{height:10px;border-radius:5px;background:var(--bd);overflow:hidden;margin-top:3px}.vbar i{display:block;height:100%;background:var(--ok)}
+.lzg{margin:8px 0;border-top:1px dashed var(--bd);padding-top:6px}.lzg summary{cursor:pointer}.lzr{margin:8px 0}.lzt{display:block;font-size:.88rem;margin-bottom:4px}.lzb{display:flex;flex-wrap:wrap;gap:6px}.lzb .tkc{padding:5px 9px;font-size:.8rem}
+td.lab{color:#b45309;font-weight:700}
+
+.khg{display:block}
+.khg>div:first-child{position:sticky;top:66px;z-index:5;background:var(--card);padding:0 0 6px}
+.khsv{display:block;width:100%;max-width:210px;margin:0 auto;border-radius:12px;background:#000}
+.khg #khsee{font-size:.8rem;padding:6px 8px;margin:6px 0 0}
+.khr{margin:8px 0}.khr label{display:block;font-size:.88rem;font-weight:600}.khr small{font-weight:400;color:var(--mu)}
+.khrow{display:flex;gap:8px;align-items:center}.khrow input{flex:1;min-width:0;height:28px}.khe{font-size:.72rem;color:var(--mu);width:3.4em;flex:none}.khe:last-child{text-align:right}
+.khl{list-style:none;padding:0;margin:10px 0;font-size:.88rem}.khl li{padding:5px 8px;border-radius:8px;display:flex;gap:8px;align-items:baseline}.khl li.cur{background:var(--ac2);font-weight:700}.khl li.done{color:var(--ok)}.khi{width:1.2em;flex:none;text-align:center}
+@media(min-width:760px){.khg{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:20px;align-items:start}.khsv{max-width:340px}.khg #khsee{font-size:.9rem;padding:10px;margin:8px 0}}
+/* Laptop: breite Ansicht mit zwei Spalten */
+@media(min-width:1100px){
+body main{max-width:1240px}
+#quiz:not([hidden]){display:grid;grid-template-columns:minmax(260px,1fr) 2fr;gap:16px;align-items:start}
+#drill:not([hidden]){display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+#album:not([hidden]){display:grid;grid-template-columns:minmax(400px,5fr) 7fr;gap:0 16px;align-items:start}
+#album>.card{grid-column:1}#album>.agrid{grid-column:2;grid-row:1/span 2;grid-template-columns:repeat(3,1fr)}
+#tree:not([hidden]){max-width:900px;margin:0 auto}
+.lcols{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}.lcols>.card{margin-bottom:0}.lcols>#lab{grid-column:1/-1}
+.lcols.ref>.mkk{order:1}.lcols.ref>.ueb{order:2;grid-column:1/-1}.lcols.ref>.sbs{order:3;grid-column:1/-1;column-count:2;column-gap:16px}.lcols.ref>.sbs>.card{break-inside:avoid}.lcols.ref>.hint{order:4;grid-column:1/-1}
+.lcols.tech .tkg,.lcols.tech .khg{display:block}
+}
 .tkm{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:6px 0}
 .tkm .tkc{text-align:center;white-space:normal}
 .tkc{border:1px solid var(--bd);border-radius:999px;padding:7px 12px;background:var(--card);color:var(--tx);white-space:nowrap;font-size:.9rem}
@@ -185,6 +214,11 @@ X({n:"Haemophilus influenzae",g:"Gram-negative, kleine pleomorphe Stäbchen",gc:
 X({n:"Neisseria meningitidis",g:"Gram-negative Diplokokken (Kaffeebohnenform)",gc:N,a:"d",o:P,nok:1,ch:1,h:"keine Hämolyse",cc:"#d6dde0",cs:5,cd:"Kuppelförmige, taufeuchte, bläulichgraue glasige Kolonien auf Schokoladen- oder Blutagar (CO₂), ohne Hof.",tip:"Oxidase + und Katalase +, gram-negative Diplokokken, wächst auf Schokoladenagar, Liquor-Erreger (Meningokokken)."}),
 X({n:"Enterobacter cloacae",g:"Gram-negative Stäbchen",gc:N,bm:P,kS:"y",kB:"y",kG:1,l:"Laktose + (rosa, oft schleimig)",h:"keine Hämolyse",cc:"#e4dfc9",cs:8,cd:"Große, gewölbte, cremefarbene Kolonien, leicht schleimig, aber weniger fadenziehend als bei Klebsiella.",tip:"Beweglich, Laktose +, Indol −, Urease meist −, VP +. Natürliche AmpC-Betalaktamase, nosokomialer Keim."}),
 X({n:"Shigella sonnei",g:"Gram-negative Stäbchen",gc:N,kB:"y",l:"Laktose − (farblos)",h:"keine Hämolyse",cc:"#d8d6c4",cs:5,cd:"Zwei Koloniegestalten nebeneinander: kleine, runde, glatte (Phase I) und größere, flache, gewellte (Phase II). Farblos bis grau.",tip:"Unbeweglich, Laktose −, Urease −, H₂S −, kein Gas im Kligler. Erreger der bakteriellen Ruhr, meldepflichtig."}),
+X({n:"Citrobacter freundii",g:"Gram-negative Stäbchen",gc:N,bm:P,hs:1,kS:"y",kB:"y",kG:1,l:"Laktose + (rosa, oft verzögert)",h:"keine Hämolyse",cc:"#ddd7c0",cs:6,cd:"Mittelgroße, gleichmäßig runde, grauweiße glänzende Kolonien, manchmal leicht schleimig. Im Kligler-Röhrchen Schwärzung im Stichkanal.",tip:"Wie E. coli Laktose + und Gas +, aber Indol − und H₂S + (Schwärzung), Citrat +."}),
+X({n:"Proteus vulgaris",g:"Gram-negative Stäbchen",gc:N,bm:P,i:P,u:P,hs:1,kB:"y",kG:1,l:"Laktose − (farblos)",h:"keine Hämolyse",pr:1,cc:"#e6dfc8",cd:"Wie P. mirabilis keine Einzelkolonien: ein dünner Schleier in konzentrischen Wellen, Geruch fischartig-faulig.",tip:"Schwärmt, Urease + und H₂S +, dazu Indol + (so unterscheidet man ihn von P. mirabilis)."}),
+X({n:"Klebsiella oxytoca",g:"Gram-negative Stäbchen",gc:N,i:P,u:P,kS:"y",kB:"y",kG:1,l:"Laktose + (schleimig, rosa)",h:"keine Hämolyse",cc:"#e8e4d2",cs:10,cd:"Hoch gewölbte, schleimige, fadenziehende Kolonien, ähnlich wie bei K. pneumoniae.",tip:"Wie K. pneumoniae unbeweglich und Urease +, aber Indol + (K. pneumoniae ist Indol −)."}),
+X({n:"Serratia marcescens",g:"Gram-negative Stäbchen",gc:N,bm:P,kB:"y",l:"Laktose − (farblos, meist rot pigmentiert)",h:"keine Hämolyse",cc:"#e07a86",cs:7,cd:"Mittelgroße, gewölbte Kolonien. Bei Raumtemperatur rosa bis blutrot durch das Pigment Prodigiosin, bei 37 °C oft blass.",tip:"Rotes Pigment (Prodigiosin) bei Raumtemperatur, Laktose labil oder −, kein Gas, H₂S −, Urease −."}),
+X({n:"Yersinia enterocolitica",g:"Gram-negative Stäbchen",gc:N,u:P,kB:"y",l:"Laktose − (farblos)",h:"keine Hämolyse",cc:"#d6d3c0",cs:3,cd:"Kleine, flache bis leicht gewölbte, farblose Kolonien (nach 24 h etwa 1 mm). Auf CIN-Agar rotes Zentrum mit durchsichtigem Rand.",tip:"Urease +, Laktose −, kälteliebend (wächst bei 4 °C), bei 37 °C unbeweglich. Durchfall-Erreger, Zoonose (Schwein)."}),
 X({n:"Aspergillus fumigatus",g:"Schimmelpilz: septierte Hyphen mit Konidienträgern",gc:V,a:"m",mo:1,h:"keine Hämolyse",cc:"#7aa793",cs:12,cd:"Flache, samtig-staubige Kolonie, blaugrün mit weißem Rand. Wächst rasch und ist nach wenigen Tagen mehrere Zentimeter groß.",tip:"Schimmelpilz, keine Bakterie: septierte Hyphen, im Lactophenolblau säulenförmige Konidienköpfe. Wächst rasch bei 37 °C und noch bei 45–50 °C, auf MacConkey kein Wachstum."})
 ];
 var D={'Staphylococcus aureus':{m:'Violette Kokken in traubenartigen Haufen, ca. 1 µm.',c:'Mannit-Kochsalz-Agar (Chapman): gelber Umschlag durch Mannitvergärung. Baird-Parker: schwarze Kolonien mit klarem Hof.',i:'Haut- und Weichteilinfekte, Abszesse, Sepsis, Endokarditis. Toxine (TSST-1, Enterotoxin). MRSA beachten.'},
@@ -587,6 +621,7 @@ return s+'</svg><div class="rb">'+(b.am?'<span class="pos">positiv</span>: Wachs
 function kstSvg(b){var s='<svg viewBox="0 0 200 90" class="im" style="max-width:260px"><rect width="200" height="90" fill="#efe5e8"/>',i,x,y;
 for(i=0;i<6;i++){x=25+i*30;y=25+(i%2)*38;s+='<ellipse cx="'+x+'" cy="'+y+'" rx="9" ry="7" fill="#5b3a8a" stroke="#2c1550"/>';if(b.kst)s+='<path d="M'+(x+8)+' '+(y-2)+'q18 -6 26 8" fill="none" stroke="#5b3a8a" stroke-width="4" stroke-linecap="round"/>'}
 return s+'</svg><div class="rb">'+(b.kst?'<span class="pos">positiv</span>: Keimschläuche ohne Einschnürung am Ursprung (C. albicans).':'<span class="neg">negativ</span>: keine Keimschläuche.')+'</div>'}
+var TLX={};
 var TR=[{t:'Gram-positive Kokken: Katalase-Test',c:[['Katalase + (Bläschen)',{t:'Staphylokokken: Koagulase-Test',c:[['Koagulase + (Verklumpung)',{t:'Cefoxitin-Test (Oxacillin)',c:[['Cefoxitin sensibel (Hemmhof)','Staphylococcus aureus'],['Cefoxitin resistent (kein Hemmhof)','MRSA']]}],['Koagulase − (KNS)',{t:'Novobiocin-Test',c:[['Novobiocin sensibel','Staphylococcus epidermidis (Gruppe)'],['Novobiocin resistent','Staphylococcus saprophyticus']]}]]}],['Katalase − (keine Bläschen)',{t:'Streptokokken: Hämolyse-Verhalten',c:[['α-Hämolyse',{t:'Optochin-Test',c:[['Optochin sensibel (Hof > 13 mm)','Streptococcus pneumoniae'],['Optochin resistent','Streptococcus viridans (vergrünende Streptokokken)']]}],['β-Hämolyse',{t:'Bacitracin-Test',c:[['Bacitracin sensibel','Streptococcus pyogenes (Gruppe A)'],['Bacitracin resistent',{t:'CAMP-Test',c:[['CAMP positiv','Streptococcus agalactiae (Gruppe B)'],['CAMP negativ','andere Streptokokken']]}]]}],['γ (keine Hämolyse)','Enterococcus faecalis (Galle-Äskulin +)']]}]]},
 {t:'Gram-negative Stäbchen: Oxidase-Test',c:[['Oxidase +','Pseudomonas aeruginosa'],['Oxidase −',{t:'MacConkey (Laktose)',c:[['Laktose +',{t:'Indol',c:[['Indol +','Escherichia coli'],['Indol −',{t:'Beweglichkeit',c:[['unbeweglich','Klebsiella pneumoniae'],['beweglich','Enterobacter cloacae']]}]]}],['Laktose −',{t:'Urease',c:[['Urease +','Proteus mirabilis'],['Urease −',{t:'H₂S / Beweglichkeit',c:[['H₂S + (beweglich)','Salmonella enterica'],['H₂S −, unbeweglich','Shigella sonnei']]}]]}]]}]]},
 {t:'Weitere Keime: Gram-Präparat',c:[['große Gram+ Stäbchen (Sporen)','Bacillus cereus'],['Gram+ Sprosszellen (Hefe)',{t:'Keimschlauchtest',c:[['Keimschlauch +','Candida albicans']]}],['Gram− Diplokokken',{t:'Oxidase-Test',c:[['Oxidase +','Neisseria meningitidis']]}],['Gram− kleine Stäbchen',{t:'Ammenphänomen',c:[['Ammenphänomen +','Haemophilus influenzae']]}]]}];
@@ -599,7 +634,7 @@ function rt2(nd){if(typeof nd==='string')return '<span class="lf2">'+nd+'</span>
 function renderTree(){var h='<div class="trs">'+['Gram+ Kokken','Gram− Stäbchen','Weitere Keime'].map(function(l,i){return '<button class="'+(i===tr.i?'on':'')+'" data-ti="'+i+'">'+l+'</button>'}).join('')+'</div>',nd=nodeAt(tr.i,tr.p),cur=TR[tr.i];
 if(tr.all)h+='<div class="card tr2">'+rt2(TR[tr.i])+'</div>';
 else{h+='<div class="crumb"><span class="cr" data-tp="0">Start</span>';tr.p.forEach(function(k,j){h+=' › <span class="cr" data-tp="'+(j+1)+'">'+cur.c[k][0]+'</span>';cur=cur.c[k][1]});h+='</div>';
-if(typeof nd==='string'){var kb=B.filter(function(x){return nd.indexOf(x.n)===0})[0];h+='<div class="tres"><div class="hint">Ergebnis</div><b>'+nd+'</b>'+(kb?'<p class="hint">'+kb.tip+'</p>':'')+'<button class="go2" data-tp="0">Von vorne</button></div>'}
+if(typeof nd==='string'){var kb=B.filter(function(x){return nd.indexOf(x.n)===0})[0];h+='<div class="tres"><div class="hint">Ergebnis</div><b>'+nd+'</b>'+(kb?'<p class="hint">'+kb.tip+'</p>':(TLX[nd]?'<p class="hint">'+TLX[nd]+'</p>':''))+'<button class="go2" data-tp="0">Von vorne</button></div>'}
 else h+='<div class="tq"><div class="hint">Nächster Test</div><h3>'+nd.t+'</h3><div class="tans">'+nd.c.map(function(c,k){return '<button class="ans '+lc(c[0])+'" data-tk="'+k+'">'+c[0]+'</button>'}).join('')+'</div></div>'}
 h+='<button class="go2" data-tv="1" style="margin-top:12px">'+(tr.all?'Schritt für Schritt':'Gesamtübersicht')+'</button>';
 $('#tree').innerHTML=h}
@@ -618,7 +653,7 @@ q.o.forEach(function(o,i){h+='<button class="o'+(q.k?'':' nq')+(qz.d&&o===q.a?' 
 h+='</div>'+(qz.d?qz.fb+'<button class="go" id="qn">Nächste Frage →</button>':'')+'</div>';$('#quiz').innerHTML=h}
 $('#quiz').addEventListener('click',function(e){if(e.target.closest('#qn')){qnew();return}var o=e.target.closest('[data-o]');if(!o||qz.d)return;var q=qz.q,ok=q.o[+o.dataset.o]===q.a;qz.n++;if(ok)qz.s++;if(q.k)rec(q.k,ok);qz.d=1;qz.fb='<div class="msg '+(ok?'ok':'no')+'"><b>'+(ok?'Richtig!':'Leider nein.')+'</b> Richtig ist: '+q.a+(q.tip?'<br><span class="hint">'+q.tip+'</span>':'')+'</div>';qdraw()});
 var FPG=['Stammdaten','Anamnese','Befund','Schein'];
-function isF(c){return /^(Frau|Baby Mia|Lena|Sophie|Emma|Mila)/.test(c.n)}
+function isF(c){return /^(Frau|Baby Mia|Lena|Hannah|Sophie|Emma|Mila)/.test(c.n)}
 function fd(d){return ('0'+d.getDate()).slice(-2)+'.'+('0'+(d.getMonth()+1)).slice(-2)+'.'+d.getFullYear()}
 function persona(c){var a=parseInt(c.a),ba=/Woche|Tage/.test(c.a),f=isF(c),r=R(c.n.length*29+a*3),pk=function(L){return L[Math.floor(r()*L.length)]},tx=c.v+' '+c.k,
 jm=(c.v.match(/Handwerker|Studentin|Landwirt|Schüler|Pflegeheimbewohner|Dialysepatientin/)||[''])[0],
@@ -920,13 +955,13 @@ function qhEvents(root){root.addEventListener('change',function(e){var t=e.targe
 root.addEventListener('input',function(e){var t=e.target;if(t.dataset&&t.dataset.qn!==undefined){var b=B[+t.dataset.qn],o=KN[b.n]||(KN[b.n]={c:false,t:''});o.t=t.value.slice(0,2000);knSave()}})}
 qhEvents($('#learn'));qhEvents($('#ov'));
 function learn(){
-var hm=profileCard()+statCard(),hx=bkCard()+prCard()+quCard()+appCard(),ht=techCard()+labCard(),h=apiCard()+'<div class="card"><h3>Überblick</h3><p class="hint">Seitlich wischen für die ganze Tabelle.</p><div class="wrap"><table><tr><th>Keim</th><th>Gram</th><th>Kat</th><th>Koag</th><th>Oxi</th><th>Hämolyse</th><th>Indol</th><th>Urease</th><th>Laktose</th><th>Beweglich</th><th>H₂S</th></tr>';
+var hm=profileCard()+lzCard()+statCard(),hx=bkCard()+prCard()+quCard()+appCard(),ht=techCard()+khCard()+kiCard()+azCard()+labCard(),h=apiCard()+ebCard()+nbCard()+'<div class="card ueb"><h3>Überblick</h3><p class="hint">Seitlich wischen für die ganze Tabelle.</p><div class="wrap"><table><tr><th>Keim</th><th>Gram</th><th>Kat</th><th>Koag</th><th>Oxi</th><th>Hämolyse</th><th>Indol</th><th>Urease</th><th>Laktose</th><th>Beweglich</th><th>H₂S</th></tr>';
 B.forEach(function(b){h+='<tr><td>'+b.n+'</td><td>'+b.g.replace("Gram-","G")+'</td><td>'+b.k+'</td><td>'+b.ko+'</td><td>'+b.o+'</td><td>'+b.h+'</td><td>'+b.i+'</td><td>'+b.u+'</td><td>'+b.l+'</td><td>'+b.bm+'</td><td>'+(b.hs?P:M)+'</td></tr>'});
 h+='</table></div></div>';
-h+='<div class="card"><h3>Merkkasten: Kriterien zur Beschreibung der Koloniemorphologie</h3><table class="ct">';MKR.forEach(function(r){h+='<tr><td><b>'+r[0]+'</b></td><td>'+r[1]+'</td></tr>'});h+='</table></div>';
-B.forEach(function(b){h+='<div class="card '+(gp(b)?'gpos':'gneg')+'"><b><i>'+b.n+'</i></b><br><span class="hint">'+b.tip+'<br><b>Mikroskop:</b> '+D[b.n].m+'<br><b>Kolonie:</b> '+b.h+'. '+b.cd+'<br><b>Auf anderen Medien:</b> '+D[b.n].c+'<br><b>Abgrenzung:</b> '+AB[b.n]+'<br><b>Klinik:</b> '+D[b.n].i+'<br><b>Entdeckung:</b> '+SB[b.n].e+'<br><b>Gattung/Art:</b> '+SB[b.n].g+'<br><b>Infektion:</b> '+SB[b.n].w+'</span>'+ckTable(b)+qhHtml(b)+cnHtml(b,1)+'</div>'});
+h+='<div class="card mkk"><h3>Merkkasten: Kriterien zur Beschreibung der Koloniemorphologie</h3><table class="ct">';MKR.forEach(function(r){h+='<tr><td><b>'+r[0]+'</b></td><td>'+r[1]+'</td></tr>'});h+='</table></div>';
+h+='<div class="sbs">';B.forEach(function(b){h+='<div class="card '+(gp(b)?'gpos':'gneg')+'"><b><i>'+b.n+'</i></b><br><span class="hint">'+b.tip+'<br><b>Mikroskop:</b> '+D[b.n].m+'<br><b>Kolonie:</b> '+b.h+'. '+b.cd+'<br><b>Auf anderen Medien:</b> '+D[b.n].c+'<br><b>Abgrenzung:</b> '+AB[b.n]+'<br><b>Klinik:</b> '+D[b.n].i+'<br><b>Entdeckung:</b> '+SB[b.n].e+'<br><b>Gattung/Art:</b> '+SB[b.n].g+'<br><b>Infektion:</b> '+SB[b.n].w+'</span>'+ckTable(b)+qhHtml(b)+cnHtml(b,1)+'</div>'});h+='</div>';
 h+='<p class="hint">Zur Lernhilfe vereinfacht. Echte Stämme können abweichen (z. B. variable Urease, Hämolyse oder Bacitracin-Hemmhöfe). Maßgeblich sind eure Skripte und Laborstandards.</p>';
-$("#learn").innerHTML=lnav()+({tech:ht,ref:h,me:hm,more:hx})[LT];initStreak()}
+$("#learn").innerHTML=lnav()+'<div class="lcols '+LT+'">'+({tech:ht,ref:h,me:hm,more:hx})[LT]+'</div>';initStreak();if(window.khUpd)khUpd()}
 var TB=[['tg','game'],['tq','quiz'],['tu','drill'],['tb','tree'],['ta','album'],['tl','learn']];
 function tab(id){TB.forEach(function(x){$('#'+x[1]).hidden=x[0]!==id;$('#'+x[0]).classList.toggle('on',x[0]===id)});if(id==='tg'){anim();animNat()}if(id==='tl')learn();if(id==='ta')renderAlbum();if(id==='tu')drillNext();window.scrollTo(0,0);if(id==='tq'&&!qz.q)qnew()}
 TB.forEach(function(x){$('#'+x[0]).onclick=function(){tab(x[0])}});renderTree();
@@ -956,6 +991,66 @@ FE.push(['Wuchsform',function(b){return b.a==='m'?'Hyphen (Schimmelpilz)':b.a===
 TR[2].c.push(['Gram+ Hyphen (Schimmelpilz)',{t:'Koloniemorphologie (blaugrün, samtig-staubig)',c:[['säulenförmiger Konidienkopf, einreihige Phialiden',AN]]}]);
 QS.push({q:'Welche Lancefield-Gruppe hat Streptococcus pyogenes?',a:'Gruppe A',w:['Gruppe B','Gruppe C','Gruppe D']},);
 
+/* ---- Erweiterung 14: fünf neue Enterobakterien nach dem Skript (Citrobacter, P. vulgaris, K. oxytoca, Serratia, Y. enterocolitica) ---- */
+(function(){
+var CF2='Citrobacter freundii',PV='Proteus vulgaris',KO='Klebsiella oxytoca',SM2='Serratia marcescens',YE='Yersinia enterocolitica';
+Object.assign(B.filter(function(x){return x.n===CF2})[0],{mr:P});Object.assign(B.filter(function(x){return x.n===PV})[0],{mr:P});Object.assign(B.filter(function(x){return x.n===KO})[0],{vp:P});Object.assign(B.filter(function(x){return x.n===SM2})[0],{vp:P});Object.assign(B.filter(function(x){return x.n===YE})[0],{mr:P});
+CK[CF2]=["mittelgroß, 2–3 mm","gewölbt, glänzend","rund, ganzrandig","glatt, feucht glänzend","grauweiß bis cremefarben, kein Pigment","durchscheinend bis opak","weich, teils leicht schleimig","oft leicht unangenehm-fäkal"];
+CK[PV]=["Einzelkolonien nicht erkennbar, dünner Schleier über die ganze Platte","sehr flach","konzentrische Wellen (Schwärmen)","glatt, matt","grauweiß, durchscheinend","durchscheinend","dünn, feucht","fischartig-faulig, brandig"];
+CK[KO]=["groß, 3–5 mm","hoch gewölbt, schleimig","rund, ganzrandig","glatt, glänzend, mukoid","grauweiß bis cremefarben","opak","schleimig, zieht beim Anstupsen Fäden","kein charakteristischer Geruch"];
+CK[SM2]=["mittelgroß, 2–4 mm","gewölbt","rund, ganzrandig","glatt, feucht glänzend","rosa bis blutrot bei Raumtemperatur (Prodigiosin), bei 37 °C oft nur blass oder farblos","opak","weich, cremig","leicht süßlich-muffig, manchmal fischig"];
+CK[YE]=["klein, ca. 1 mm nach 24 h, nach 48 h 1–2 mm","flach bis leicht gewölbt","rund, ganzrandig","glatt, glänzend","farblos bis grau; auf CIN-Agar rotes Zentrum mit durchsichtigem Rand","durchscheinend","weich","kein charakteristischer Geruch"];
+
+D[CF2]={m:'Rosa, begeißelte Stäbchen, einzeln oder in Paaren.',c:'MacConkey: rosa (Laktose meist +, oft verzögert). CLED: gelb. Kligler: Schwärzung im Stichkanal, Gas. Simmons-Citrat: blau (Citrat +).',i:'Opportunist: Harnwegsinfekte (Katheter), Wund- und Katheterinfektionen, Sepsis bei Abwehrschwäche, auch nach Eingriffen an den Gallenwegen. Natürliche AmpC-Betalaktamase.'};
+D[PV]={m:'Rosa, pleomorphe, stark begeißelte Stäbchen. Schwärmerzellen sind lang gestreckt.',c:'Blutagar: Schwärmen in konzentrischen Wellen. MacConkey und CLED: kein Schwärmen, Kolonien farblos. XLD: schwarze Zentren (H₂S).',i:'Harnwegsinfekte mit stark alkalischem Urin und Struvitsteinen, Wundinfektionen, Dekubitus, Pflegeheim und Dauerkatheter.'};
+D[KO]={m:'Rosa, kurze dicke Stäbchen, oft mit Kapsel (heller Hof im Tuschepräparat).',c:'MacConkey: rosa und schleimig. Citrat +, Indol + (trennt von K. pneumoniae). Unbeweglich.',i:'Harnwegsinfekte, Wundinfektionen, Sepsis bei Früh- und Neugeborenen, nach Antibiotika auch hämorrhagische Kolitis. ESBL-Bildung möglich.'};
+D[SM2]={m:'Rosa, kurze begeißelte Stäbchen.',c:'Bei Raumtemperatur auf Nähragar und Blutagar rosa bis blutrote Kolonien (Prodigiosin), bei 37 °C oft blass. MacConkey: farblos bis spät rosa. Gelatinase +.',i:'Nosokomial: Harnwegsinfekte (rosa verfärbter Urin im Katheterbeutel), Beatmungspneumonie, Katheter-Sepsis, Ausbrüche auf Neugeborenenstationen. Überlebt in feuchtem Milieu.'};
+D[YE]={m:'Rosa, kleine, oft kokkoide Stäbchen.',c:'Kälteliebend: wächst noch bei 4 °C (Kälteanreicherung). CIN-Agar: Kolonien mit rotem Zentrum und durchsichtigem Rand („Stierauge“). MacConkey: farblos. Urease +, Oxidase −.',i:'Yersiniose: Durchfall, Ileitis mit Schmerzen rechts unten (Pseudo-Appendizitis), reaktive Arthritis. Zoonose: rohes Schweinefleisch, Schlachthof. Sepsis bei Eisenüberladung.'};
+
+AB[CF2]='Von E. coli: Indol −, H₂S +, Citrat +. Von Salmonella: Laktose meist + (rosa), Urease −, beide sind H₂S +. Von Enterobacter cloacae: H₂S +.';
+AB[PV]='Von P. mirabilis: Indol +. Von Proteus allgemein zu anderen Enterobakterien: Schwärmen, Urease + und H₂S +.';
+AB[KO]='Von K. pneumoniae: Indol +. Von E. coli: unbeweglich, Urease +, schleimig.';
+AB[SM2]='Von Enterobacter: rotes Pigment, Gas −, DNase und Gelatinase +. Von Proteus: Urease −, kein Schwärmen.';
+AB[YE]='Von Shigella: Urease +, bei 25 °C beweglich. Von Proteus: H₂S −, kein Schwärmen. Von E. coli: Laktose −, Urease +, wächst bei 4 °C.';
+
+SB[CF2]={e:'1928 von Braak als Bacterium freundii beschrieben, 1932 von Werkman und Gillen in die Gattung Citrobacter gestellt. Der Gattungsname weist auf die Verwertung von Citrat hin.',g:'Gattung Citrobacter, Familie Enterobacteriaceae. Beweglich, H₂S +, Citrat +.',w:'Teil der Darmflora. Infektionen entstehen vor allem im Krankenhaus bei Katheter, Operationen und Abwehrschwäche.'};
+SB[PV]={e:'Die Gattung Proteus beschrieb Gustav Hauser 1885. Der Name erinnert an den griechischen Meeresgott Proteus, der seine Gestalt wechseln kann (die Bakterien ändern ihre Form beim Schwärmen). Das Schwärmen nannte Hauser „Hauch“.',g:'Gattung Proteus, Art vulgaris = „gewöhnlich“. Beweglich, schwärmt, Urease +, H₂S +, Indol +.',w:'Aufsteigende Harnwegsinfekte, besonders bei Katheter und Harnsteinen. Das Enzym Urease macht den Urin alkalisch, es entstehen Struvitsteine.'};
+SB[KO]={e:'1886 von Flügge als Bacillus oxytocus beschrieben, 1956 von Lautrop in die Gattung Klebsiella gestellt. Die Gattung erinnert an den Pathologen Edwin Klebs.',g:'Gattung Klebsiella, Familie Enterobacteriaceae. Unbeweglich, Urease +, Indol + (K. pneumoniae ist Indol −).',w:'Darmflora und feuchte Klinikumgebung. Infektionen bei Katheter, Frühgeborenen und nach Antibiotika (hämorrhagische Kolitis).'};
+SB[SM2]={e:'Der venezianische Apotheker Bartolomeo Bizio beschrieb den Keim 1819, nachdem er blutrote Flecken auf Polenta untersucht hatte. Er nannte ihn nach Serafino Serrati, einem Erfinder des Dampfschiffs auf dem Arno. „marcescens“ heißt „verfallend“, weil das Pigment schnell verblasst.',g:'Gattung Serratia, Familie Enterobacteriaceae. Beweglich, rotes Pigment Prodigiosin (vor allem bei Raumtemperatur).',w:'Typischer Krankenhauskeim: Katheter, Beatmung, feuchte Flächen. Kann Ausbrüche auf Intensiv- und Neugeborenenstationen auslösen.'};
+SB[YE]={e:'1939 von Schleifstein und Coleman als Bacterium enterocoliticum beschrieben und später in die Gattung Yersinia gestellt. Diese erinnert an Alexandre Yersin, der 1894 den Pesterreger fand.',g:'Gattung Yersinia, Familie Enterobacteriaceae. Bei 25 °C beweglich, bei 37 °C unbeweglich. Urease +.',w:'Fäkal-oral über rohes Schweinefleisch, Wasser und Kontakt mit Tieren. Kälteliebend, vermehrt sich sogar im Kühlschrank.'};
+
+QD[CF2]=[["Artname und Autoren: (Braak 1928) Werkman und Gillen 1932 (GBIF/LPSN)."],["Deutung des Gattungsnamens (Citrat) nicht einzeln geprüft."]];
+QD[PV]=[["Gattung Proteus Hauser 1885 (GBIF/LPSN)."],["Namensdeutung (Meeresgott) und das Wort „Hauch“ nicht einzeln geprüft."]];
+QD[KO]=[["Artname und Autoren: (Flügge 1886) Lautrop 1956 (GBIF/LPSN)."],["Bezug der Gattung zu Edwin Klebs nicht einzeln geprüft."]];
+QD[SM2]=[["Bizio 1819, Namensgebung nach Serafino Serrati, „marcescens“ = verfallend, Polenta bei Padua, Pigment Prodigiosin (CDC Etymologia)."],[]];
+QD[YE]=[["Artname und Autoren: (Schleifstein und Coleman 1939) (GBIF/LPSN)."],["Bezug der Gattung zu Alexandre Yersin nicht einzeln geprüft."]];
+
+QV[CF2]={s:["Laut Skript: Glukose +, Laktose +, Gas +, H₂S +, Indol −, Urease −, fakultativ pathogen.","Laktose kann verzögert positiv sein. Nicht extern geprüft.","Natürliche AmpC-Betalaktamase. Nicht extern geprüft."],v:"Artname und Autoren nach GBIF/LPSN."};
+QV[PV]={s:["Laut Skript: Glukose +, Laktose −, Gas +, H₂S +, Indol +, Urease +, fakultativ pathogen.","Schwärmen hängt vom Agar ab (nicht auf MacConkey oder CLED).","Im API-Profil vereinfacht. Nicht extern geprüft."],v:"Gattung Proteus Hauser 1885 nach GBIF/LPSN."};
+QV[KO]={s:["Laut Skript: Glukose +, Laktose labil, Gas +, H₂S −, Indol +, Urease +. „Labil“ heißt: das Ergebnis schwankt zwischen Stämmen.","In der App als Laktose + dargestellt (MacConkey rosa). Nicht extern geprüft.","Hämorrhagische Kolitis nach Antibiotika. Nicht extern geprüft."],v:"Artname und Autoren nach GBIF/LPSN."};
+QV[SM2]={s:["Laut Skript: Glukose +, Laktose labil, Gas −, H₂S −, Indol −, Urease −.","In der App als Laktose − dargestellt. Nicht extern geprüft.","Das Pigment entsteht vor allem bei Raumtemperatur. Bei 37 °C sind viele Stämme blass. Nicht extern geprüft."],v:"Herkunft des Namens und Entdeckung nach CDC Etymologia."};
+QV[YE]={s:["Laut Skript: Glukose +, Laktose −, Gas −, H₂S −, Indol −, Urease +, obligat pathogen.","Beweglichkeit bei 25 °C +, bei 37 °C −. In der App gilt 37 °C. Nicht extern geprüft.","CIN-Agar („Stierauge“), Kälteanreicherung bei 4 °C und Meldepflicht nicht extern geprüft."],v:"Artname und Autoren nach GBIF/LPSN."};
+QV['Klebsiella pneumoniae'].s.push('Laut Skript: Laktose labil. Die App zeigt Laktose + (rosa). Bei einzelnen Stämmen kann die Laktose-Spaltung verzögert sein.');
+QV['Enterobacter cloacae'].s.push('Laut Skript: Laktose und Urease labil (API-Datenbank: Urease nur bei etwa 10 % der Stämme positiv).');
+
+[[CF2,{n:'Herr Kruse',a:'64 Jahre',s:'Urin',k:'Brennen beim Wasserlassen und trüber Urin.',v:'Dauerkatheter seit zwei Wochen nach einer Prostata-Operation.',b:'Fieber 38,2 °C, Druckschmerz über der Blase, trüber Urin.'}],
+[CF2,{n:'Frau Seidel',a:'71 Jahre',s:'Wundabstrich',k:'Nässende Wunde am Unterschenkel, die nicht heilt.',v:'Diabetes mellitus, seit Wochen Ulcus cruris, mehrfach Antibiotika.',b:'Wundrand gerötet, trübes, übelriechendes Sekret.'}],
+[CF2,{n:'Herr Mertens',a:'58 Jahre',s:'Blutkultur',k:'Fieber und Schüttelfrost.',v:'Vor zwei Tagen Eingriff an den Gallenwegen (ERCP) wegen Gallensteinen.',b:'Fieber 39,4 °C, Schüttelfrost, Oberbauchschmerz, leicht gelbe Haut (Cholangitis).'}],
+[PV,{n:'Frau Reinhardt',a:'78 Jahre',s:'Urin',k:'Flankenschmerz und Fieber.',v:'Harnsteine bekannt, der Urin riecht stechend nach Ammoniak.',b:'Fieber 38,8 °C, Klopfschmerz im Nierenlager, alkalischer Urin (pH 8,5).'}],
+[PV,{n:'Herr Lehmann',a:'66 Jahre',s:'Wundabstrich',k:'Offene Stelle am Steißbein mit fauligem Geruch.',v:'Bettlägerig im Pflegeheim, Dekubitus seit Wochen.',b:'Tiefes Druckgeschwür, eitriges Sekret, Wundumgebung gerötet.'}],
+[PV,{n:'Herr Roth',a:'45 Jahre',s:'Urin',k:'Fieber und Schmerzen im Unterbauch.',v:'Querschnittgelähmt seit einem Unfall, benutzt regelmäßig einen Katheter.',b:'Fieber 38,5 °C, trüber Urin mit Kristallen im Sediment.'}],
+[KO,{n:'Frau Berger',a:'62 Jahre',s:'Stuhl',k:'Blutiger Durchfall nach einer Antibiotika-Behandlung.',v:'Vor einer Woche Amoxicillin-Clavulansäure wegen einer Nasennebenhöhlenentzündung.',b:'Krampfartige Bauchschmerzen, wässrig-blutige Stühle, kein Fieber.'}],
+[KO,{n:'Herr Schulte',a:'69 Jahre',s:'Urin',k:'Fieber nach einer Blasenspiegelung.',v:'Blasenentzündung in der Vorgeschichte, Prostatavergrößerung.',b:'Fieber 38,6 °C, Brennen beim Wasserlassen, trüber Urin.'}],
+[KO,{n:'Baby Tim',a:'2 Wochen (Frühgeborenes)',s:'Blutkultur',k:'Trinkschwäche und Fieber.',v:'Geboren in der 29. SSW, Neugeborenen-Intensivstation mit Venenkatheter.',b:'Temperaturinstabil, blass, Atempausen, Verdacht auf Sepsis.'}],
+[SM2,{n:'Frau Kramer',a:'74 Jahre',s:'Urin',k:'Der Urin im Katheterbeutel ist rosa verfärbt.',v:'Dauerkatheter seit drei Wochen, lebt im Pflegeheim.',b:'Kein Fieber, leicht trüber Urin, sonst unauffällig.'}],
+[SM2,{n:'Herr Faber',a:'55 Jahre',s:'Trachealsekret',k:'Fieber unter Beatmung.',v:'Seit zwölf Tagen auf der Intensivstation beatmet, mehrere Antibiotika-Gaben.',b:'Fieber 38,6 °C, eitriges Trachealsekret, neue Verschattung im Röntgenbild.'}],
+[SM2,{n:'Herr Jung',a:'61 Jahre',s:'Katheterspitze',k:'Fieber nach zentralem Venenkatheter.',v:'Chemotherapie, Port-Katheter seit vier Wochen.',b:'Fieber 38,9 °C, Schüttelfrost, Einstichstelle gerötet.'}],
+[YE,{n:'Hannah',a:'7 Jahre',s:'Stuhl',k:'Bauchschmerzen rechts unten und Durchfall.',v:'Vor einer Woche rohes Schweinemett gegessen.',b:'Fieber 38,3 °C, Druckschmerz im rechten Unterbauch (wie bei Blinddarmentzündung), Durchfall.'}],
+[YE,{n:'Herr Paulsen',a:'34 Jahre',s:'Stuhl',k:'Wässriger Durchfall und Gelenkschmerzen.',v:'Arbeitet im Schlachthof, Durchfall seit sechs Tagen.',b:'Fieber 38,1 °C, Durchfall, Knie geschwollen (reaktive Arthritis).'}],
+[YE,{n:'Herr Dietz',a:'48 Jahre',s:'Blutkultur',k:'Hohes Fieber und Schüttelfrost.',v:'Hämochromatose (Eisenspeicherkrankheit), vor einer Woche Durchfall.',b:'Fieber 40,0 °C, Schüttelfrost, Kreislauf instabil, Verdacht auf Sepsis.'}]].forEach(function(q){PA[q[0]]=(PA[q[0]]||[]).concat([q[1]])});
+Object.assign(GL,{'Struvitsteine':'Harnsteine aus Magnesium-Ammonium-Phosphat. Sie entstehen, wenn Urease-Bildner wie Proteus den Urin alkalisch machen.','ERCP':'Spiegelung der Gallen- und Bauchspeicheldrüsengänge über ein Endoskop, oft mit Eingriff an den Gallenwegen.','Cholangitis':'Entzündung der Gallenwege, oft durch Stau bei Gallensteinen. Sie kann zur Blutvergiftung führen.','Ulcus cruris':'Offenes Geschwür am Unterschenkel, zum Beispiel bei Venenschwäche oder Diabetes. Es heilt schlecht und infiziert sich leicht.','Dekubitus':'Druckgeschwür durch Dauerbelastung einer Hautstelle, vor allem bei bettlägerigen Menschen.','Pseudo-Appendizitis':'Schmerzen im rechten Unterbauch wie bei einer Blinddarmentzündung, aber durch eine Entzündung der Lymphknoten und des Dünndarms (zum Beispiel bei Yersinien).','reaktive Arthritis':'Gelenkentzündung nach einer Darm- oder Harnwegsinfektion, ohne dass Keime im Gelenk selbst sind.','Hämochromatose':'Erbliche Eisenspeicherkrankheit. Das viele Eisen begünstigt Infektionen, zum Beispiel mit Yersinien.','hämorrhagische Kolitis':'Dickdarmentzündung mit blutigem Durchfall. Bei K. oxytoca kann sie nach Antibiotika auftreten.','Port-Katheter':'Unter der Haut liegender Zugang zu einer großen Vene, zum Beispiel für die Chemotherapie.','Prodigiosin':'Roter Farbstoff von Serratia marcescens. Er entsteht vor allem bei Raumtemperatur.'});
+})();
+
 /* ---- Profile, Fallnotizen, Lernkarten ---- */
 function lj(k){try{var o=JSON.parse(localStorage.getItem(k)||'{}');return o&&typeof o==='object'?o:{}}catch(e){return {}}}
 function pfName(){var n='Ich';PR.list.forEach(function(p){if(p.id===PR.cur)n=p.name});return n}
@@ -963,7 +1058,7 @@ function pfClean(v){return String(v==null?'':v).replace(/[\u0000-\u001f<>&"'`]/g
 function pfSwitch(id){if(id===PR.cur||!PR.list.some(function(p){return p.id===id}))return;PR.cur=id;prSave();PSF=id==='p1'?'':'-'+id;SK='kd-stats'+PSF;SRK='kd-sr'+PSF;KNK='kd-notes'+PSF;RK='kd-rec'+PSF;CNK='kd-cn'+PSF;SS=lj(SK);SR=lj(SRK);KN=lj(KNK);CN=cnClean(lj(CNK));RC=recClean(lj(RK));BT0=RC.bt;BS0=RC.bs;RTD=0;RSD=0;st.total=0;st.streak=0;qz.s=0;qz.n=0;DR.cur=null;DR.show=0;pick()}
 function pfAdd(name){name=pfClean(name);if(!name)return 'Bitte einen Namen eingeben.';if(PR.list.length>=8)return 'Es sind höchstens 8 Profile möglich.';if(PR.list.some(function(p){return p.name.toLowerCase()===name.toLowerCase()}))return 'Dieser Name ist schon vergeben.';var m=0;PR.list.forEach(function(p){m=Math.max(m,+p.id.slice(1))});if(m>=999)return 'Keine freie Profil-Nummer.';PR.list.push({id:'p'+(m+1),name:name});prSave();pfSwitch('p'+(m+1));return 'Profil „'+name+'“ angelegt und ausgewählt.'}
 function pfRename(name){name=pfClean(name);if(!name)return 'Bitte einen Namen eingeben.';if(PR.list.some(function(p){return p.id!==PR.cur&&p.name.toLowerCase()===name.toLowerCase()}))return 'Dieser Name ist schon vergeben.';PR.list.forEach(function(p){if(p.id===PR.cur)p.name=name});prSave();return 'Umbenannt.'}
-function pfDel(id){if(id===PR.cur||PR.list.length<2)return;var sf=id==='p1'?'':'-'+id;['kd-stats','kd-sr','kd-notes','kd-rec','kd-cn'].forEach(function(k){try{localStorage.removeItem(k+sf)}catch(e){}});PR.list=PR.list.filter(function(p){return p.id!==id});prSave()}
+function pfDel(id){if(id===PR.cur||PR.list.length<2)return;var sf=id==='p1'?'':'-'+id;['kd-stats','kd-sr','kd-notes','kd-rec','kd-cn','kd-lz','kd-lb'].forEach(function(k){try{localStorage.removeItem(k+sf)}catch(e){}});PR.list=PR.list.filter(function(p){return p.id!==id});prSave()}
 var PFM='',PFD='';
 function profileCard(){var h='<div class="card"><h3>👤 Profile</h3><p class="hint">Mehrere Personen können auf demselben Gerät lernen. Jedes Profil hat einen eigenen Lernstand mit Rang, Abzeichen, Notizen und Wiederholungen. Design und Schriftgröße gelten für alle.</p><div class="pfl">';
 PR.list.forEach(function(p){var on=p.id===PR.cur;h+='<span class="pfi"><button class="go2 pfb'+(on?' on':'')+'" data-pf="'+p.id+'">'+(on?'✓ ':'')+esc(p.name)+'</button>'+(!on?'<button class="go2" data-pfd="'+p.id+'" title="Profil löschen">'+(PFD===p.id?'Wirklich löschen?':'🗑')+'</button>':'')+'</span>'});
@@ -978,7 +1073,7 @@ if(!t.trim()){if(i>-1)L.splice(i,1);if(!L.length)delete CN[n]}else if(i>-1)L[i].
 function cnHtml(b,ro){var L=CN[b.n]||[];if(!L.length)return '';return '<div class="cnl"><p><b>📝 Meine Fallnotizen</b></p>'+L.slice().reverse().map(function(x){return '<div class="cn1"><span class="hint">'+esc(x.d)+' · '+esc(x.p)+'</span><div class="cnt1">'+esc(x.t)+'</div>'+(ro?'':'<button class="go2" data-cnd="'+esc(x.id)+'" data-cb="'+B.indexOf(b)+'">Löschen</button>')+'</div>'}).join('')+'</div>'}
 function noteCard(){return '<div class="card nt"><label for="cnt"><b>📝 Meine Notiz zu diesem Fall</b></label><textarea id="cnt" maxlength="1000" rows="2" placeholder="Was fällt dir auf? Was willst du dir merken?">'+esc(st.note||'')+'</textarea><p class="hint">Wird automatisch beim Keim im Album gespeichert.</p></div>'}
 function prCards(){var pg='',cards=[];
-B.forEach(function(b,ix){var d=D[b.n],k=SB[b.n],rows=FE.map(function(x){return [x[0],x[1](b)]});rows.push(['MacConkey',b.l.replace(/ \(.*\)/,'')]);if(gpk(b)){rows.push(['Lancefield',b.lf||'keine Gruppe'])}
+B.forEach(function(b,ix){var d=D[b.n],k=SB[b.n],rows=FE.map(function(x){return [x[0],x[1](b)]});if(gpk(b)){rows.push(['Lancefield',b.lf||'keine Gruppe'])}
 var col=colPlate(b).replace(/(id="|url\(#)a([a-z]{2})/g,'$1a'+ix+'_$2'),tb='<table>'+rows.map(function(r){return '<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>'}).join('')+'</table>';
 cards.push('<div class="prc"><div class="prl"><div class="prh" style="background:'+(b.gc===V?'#6d3fb8':'#d23d78')+'"><i>'+esc(b.n)+'</i></div><div class="prg">'+gram(b)+'</div><div class="prcol">'+col+'</div>'+tb+'</div><div class="prr"><p class="prs">'+esc(b.g)+'</p><p><b>Merksatz:</b> '+esc(b.tip)+'</p><p><b>Kolonie:</b> '+esc(b.h)+'. '+esc(b.cd)+'</p><p><b>Mikroskop:</b> '+esc(d.m)+'</p><p><b>Auf anderen Medien:</b> '+esc(d.c)+'</p><p><b>Abgrenzung:</b> '+esc(AB[b.n])+'</p><p><b>Klinik:</b> '+esc(d.i)+'</p><p><b>Schnellster Weg:</b> '+esc(pathOf(b.n))+'</p><p><b>Infektion:</b> '+esc(k.w)+'</p><p class="prn2"><b>Eigene Notizen:</b></p><div class="prln"></div><div class="prln"></div><div class="prln"></div></div></div>')});
 for(var i=0;i<cards.length;i+=2)pg+='<div class="prpg">'+cards[i]+(cards[i+1]||'')+'</div>';return pg}
@@ -1238,6 +1333,256 @@ if(b=t.closest('[data-lb]')){d=lbLoad();var k=b.dataset.lb;
  LBX.chk=1;LBX.det=null;msg=tot?'Richtig: <b>'+ok+'</b> von '+tot+' ausgefüllten Zellen.':'Noch nichts ausgefüllt.';
  var miss=B.length*7-tot;if(tot&&miss)msg+=' Noch offen: '+miss+'.';if(pts)msg+=' ⭐ +'+pts+' Punkte';if(tot&&ok===tot&&!miss)msg+=' 🎉 Das ganze Blatt stimmt!';
  msg+='<br><span class="hint">Grün = richtig, rot = falsch, ✓ bei orange = Wert ist laut Skript variabel. Tippe auf eine Zelle für die Erklärung.</span>';LBX.msg=msg;lbRender()}});
+
+/* ===== Köhlern interaktiv (nach Arbeitsblatt, 6 Schritte + Zusatz Aperturblende) ===== */
+var KH=null,KHT=['Kondensor hoch, Blenden offen','Scharf stellen','Leuchtfeldblende schließen','Kondensor absenken','Zentrieren','Blende öffnen','Zusatz: Aperturblende'],
+KHL=['Kondensor auf den oberen Anschlag, Leuchtfeldblende und Aperturblende ganz öffnen.','Präparat mit dem Fokussiertrieb scharf stellen. Danach nicht mehr am Fokus drehen.','Leuchtfeldblende schließen, bis sie als helles Vieleck im Sehfeld zu sehen ist.','Kondensor absenken, bis der Rand der Leuchtfeldblende maximal scharf ist (kein Farbsaum mehr).','Das Bild der Leuchtfeldblende mit den beiden Zentrierschrauben in die Mitte des Sehfelds schieben.','Leuchtfeldblende so weit öffnen, bis ihr Rand gerade hinter dem Sehfeldrand verschwindet.','Aperturblende auf etwa zwei Drittel bis drei Viertel öffnen: mehr Kontrast, aber noch hell genug. Zu weit offen wirkt das Bild blass und blendet, zu eng wird es dunkel und die Auflösung sinkt.'];
+function khRnd(a,b){return a+Math.random()*(b-a)}
+function khNew(){var a=Math.random()*6.2832,m=khRnd(14,30),fo=Math.round(khRnd(30,70)),f0;do{f0=Math.round(khRnd(5,95))}while(Math.abs(f0-fo)<18);
+KH={h:Math.round(khRnd(20,60)),hOpt:Math.round(khRnd(42,70)),f:f0,fOpt:fo,fd:Math.round(khRnd(35,70)),ap:Math.round(khRnd(35,70)),sx:0,sy:0,ox:m*Math.cos(a),oy:m*Math.sin(a),L:[0,0,0,0,0,0,0],help:0,tip:0,msg:''}}
+function khG(){var k=KH,rf=10+1.3*k.fd,tx=k.ox+k.sx,ty=k.oy-k.sy,d=Math.hypot(tx,ty),rc=rf/Math.cos(Math.PI/8);return {rf:rf,tx:tx,ty:ty,d:d,rc:rc,ec:Math.abs(k.h-k.hOpt),ef:Math.abs(k.f-k.fOpt),vis:rc+d<=95}}
+function khOk(){var k=KH,g=khG();return [k.h>=95&&k.fd>=95&&k.ap>=95,g.ef<=3,g.vis,g.vis&&g.ec<=4,g.vis&&g.d<=4,g.rf-g.d>=99&&g.rf<=114&&g.d<=4&&g.ec<=4&&g.ef<=3,k.ap>=60&&k.ap<=80]}
+function khStep(){var k=KH,ok=khOk(),i,g,pts,up;
+for(i=0;i<7;i++){if(!k.L[i]&&(i===0||k.L[i-1])&&ok[i]){k.L[i]=1;
+ if(i===5||i===6){if(k.help){k.msg='Lösung angezeigt: dafür gibt es keine Punkte.'}else{g=tkAward(i===5?'kh_f1':'kh_f2',i===5?8:4);pts=g%1000;up=Math.floor(g/1000)-1;
+  if(i===5)k.msg='🎉 Richtig eingestellt!'+(pts?' ⭐ +'+pts+' Punkte':' (Punkte gab es früher schon.)');else k.msg+=(pts?' ⭐ Zusatz +'+pts+' Punkte':'');
+  if(up>-1)k.msg+=' ⬆️ Neuer Rang: '+RANKS[up][1]+'!'}}}}}
+function khSee(){var k=KH,g=khG(),a=[],dw=[];
+a.push(g.ef<=3?'Das Präparat ist scharf.':'Das Präparat ist unscharf.');
+if(g.vis){if(g.ty<-4)dw.push('oben');if(g.ty>4)dw.push('unten');if(g.tx<-4)dw.push('links');if(g.tx>4)dw.push('rechts');
+ a.push('Im Sehfeld liegt eine helle Blende mit '+(g.ec<=4?'scharfem Rand':'unscharfem Rand und Farbsaum')+', '+(dw.length?'sie sitzt zu weit '+dw.join(' ')+'.':'sie liegt mittig.'))}
+else if(g.rf-g.d>=100){a.push(g.rf<=114?'Das Sehfeld ist gleichmäßig hell, ein Blendenrand ist nicht mehr zu sehen.':'Das Sehfeld ist komplett hell, aber Streulicht macht das Bild blass.')}
+else a.push('Der Rand der Leuchtfeldblende schneidet durch das Sehfeld, ein Teil bleibt dunkel.');
+a.push(k.ap>85?'Sehr hell, kaum Kontrast.':k.ap<45?'Dunkel, die Auflösung sinkt.':'Kontrast und Helligkeit sind ordentlich.');
+return a.join(' ')}
+var khSpec=(function(){var s=7,r=function(){s=(s+0x6D2B79F5)|0;var t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296},h='<rect x="0" y="0" width="320" height="320" fill="#f6e3ea"/>',i,j,x,y,n,a;
+for(i=0;i<9;i++){a=r()*6.28;n=20+r()*100;x=160+Math.cos(a)*n;y=160+Math.sin(a)*n;for(j=0;j<7;j++)h+='<circle cx="'+(x+(r()-.5)*26).toFixed(1)+'" cy="'+(y+(r()-.5)*26).toFixed(1)+'" r="'+(4.5+r()*2).toFixed(1)+'" fill="#5b2a9a" stroke="#43207a" stroke-width=".8"/>'}
+for(i=0;i<22;i++){x=40+r()*240;y=40+r()*240;h+='<rect x="'+(x-9).toFixed(1)+'" y="'+(y-3).toFixed(1)+'" width="18" height="6.5" rx="3" fill="#d9487a" stroke="#a82d58" stroke-width=".8" transform="rotate('+Math.round(r()*180)+' '+x.toFixed(1)+' '+y.toFixed(1)+')"/>'}
+return h})();
+function khInner(){if(!KH)khNew();var k=KH,h='<h3>🔭 Köhlern interaktiv</h3><p class="hint">Stelle die Köhlersche Beleuchtung selbst ein: Drehe an den Reglern und beobachte das Sehfeld. Arbeite die sechs Schritte der Reihe nach ab, die Liste hakt sie ab, sobald das Bild stimmt.</p>',
+ sl=function(key,lab,sub,lo,hi,mn,mx){return '<div class="khr"><label for="kh_'+key+'">'+lab+(sub?' <small>'+sub+'</small>':'')+'</label><div class="khrow"><span class="khe">'+lo+'</span><input type="range" id="kh_'+key+'" data-kh="'+key+'" min="'+mn+'" max="'+mx+'" step="1" value="'+Math.round(k[key])+'"><span class="khe">'+hi+'</span></div></div>'};
+h+='<div class="khg"><div><svg id="khs" viewBox="0 0 320 320" class="khsv" role="img" aria-label="Sicht ins Mikroskop mit Leuchtfeldblende"><defs><clipPath id="khc"><circle cx="160" cy="160" r="140"/></clipPath>'
++'<filter id="khfe" filterUnits="userSpaceOnUse" x="-120" y="-120" width="560" height="560"><feGaussianBlur id="khbe" stdDeviation="0.3"/></filter>'
++'<filter id="khfs" filterUnits="userSpaceOnUse" x="-120" y="-120" width="560" height="560"><feGaussianBlur id="khbs" stdDeviation="0.3"/></filter>'
++'<mask id="khm" maskUnits="userSpaceOnUse" x="-120" y="-120" width="560" height="560"><rect x="-120" y="-120" width="560" height="560" fill="#fff"/><polygon id="khp" fill="#000" filter="url(#khfe)" points="0,0 1,0 1,1"/></mask></defs>'
++'<rect width="320" height="320" fill="#000"/><g clip-path="url(#khc)"><g id="khsp" filter="url(#khfs)">'+khSpec+'</g><rect id="khhz" width="320" height="320" fill="#fff" opacity="0"/><rect id="khdk" width="320" height="320" fill="#000" opacity="0"/>'
++'<rect width="320" height="320" fill="#030303" mask="url(#khm)"/><g filter="url(#khfe)" fill="none" stroke-width="2.6"><polygon id="khh1" stroke="#3b82f6" opacity="0" points="0,0 1,0 1,1"/><polygon id="khh2" stroke="#f59e0b" opacity="0" points="0,0 1,0 1,1"/></g>'
++'<path d="M160 148v24M148 160h24" stroke="#888" stroke-width="1" opacity=".55"/></g><path fill="#1b1f24" fill-rule="evenodd" d="M0 0H320V320H0Z M160 20a140 140 0 1 0 .001 0Z"/><circle cx="160" cy="160" r="140" fill="none" stroke="#4b525c" stroke-width="2"/></svg>'
++'<div id="khsee" class="tkx" aria-live="polite"></div></div><div>'
++sl('h','Kondensorhöhe','(Kondensortrieb)','unten','oben',0,100)+sl('f','Fokus','(Fokussiertrieb)','Tisch↑','Tisch↓',0,100)+sl('fd','Leuchtfeldblende','','zu','offen',0,100)
++sl('sx','Zentrierschraube 1','(links/rechts)','←','→',-50,50)+sl('sy','Zentrierschraube 2','(oben/unten)','↓','↑',-50,50)+sl('ap','Aperturblende','(Kondensorblende)','zu','offen',0,100)
++'<ol class="khl" id="khl">'+KHT.map(function(t,i){return '<li id="khl'+i+'"><span class="khi">○</span><span>'+(i+1)+'. '+t+'</span></li>'}).join('')+'</ol>'
++'<div id="khtip" class="tkx" hidden></div><div id="khok" class="tkfb" hidden></div>'
++'<div class="szb"><button data-khb="t">💡 Tipp</button><button data-khb="s">👁 Lösung</button><button data-khb="n">🔄 Neue Aufgabe</button></div></div></div>';
+return h}
+function khCard(){return '<div class="card" id="kh">'+khInner()+'</div>'}
+function khUpd(){var k=KH,g,s=1.4,px,py,rc,e,i,cur=-1,hz,dk,dl,op,p=function(r){var q=[],j,a;for(j=0;j<8;j++){a=Math.PI/8+j*Math.PI/4;q.push((px+r*Math.cos(a)).toFixed(1)+','+(py+r*Math.sin(a)).toFixed(1))}return q.join(' ')};
+if(!k||!$('#khs'))return;g=khG();px=160+g.tx*s;py=160+g.ty*s;rc=g.rc*s;
+$('#khp').setAttribute('points',p(rc));$('#khbe').setAttribute('stdDeviation',Math.max(.3,g.ec*.16).toFixed(2));
+$('#khbs').setAttribute('stdDeviation',(Math.max(.2,g.ef*.22)+(k.ap<45?(45-k.ap)/45*2.2:0)).toFixed(2));
+hz=Math.max(0,(k.ap-85)/15*.5)+Math.max(0,Math.min(.35,(g.rf-114)/26*.35));$('#khhz').setAttribute('opacity',Math.min(.75,hz).toFixed(2));
+dk=k.ap<45?(45-k.ap)/45*.55:0;$('#khdk').setAttribute('opacity',dk.toFixed(2));
+dl=Math.min(7,g.ec*.18)*s;op=Math.min(.85,Math.max(0,(g.ec-3)*.045));
+$('#khh1').setAttribute('points',p(rc+dl));$('#khh1').setAttribute('opacity',op.toFixed(2));$('#khh2').setAttribute('points',p(Math.max(1,rc-dl)));$('#khh2').setAttribute('opacity',op.toFixed(2));
+for(i=0;i<7;i++){e=$('#khl'+i);if(!e)continue;if(!k.L[i]&&cur<0&&(i<6||k.L[5]))cur=i}
+for(i=0;i<7;i++){e=$('#khl'+i);if(!e)continue;e.className=k.L[i]?'done':(i===cur?'cur':'');e.firstChild.textContent=k.L[i]?'✓':(i===cur?'➜':'○')}
+e=$('#khtip');if(e){if(k.tip&&cur>-1){e.hidden=false;e.innerHTML='<b>Schritt '+(cur+1)+': '+KHT[cur]+'</b><br>'+KHL[cur]}else e.hidden=true}
+e=$('#khok');if(e){if(k.L[5]){e.hidden=false;e.innerHTML=k.msg+(k.L[6]?'':'<br><span class="hint">Zusatz: Stelle noch die Aperturblende ein (Schritt 7).</span>')+'<br><span class="hint">Neue Aufgabe: andere Lage und Schärfe, zum Wiederholen.</span>'}else e.hidden=true}
+e=$('#khsee');if(e)e.innerHTML='<b>Was siehst du?</b> '+khSee()}
+function khRender(){var c=$('#kh');if(c){c.innerHTML=khInner();khUpd()}}
+document.addEventListener('input',function(e){var t=e.target;if(!t.dataset||t.dataset.kh===undefined||!KH)return;KH[t.dataset.kh]=+t.value;khStep();khUpd()});
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-khb]'),k;if(!b||!KH)return;k=b.dataset.khb;
+if(k==='t'){KH.tip=KH.tip?0:1;khUpd()}
+else if(k==='s'){KH.help=1;KH.h=KH.hOpt;KH.f=KH.fOpt;KH.fd=74;KH.sx=-KH.ox;KH.sy=KH.oy;KH.ap=70;KH.L=[1,1,1,1,1,1,1];KH.msg='Lösung angezeigt: dafür gibt es keine Punkte. Probiere gleich eine neue Aufgabe!';khRender()}
+else if(k==='n'){khNew();khRender()}});
+
+/* ===== Erweiterung 14: Kligler auswerten, API-Zahlenprofil, Lernziel-Check, Übersicht, Nährböden, Kokken-Baum, Quizfragen ===== */
+APD['Citrobacter freundii']=['+--','-++','---','--+','+-+','+-+','-+-'];
+APD['Proteus vulgaris']=['---','--+','+++','-++','---','-+-','---'];
+APD['Klebsiella oxytoca']=['+-+','-+-','+-+','+-+','+++','+++','++-'];
+APD['Serratia marcescens']=['+-+','++-','---','+++','+-+','-+-','---'];
+APD['Yersinia enterocolitica']=['+--','+--','+--','--+','+-+','-+-','---'];
+
+/* --- Entscheidungsbäume (Skript: Fahrplan Lehrlabor und Lehrbuch) --- */
+(function(){
+var koag=TR[0].c[0][1];
+TR[0]={t:'Gram-positive Kokken: Wachstum mit Sauerstoff?',c:[
+['aerob oder fakultativ anaerob',{t:'Katalase-Test',c:[
+['Katalase + (Bläschen)',{t:'Glucose-Fermentation',c:[['Glucose wird vergoren (Staphylokokken)',koag],['Glucose wird nicht vergoren','Micrococcus luteus (strikt aerob, gelbe Kolonien)']]}],
+['Katalase − (keine Bläschen)',{t:'Streptokokken: Hämolyse-Verhalten',c:[
+['α-Hämolyse',{t:'Optochin-Test',c:[['Optochin sensibel (Hof > 13 mm)','Streptococcus pneumoniae'],['Optochin resistent',{t:'Äskulin-Spaltung und 6,5 % NaCl',c:[['Äskulin + und Wachstum in 6,5 % NaCl','Enterococcus faecium (Gruppe D)'],['Äskulin − und kein Wachstum in 6,5 % NaCl','Streptococcus viridans (vergrünende Streptokokken)']]}]]}],
+['β-Hämolyse',{t:'Bacitracin-Test',c:[['Bacitracin sensibel','Streptococcus pyogenes (Gruppe A)'],['Bacitracin resistent',{t:'CAMP-Test',c:[['CAMP positiv','Streptococcus agalactiae (Gruppe B)'],['CAMP negativ','Streptococcus dysgalactiae (Gruppe C) und andere Streptokokken']]}]]}],
+['γ (keine Hämolyse)',{t:'Galle-Äskulin und 6,5 % NaCl',c:[['Galle-Äskulin + und 6,5 % NaCl +','Enterococcus faecalis (Gruppe D)'],['beides −','andere γ-Streptokokken']]}]]}]]}],
+['strikt anaerob (wächst nur ohne Sauerstoff)','Peptokokken und Peptostreptokokken (anaerobe Kokken)']]};
+TR[1]={t:'Gram-negative Stäbchen: Oxidase-Test',c:[['Oxidase +','Pseudomonas aeruginosa'],['Oxidase −',{t:'MacConkey (Laktose)',c:[
+['Laktose +',{t:'Indol',c:[
+['Indol +',{t:'Beweglichkeit',c:[['beweglich','Escherichia coli'],['unbeweglich','Klebsiella oxytoca']]}],
+['Indol −',{t:'Beweglichkeit',c:[['unbeweglich','Klebsiella pneumoniae'],['beweglich',{t:'H₂S im Kligler-Agar',c:[['H₂S −','Enterobacter cloacae'],['H₂S +','Citrobacter freundii']]}]]}]]}],
+['Laktose −',{t:'Urease',c:[
+['Urease +',{t:'H₂S im Kligler-Agar',c:[['H₂S +',{t:'Indol',c:[['Indol −','Proteus mirabilis'],['Indol +','Proteus vulgaris']]}],['H₂S −','Yersinia enterocolitica']]}],
+['Urease −',{t:'H₂S im Kligler-Agar',c:[['H₂S + (beweglich)','Salmonella enterica'],['H₂S −',{t:'Beweglichkeit',c:[['unbeweglich','Shigella sonnei'],['beweglich (Pigment bei Raumtemperatur rot)','Serratia marcescens']]}]]}]]}]]}]]};
+tr.p=[];tr.i=0;
+TLX['Micrococcus luteus (strikt aerob, gelbe Kolonien)']='Gehört nicht zu den Keimen im Spiel. Staphylokokken vergären Glucose auch ohne Sauerstoff, Micrococcus luteus dagegen nicht: Er ist strikt aerob und bildet gelbe Kolonien.';
+TLX['Peptokokken und Peptostreptokokken (anaerobe Kokken)']='Strikt anaerobe Kokken wachsen nur ohne Sauerstoff (Anaerobier-Kultur). Sie gehören nicht zu den Keimen im Spiel.';
+TLX['Enterococcus faecium (Gruppe D)']='Nicht im Spiel. Laut Skript steht E. faecium (Lancefield-Gruppe D) bei den Optochin-resistenten α-Hämolysierern: Äskulin + und Wachstum bei 6,5 % NaCl.';
+TLX['Streptococcus viridans (vergrünende Streptokokken)']='Sammelgruppe der vergrünenden Streptokokken ohne Lancefield-Gruppe. Optochin-resistent, Äskulin und 6,5 % NaCl negativ.';
+TLX['Streptococcus dysgalactiae (Gruppe C) und andere Streptokokken']='Laut Skript Gruppe C. Im Skript steht „disagalactiae“, richtig geschrieben ist Streptococcus dysgalactiae. Die Gruppe wird mit dem Lancefield-Latex bestätigt.';
+TLX['andere γ-Streptokokken']='Nicht im Spiel. Mit Lancefield-Latex und weiteren Tests einordnen.';
+TLX['andere Streptokokken']='Nicht im Spiel. Mit Lancefield-Latex einordnen.';
+TLX['MRSA']='Methicillin-resistenter S. aureus: im Cefoxitin-Test kein Hemmhof. Ersatztest für Oxacillin.';
+TLX['Staphylococcus saprophyticus']='Koagulase-negativ und Novobiocin-resistent. Typischer Erreger von Harnwegsinfekten bei jungen Frauen.';
+renderTree();
+FE.push(['MacConkey',function(b){return b.l==='kein Wachstum'?'kein Wachstum':b.l.indexOf('Laktose +')===0?'Laktose +':'Laktose −'}]);
+})();
+
+/* --- Hilfen --- */
+function awMsg(qid,pts){var g=tkAward(qid,pts),pt=g%1000,up=Math.floor(g/1000)-1;return (pt?'+'+pt+' Punkte':'(schon früher gelöst, keine Punkte)')+(up>-1?' ⬆️ Neuer Rang: '+RANKS[up][1]+'!':'')}
+function tqN(p){return Object.keys(RC.tq).filter(function(k){return k.indexOf(p)===0}).length}
+
+/* --- Kligler-Röhrchen auswerten (Kligler-Eisen-Harnstoff) --- */
+var KIP=[{id:1,n:'Escherichia coli',v:[1,1,1,0,0]},{id:2,n:'Citrobacter freundii',v:[1,1,1,1,0]},{id:3,n:'Salmonella enterica',v:[1,0,1,1,0]},{id:4,n:'Shigella sonnei',v:[1,0,0,0,0]},{id:5,n:'Proteus mirabilis oder vulgaris',v:[1,0,1,1,1]},{id:6,n:'Yersinia enterocolitica',v:[1,0,0,0,1]},{id:7,n:'Klebsiella pneumoniae oder oxytoca',v:[1,2,1,0,1]},{id:8,n:'Pseudomonas aeruginosa',v:[0,0,0,0,0]}],
+KIR=[['glu','Glukose','Hochschicht (Stich) gelb = +'],['lac','Laktose','Schräge gelb = +'],['gas','Gas','Blasen oder Risse'],['h2s','H₂S','Schwärzung im Stichkanal'],['ure','Urease','pink = +']],
+KI=null;
+function kiNew(){var ids=[0,1,2,3,4,5,6,7].sort(function(){return Math.random()-.5}).slice(0,5);KI={t:ids.map(function(i){return {p:i,sl:Math.random()<.5?1:0,done:0,help:0}}),sel:0,a:{},g:'',fb:''}}
+function kiSvg(t,i){var p=KIP[t.p],Y='#e8c52e',R='#d9462b',K='#e2559c',u=p.v[4],sc=u?K:(p.v[1]===1||(p.v[1]===2&&t.sl)?Y:R),bc=u?K:(p.v[0]?Y:R),id='kk'+i;
+return '<svg viewBox="0 0 60 120" aria-hidden="true"><defs><clipPath id="'+id+'"><path d="'+TP+'"/></clipPath></defs><g clip-path="url(#'+id+')"><rect x="10" y="4" width="40" height="52" fill="'+sc+'"/><rect x="10" y="56" width="40" height="70" fill="'+bc+'"/>'+(p.v[3]?'<ellipse cx="30" cy="90" rx="14" ry="16" fill="#111" opacity=".92"/>':'')+(p.v[2]?'<circle cx="19" cy="72" r="3.5" fill="#fff" opacity=".9"/><circle cx="36" cy="82" r="2.6" fill="#fff" opacity=".9"/><circle cx="40" cy="66" r="3" fill="#fff" opacity=".9"/><path d="M12 60l10 3m16 18l9-2" stroke="#fff" stroke-width="1.6" opacity=".85"/>':'')+'</g><path d="'+TP+'" fill="none" stroke="currentColor" stroke-width="2"/></svg>'}
+function kiSol(p){return KIR.map(function(r,k){var v=p.v[k];return r[1]+' '+(v===2?'labil (+ oder −)':v?'+':'−')}).join(', ')}
+function kiEval(){var t=KI.t[KI.sel],p=KIP[t.p],ok=1,h='',ure=p.v[4];
+KIR.forEach(function(r,k){var v=p.v[k],a=KI.a[r[0]],good,fz=(k<2&&ure)||(k===1&&v===2);good=fz?(a===0||a===1):a===v;if(a===undefined)good=false;if(!good)ok=0;h+='<li>'+r[1]+': '+(good?'✓':'✗')+(fz&&k<2?' <span class="hint">('+(ure?'bei Urease + überdeckt Pink die Farbe, beide Eintragungen gelten':'labil: beide Eintragungen gelten')+')</span>':'')+'</li>'});
+var gOk=+KI.g===p.id;if(!gOk)ok=0;h+='<li>Möglicher Erreger: '+(KI.g===''?'nicht gewählt ✗':(gOk?'✓':'✗'))+'</li>';
+if(ok){t.done=1;KI.fb='<b>✅ Richtig!</b> '+(t.help?'(mit Lösung, keine Punkte)':awMsg('ki_s'+p.id,3));if(!t.help&&tqN('ki_s')>=8&&!RC.tq.ki_f1)KI.fb+='<br>Alle 8 Muster gelöst: '+awMsg('ki_f1',10);
+var n=-1;KI.t.forEach(function(x,j){if(n<0&&!x.done)n=j});if(n>-1){KI.sel=n;KI.a={};KI.g=''}else KI.fb+='<br>Alle fünf Röhrchen dieser Aufgabe sind gelöst. Starte eine neue Aufgabe.'}
+else KI.fb='<b>Noch nicht ganz.</b><ul class="kil">'+h+'</ul><span class="hint">Tipp: gelb = Säure (Zucker abgebaut), rot = alkalisch, schwarz = H₂S, Blasen oder Risse = Gas, pink = Urease.</span>'}
+function kiInner(){if(!KI)kiNew();var t=KI.t[KI.sel],p=KIP[t.p],h='<h3>🧪 Kligler-Röhrchen auswerten</h3><p class="hint">Fünf Röhrchen mit Kligler-Eisen-Harnstoff-Agar. Tippe ein Röhrchen an, lies Farbe, Gas und Schwärzung ab und wähle den passenden Erreger. Pro neuem Muster gibt es Punkte ('+tqN('ki_s')+' von 8 gelöst).</p><div class="kit">';
+KI.t.forEach(function(x,i){h+='<button type="button" class="'+(i===KI.sel?'on ':'')+(x.done?'ok':'')+'" data-kit="'+i+'" aria-label="Röhrchen '+'ABCDE'.charAt(i)+(x.done?' (gelöst)':'')+'">'+kiSvg(x,i)+'<b>'+'ABCDE'.charAt(i)+(x.done?' ✓':'')+'</b></button>'});
+h+='</div><p><b>Röhrchen '+'ABCDE'.charAt(KI.sel)+'</b></p>';
+KIR.forEach(function(r){var a=KI.a[r[0]];h+='<div class="kir"><b>'+r[1]+' <small class="hint">'+r[2]+'</small></b><button type="button" class="tkc'+(a===1?' on':'')+'" data-kia="'+r[0]+'" data-v="1">+</button><button type="button" class="tkc'+(a===0?' on':'')+'" data-kia="'+r[0]+'" data-v="0">−</button></div>'});
+h+='<div class="kir"><b>Möglicher Erreger</b><select data-kig aria-label="Möglicher Erreger"><option value="">bitte wählen</option>'+KIP.map(function(q){return '<option value="'+q.id+'"'+(String(KI.g)===String(q.id)?' selected':'')+'>'+q.n+'</option>'}).join('')+'</select></div>';
+h+='<div class="szb"><button data-kib="c">✔ Auswerten</button><button data-kib="s">👁 Lösung</button><button data-kib="n">🔄 Neue Aufgabe</button></div>';
+h+='<div id="kifb" class="tkfb"'+(KI.fb?'':' hidden')+'>'+KI.fb+'</div>';
+h+='<details class="tkd"><summary>Farben und Regeln</summary><p class="hint"><span class="kichip" style="background:#e8c52e"></span> gelb = Säure (Zucker abgebaut) · <span class="kichip" style="background:#d9462b"></span> rot = alkalisch · <span class="kichip" style="background:#111"></span> schwarz = Eisensulfid (H₂S), nur in der Hochschicht · weiße Blasen oder Risse = Gas · <span class="kichip" style="background:#e2559c"></span> pink = Urease (Harnstoff gespalten). Schräge gelb und Hochschicht gelb: Glukose und Laktose vergoren. Schräge rot und Hochschicht gelb: nur Glukose. Beide rot: kein Zucker vergoren (Nonfermenter). Bei starker Urease färbt Pink das Röhrchen ganz um, dann lassen sich Glukose und Laktose nicht sicher ablesen.</p></details>';
+return h}
+function kiCard(){return '<div class="card" id="kic">'+kiInner()+'</div>'}
+function kiRender(){var c=$('#kic');if(c)c.innerHTML=kiInner()}
+document.addEventListener('click',function(e){var t=e.target,b;if(!t.closest||!t.closest('#kic')||!KI)return;
+if(b=t.closest('[data-kit]')){KI.sel=+b.dataset.kit;KI.a={};KI.g='';KI.fb='';kiRender();return}
+if(b=t.closest('[data-kia]')){KI.a[b.dataset.kia]=+b.dataset.v;kiRender();return}
+if(b=t.closest('[data-kib]')){var k=b.dataset.kib;
+if(k==='c'){kiEval()}
+else if(k==='s'){var x=KI.t[KI.sel],p=KIP[x.p];x.help=1;KI.fb='<b>Lösung: '+p.n+'</b><br>'+kiSol(p)+'<br><span class="hint">Dafür gibt es keine Punkte. Probiere die anderen Röhrchen selbst.</span>'}
+else if(k==='n'){kiNew()}
+kiRender()}});
+document.addEventListener('change',function(e){var t=e.target;if(t&&t.matches&&t.matches('[data-kig]')&&KI){KI.g=t.value}});
+
+/* --- API 20 E: Zahlenprofil üben --- */
+var AZL=Object.keys(APD),AZ=null,AGN=['ONPG','ADH','LDC','ODC','CIT','H₂S','URE','TDA','IND','VP','GEL','GLU','MAN','INO','SOR','RHA','SAC','MEL','AMY','ARA','OX'];
+function azDig(g){return(g[0]==='+'?1:0)+(g[1]==='+'?2:0)+(g[2]==='+'?4:0)}
+function azNew(m){var k,o;m=m===undefined?(AZ?AZ.m:1):m;k=Math.floor(Math.random()*AZL.length);if(AZ&&AZL.length>1&&k===AZ.k)k=(k+1)%AZL.length;
+AZ={m:m,k:k,a:['','','','','','',''],bad:[],fb:'',help:0,done:0,o:[]};
+if(m===2){var oth=AZL.filter(function(n,i){return i!==k}).sort(function(){return Math.random()-.5}).slice(0,3);AZ.o=oth.concat(AZL[k]).sort(function(){return Math.random()-.5})}}
+function azRows(n,show){var h='';APD[n].forEach(function(g,i){var s='';for(var j=0;j<3;j++){var v=[1,2,4][j];s+='<span class="azc'+(g[j]==='+'?' p':'')+'">'+AGN[i*3+j]+' '+(g[j]==='+'?'+':'−')+' <small>'+(g[j]==='+'?'= '+v:'= 0')+'</small></span>'}
+h+='<div class="azr"><b class="azg">'+(i+1)+'</b>'+s+(show?'<span class="azd">→ <b>'+azDig(g)+'</b></span>':'')+'</div>'});return h}
+function azInner(){if(!AZ)azNew(1);var n=AZL[AZ.k],h='<h3>🔢 API 20 E: Profilnummer üben</h3><p class="hint">Je drei Reaktionen bilden eine Gruppe mit den Werten 1, 2 und 4. Positive Werte zählst du zusammen, negative zählen 0. Aus 7 Gruppen entsteht die siebenstellige Profilnummer. Oxidase ist der 21. Test und steht als dritte Reaktion in der letzten Gruppe.</p>';
+h+='<div class="tkm"><button class="tkc'+(AZ.m===1?' on':'')+'" data-azm="1">🔢 Nummer bilden</button><button class="tkc'+(AZ.m===2?' on':'')+'" data-azm="2">🔍 Keim finden</button></div>';
+h+='<p class="hint">Gelöst: '+tqN('az_s')+' von '+AZL.length+' (Nummer) und '+tqN('az_f')+' von '+AZL.length+' (Keim).</p>';
+if(AZ.m===1){h+='<p><b>Keim: <i>'+n+'</i></b></p>';
+APD[n].forEach(function(g,i){var s='';for(var j=0;j<3;j++)s+='<span class="azc'+(g[j]==='+'?' p':'')+'">'+AGN[i*3+j]+' '+(g[j]==='+'?'+':'−')+' <small>('+[1,2,4][j]+')</small></span>';
+h+='<div class="azr'+(AZ.bad.indexOf(i)>-1?' bad':'')+'"><b class="azg">'+(i+1)+'</b>'+s+'<select data-aza="'+i+'" aria-label="Ziffer Gruppe '+(i+1)+'"><option value="">?</option>'+[0,1,2,3,4,5,6,7].map(function(d){return '<option'+(String(AZ.a[i])===String(d)?' selected':'')+'>'+d+'</option>'}).join('')+'</select></div>'});
+h+='<div class="szb"><button data-azb="c">✔ Prüfen</button><button data-azb="s">👁 Lösung</button><button data-azb="n">🔄 Anderer Keim</button></div>'}
+else{h+='<p>Welcher Keim hat dieses Profil?</p><div class="azn" id="azn">'+apiProf({n:n})+'</div><div class="opts">';
+AZ.o.forEach(function(x,i){h+='<button class="o nq" data-azo="'+i+'"'+(AZ.done||AZ.bad.indexOf(x)>-1?' disabled':'')+'><i>'+x+'</i></button>'});
+h+='</div><div class="szb"><button data-azb="s">👁 Lösung</button><button data-azb="n">🔄 Neue Aufgabe</button></div>'}
+h+='<div class="tkfb"'+(AZ.fb?'':' hidden')+' id="azfb">'+AZ.fb+'</div>';
+h+='<details class="tkd"><summary>Stämme sind nicht immer gleich (Variabilität)</summary><p class="hint">Innerhalb einer Art zeigen nicht alle Stämme dieselben Reaktionen. Die Datenbank des Herstellers rechnet damit. Beispiel Enterobacter cloacae:</p>'
++'<div class="vrow">Glucose (GLU) <b>99 %</b> positiv<div class="vbar"><i style="width:99%"></i></div></div><div class="vrow">Urease (URE) <b>10 %</b> positiv<div class="vbar"><i style="width:10%"></i></div></div>'
++'<p class="hint"><b>Vorteile:</b> viele Reaktionen in einem Ansatz, standardisiert, Vergleich mit einer Datenbank. <b>Grenzen:</b> es braucht eine Reinkultur, die Farbumschläge sind teils schwer zu beurteilen und bei unklarer Zuordnung sind Zusatztests nötig.</p></details>';
+return h}
+function azCard(){return '<div class="card" id="azc">'+azInner()+'</div>'}
+function azRender(){var c=$('#azc');if(c)c.innerHTML=azInner()}
+document.addEventListener('click',function(e){var t=e.target,b;if(!t.closest||!t.closest('#azc'))return;if(!AZ)azNew(1);
+if(b=t.closest('[data-azm]')){azNew(+b.dataset.azm);azRender();return}
+if(b=t.closest('[data-azb]')){var k=b.dataset.azb,n=AZL[AZ.k],i;
+if(k==='n'){azNew();}
+else if(k==='s'){AZ.help=1;if(AZ.m===1){AZ.a=APD[n].map(azDig);AZ.bad=[];AZ.fb='<b>Lösung: '+apiProf({n:n})+'</b><br>'+azRows(n,1)+'<span class="hint">Dafür gibt es keine Punkte.</span>'}else{AZ.done=1;AZ.fb='<b>'+n+'</b> hat das Profil '+apiProf({n:n})+'.<br>'+azRows(n,1)+'<span class="hint">Dafür gibt es keine Punkte.</span>'}}
+else if(k==='c'){AZ.bad=[];for(i=0;i<7;i++)if(String(AZ.a[i])!==String(azDig(APD[n][i])))AZ.bad.push(i);
+if(!AZ.bad.length){AZ.fb='<b>✅ Richtig: '+apiProf({n:n})+'</b> '+(AZ.help?'(mit Lösung, keine Punkte)':awMsg('az_s'+(AZ.k+1),3))+'<br>'+azRows(n,1)}
+else AZ.fb='<b>Noch nicht ganz.</b> '+(AZ.bad.length===1?'Eine Gruppe stimmt nicht':AZ.bad.length+' Gruppen stimmen nicht')+' (rot markiert). Zähle nur die positiven Werte zusammen: 1 + 2 + 4 ergibt höchstens 7.'}
+azRender();return}
+if(b=t.closest('[data-azo]')){if(AZ.done)return;var x=AZ.o[+b.dataset.azo];
+if(x===AZL[AZ.k]){AZ.done=1;AZ.fb='<b>✅ Richtig: <i>'+x+'</i></b> '+(AZ.help?'':awMsg('az_f'+(AZ.k+1),3))+'<br>'+azRows(x,1)}
+else{AZ.bad.push(x);AZ.fb='Nicht ganz. Vergleiche die Ziffern mit den typischen Profilen im Reiter Nachschlagen.'}
+azRender()}});
+document.addEventListener('change',function(e){var t=e.target;if(t&&t.dataset&&t.dataset.aza!==undefined&&AZ){AZ.a[+t.dataset.aza]=t.value}});
+
+/* --- Übersicht der Enterobakterien nach dem Skript --- */
+var EBT=[['Escherichia coli','+','+','+','−','+','−','fakultativ'],['Citrobacter freundii','+','+','+','+','−','−','fakultativ'],['Salmonella enterica (Enteritidis)','+','−','+','+','−','−','obligat'],['Shigella sonnei','+','−','−','−','−','−','obligat'],['Proteus mirabilis','+','−','+','+','−','+','fakultativ'],['Proteus vulgaris','+','−','+','+','+','+','fakultativ'],['Klebsiella pneumoniae','+','labil','+','−','−','+','fakultativ*'],['Klebsiella oxytoca','+','labil','+','−','+','+','fakultativ*'],['Enterobacter cloacae','+','labil','+','−','−','labil','fakultativ*'],['Serratia marcescens','+','labil','−','−','−','−','fakultativ*'],['Yersinia enterocolitica','+','−','−','−','−','+','obligat'],['Yersinia pestis (nur Tabelle)','+','−','−','−','−','−','obligat']];
+function ebCard(){var h='<div class="card" id="ebc"><h3>Enterobakterien im Überblick (nach dem Skript)</h3><p class="hint">Glukose (GLU), Laktose (LAC), Gas, H₂S, Indol (IND) und Urease (URE) im Kligler-Agar und in den Zusatztests. „labil“ heißt: das Ergebnis schwankt von Stamm zu Stamm.</p><div class="wrap"><table class="lbtab"><tr><th>Keim</th><th>GLU</th><th>LAC</th><th>Gas</th><th>H₂S</th><th>IND</th><th>URE</th><th>pathogen</th></tr>';
+EBT.forEach(function(r){h+='<tr><td><i>'+r[0]+'</i></td>'+r.slice(1).map(function(c){return '<td'+(c==='labil'?' class="lab"':'')+'>'+c+'</td>'}).join('')+'</tr>'});
+return h+'</table></div><p class="hint">* Im Skript-Überblick nicht ausdrücklich genannt, nach Lehrbuch ergänzt. Yersinia pestis (Pest, Risikogruppe 3) steht nur in der Tabelle und kommt im Spiel nicht vor.</p><p><b>Merkhilfen:</b></p><ul class="hint"><li>E. coli: Laktose + und Indol +.</li><li>Salmonella: meist H₂S + und Urease −.</li><li>Proteus: H₂S + und Urease +.</li><li>Klebsiella: Laktose häufig labil und Urease +.</li><li>Enterobakterien allgemein: gramnegative Stäbchen, fakultativ anaerob, Oxidase −, Glukose-Vergärer, gallensalzresistent.</li></ul>'
++'<p class="hint">Laktose + sieht auf MacConkey rosa und auf CLED gelb aus, Laktose − auf MacConkey farblos und auf CLED blaugrün.</p></div>'}
+function nbCard(){return '<div class="card" id="nbc"><h3>Nährböden für Kokken</h3><div class="wrap"><table class="lbtab"><tr><th>Nährboden</th><th>Besonderheit</th><th>Auswertung</th></tr>'
++'<tr><td><b>Columbia-Blutagar</b></td><td>Universalnährboden mit Schafblut</td><td>Hämolyse: α = grüner Hof, β = klarer Hof, γ = kein Hof</td></tr>'
++'<tr><td><b>CNA-Agar</b></td><td>Columbia-Agar mit Colistin und Nalidixinsäure: hemmt Gramnegative</td><td>Wächst: grampositive Kokken, so bleibt die Platte „sauber“</td></tr>'
++'<tr><td><b>CHROMagar MRSA</b></td><td>Chromogener Agar, hemmt die meisten Gramnegativen und Hefen</td><td>Mauve (malvenfarbene) Kolonien = MRSA. Andere Grampositive eher blau, blaugrün oder naturfarben</td></tr>'
++'<tr><td><b>Mannit-Kochsalz-Agar</b></td><td>Viel Kochsalz wirkt selektiv, Mannit und Indikator</td><td>Gelber Hof = Mannit vergoren, typisch für S. aureus</td></tr></table></div>'
++'<p class="hint">Katalase: ein Tropfen 3 %iges H₂O₂ auf die Kolonie, Bläschen = positiv. Plasmakoagulase: das Plasma gerinnt = S. aureus. Micrococcus luteus ist strikt aerob und vergärt Glukose nicht.</p></div>'}
+
+/* --- Lernziel-Check --- */
+var LZG=[
+{t:'Enterobakterien und Kligler',p:'e',g:[['Ich kann die Merkmale der Enterobakterien nennen: gramnegative Stäbchen, fakultativ anaerob, Oxidase −, Glukose-Vergärer, gallensalzresistent.','eb'],['Ich kann Laktose + und − auf MacConkey (rosa/farblos) und CLED (gelb/blaugrün) unterscheiden.','eb'],['Ich kann die Farben im Kligler-Röhrchen lesen: gelb = Säure, rot = alkalisch.','ki'],['Ich weiß, dass sich H₂S als Schwärzung nur in der Hochschicht zeigt, und warum.','ki'],['Ich erkenne Gas an Blasen oder Rissen im Agar.','ki'],['Ich kann Urease im Kligler-Eisen-Harnstoff-Agar (pink) auswerten und weiß, dass Pink Gelb überdecken kann.','ki'],['Ich kann Indol (roter Ring) auswerten.','ki'],['Ich erkenne im SIM-Agar Beweglichkeit (diffuse Trübung).','ki'],['Ich kann E. coli, Citrobacter und Salmonella anhand von Laktose, Gas, H₂S und Indol unterscheiden.','ki'],['Ich erkenne Proteus an H₂S + und Urease +.','eb'],['Ich kann fakultativ und obligat pathogene Enterobakterien einordnen (Shigella, Salmonella, Yersinia).','eb'],['Ich kann aus Kligler, Indol und Urease einen möglichen Erreger ableiten.','tree']]},
+{t:'API 20 E',p:'a',g:[['Ich weiß, wofür man den API 20 E einsetzt (Identifizierung von Enterobakterien) und dass dafür eine Reinkultur nötig ist.','az'],['Ich kenne den Ablauf: Suspension herstellen, Kammern beimpfen, 18 bis 24 h bei 36 °C bebrüten, Reagenzien zugeben, ablesen.','az'],['Ich kann die 20 Kammern ihren Reaktionen zuordnen (ONPG bis ARA).','az'],['Ich weiß, dass die Oxidase der 21. Test ist und separat gemacht wird.','az'],['Ich kann Farbumschläge als + oder − ablesen.','az'],['Ich weiß, dass negative Reaktionen 0 zählen.','az'],['Ich kann die Reaktionen in Dreiergruppen mit den Werten 1, 2 und 4 addieren.','az'],['Ich kann eine siebenstellige Profilnummer bilden.','az'],['Ich kann ein Profil mit dem Profilindex oder der Datenbank vergleichen.','az'],['Ich weiß, dass Reaktionen innerhalb einer Art variieren (z. B. E. cloacae GLU 99 %, URE 10 %).','az'],['Ich kenne Vorteile und Grenzen des Systems.','az'],['Ich weiß, wann Zusatztests nötig sind.','az']]},
+{t:'Staphylokokken und Streptokokken',p:'k',g:[['Ich kann Haufen (Staphylokokken) und Ketten (Streptokokken) im Gram-Präparat unterscheiden.','tree'],['Ich kann die Katalase mit 3 % H₂O₂ durchführen und ablesen.','nb'],['Ich kann α-, β- und γ-Hämolyse auf Blutagar beurteilen.','nb'],['Ich weiß, was die Plasmakoagulase zeigt und wofür sie gilt.','tree'],['Ich kann S. saprophyticus und S. epidermidis mit Novobiocin trennen.','tree'],['Ich kann β-Streptokokken mit Bacitracin und CAMP einordnen (Gruppe A, B, C).','tree'],['Ich kenne bei α-Streptokokken Optochin, Äskulin und 6,5 % NaCl (Pneumokokken, Enterokokken).','tree'],['Ich kann die Lancefield-Gruppen A, B, C und D den Keimen zuordnen.','tree'],['Ich kenne Columbia-, CNA-, Mannit-Kochsalz-Agar und CHROMagar MRSA.','nb'],['Ich kann Micrococcus luteus von Staphylokokken abgrenzen.','tree']]}];
+function lzGet(){var o={},r={};try{o=JSON.parse(localStorage.getItem('kd-lz'+PSF)||'{}')||{}}catch(e){}Object.keys(o).forEach(function(k){if(/^[eak]\d{1,2}$/.test(k)&&(o[k]===1||o[k]===2))r[k]=o[k]});return r}
+function lzPut(k,v){var o=lzGet();if(v)o[k]=v;else delete o[k];try{localStorage.setItem('kd-lz'+PSF,JSON.stringify(o))}catch(e){}}
+function lzInner(){var o=lzGet(),h='<h3>🎯 Lernziel-Check</h3><p class="hint">Schätze dich selbst ein. So siehst du, was noch fehlt. Die Einschätzung bleibt in diesem Browser und gehört zu deinem Profil. Mit dem Pfeil springst du zur passenden Übung.</p>',tot=0,sure=0;
+LZG.forEach(function(gr){var s=0,p=0;gr.g.forEach(function(x,i){var v=o[gr.p+(i+1)]||0;if(v===2)s++;if(v===1)p++});tot+=gr.g.length;sure+=s;
+h+='<details class="lzg"'+(gr.p==='e'?' open':'')+'><summary><b>'+gr.t+'</b> <span class="hint">'+s+' von '+gr.g.length+' sicher'+(p?', '+p+' teilweise':'')+'</span></summary><div class="bar"><i style="width:'+Math.round(100*s/gr.g.length)+'%"></i></div>';
+gr.g.forEach(function(x,i){var k=gr.p+(i+1),v=o[k]||0;h+='<div class="lzr"><span class="lzt">'+esc(x[0])+'</span><span class="lzb"><button type="button" class="tkc'+(v===2?' on':'')+'" data-lzk="'+k+'" data-lzv="2">✅ Kann ich</button><button type="button" class="tkc'+(v===1?' on':'')+'" data-lzk="'+k+'" data-lzv="1">🟡 Teilweise</button><button type="button" class="tkc'+(v===0?' on':'')+'" data-lzk="'+k+'" data-lzv="0">⚪ Noch nicht</button><button type="button" class="tkc" data-lzgo="'+x[1]+'" aria-label="Zur Übung">➜</button></span></div>'});
+h+='</details>'});
+return h.replace('</p>','</p><p><b>'+sure+' von '+tot+' Zielen sicher.</b></p>')}
+function lzCard(){return '<div class="card" id="lzc">'+lzInner()+'</div>'}
+function lzGo(t){if(t==='tree'){$('#tb').click();return}var m={az:['tech','azc'],ki:['tech','kic'],eb:['ref','ebc'],nb:['ref','nbc']}[t];if(!m)return;LT=m[0];try{localStorage.setItem('kd-lt',LT)}catch(x){}learn();var e=document.getElementById(m[1]);if(e)e.scrollIntoView({block:'start'})}
+document.addEventListener('click',function(e){var t=e.target,b;if(!t.closest)return;
+if(b=t.closest('[data-lzk]')){var o=lzGet();var open=[].map.call(document.querySelectorAll('#lzc details.lzg'),function(d){return d.open});lzPut(b.dataset.lzk,+b.dataset.lzv);var c=$('#lzc');if(c){c.innerHTML=lzInner();[].forEach.call(c.querySelectorAll('details.lzg'),function(d,i){d.open=!!open[i]})}return}
+if(b=t.closest('[data-lzgo]'))lzGo(b.dataset.lzgo)});
+
+/* --- Quizfragen (eigene Formulierung nach den Aufgabenblättern) --- */
+[{q:'Wofür wird der API 20 E eingesetzt?',a:'Zur Identifizierung von Enterobakterien',w:['Zur Bestimmung der Hämolyse','Zum Nachweis von Antikörpern','Zur Resistenztestung gegen Antibiotika']},
+{q:'Wie viele Reaktionskammern hat der API 20 E und welcher Test kommt dazu?',a:'20 Kammern, dazu Oxidase als 21. Test',w:['10 Kammern, dazu Katalase','20 Kammern ohne weiteren Test','30 Kammern, dazu Koagulase']},
+{q:'Wie wird aus den Ergebnissen des API 20 E die Profilnummer gebildet?',a:'Je drei Reaktionen mit den Werten 1, 2 und 4, positive Werte werden addiert',w:['Alle positiven Reaktionen werden einfach gezählt','Jede Reaktion bekommt eine eigene Ziffer','Nur die Zuckerreaktionen werden addiert']},
+{q:'In einer Dreiergruppe des API 20 E sind die erste und die dritte Reaktion positiv, die zweite negativ. Welche Ziffer entsteht?',a:'5 (1 + 4)',w:['3 (1 + 2)','6 (2 + 4)','7 (1 + 2 + 4)']},
+{q:'Wie zählt eine negative Reaktion beim API 20 E?',a:'Als 0',w:['Als 1','Als −1','Sie wird übersprungen']},
+{q:'Wie lange wird der API 20 E bebrütet?',a:'18 bis 24 Stunden bei 36 °C',w:['2 Stunden bei 25 °C','48 bis 72 Stunden bei 30 °C','10 Minuten bei Raumtemperatur']},
+{q:'Warum braucht der API 20 E eine Reinkultur?',a:'Eine Mischkultur würde die Reaktionen verfälschen',w:['Weil sonst der Streifen nicht passt','Weil nur Reinkulturen Gas bilden','Weil die Oxidase sonst nicht funktioniert']},
+{q:'In der API-Datenbank ist Urease bei E. cloacae nur zu 10 % positiv. Was bedeutet das?',a:'Das Merkmal ist variabel, nur etwa jeder zehnte Stamm ist positiv',w:['Der Test ist zu 10 % fehlerhaft','Die Probe war zu 10 % verdünnt','E. cloacae ist immer Urease-positiv']},
+{q:'Welche Grenze hat der API 20 E?',a:'Farbumschläge sind teils schwer zu beurteilen, manchmal sind Zusatztests nötig',w:['Er erkennt nur grampositive Keime','Er braucht kein Ablesen der Farben','Er liefert immer ein eindeutiges Ergebnis']},
+{q:'Was zeigt eine gelbe Schräge im Kligler-Agar?',a:'Laktose wurde unter Säurebildung abgebaut',w:['Der Keim bildet H₂S','Der Agar ist alkalisch geworden','Der Keim bildet Gas']},
+{q:'Welche Farbe zeigt der Indikator Phenolrot im Kligler-Agar bei Säure?',a:'Gelb',w:['Rot','Schwarz','Blau']},
+{q:'Wo im Kligler-Röhrchen siehst du die Schwärzung durch H₂S?',a:'In der Hochschicht (Stichkanal), wo wenig Sauerstoff ist',w:['Nur auf der Schräge','Am Rand des Röhrchens','Nur im Deckel']},
+{q:'Woran erkennst du Gasbildung im Kligler-Röhrchen?',a:'Blasen oder Risse im Agar',w:['Eine schwarze Zone','Einen roten Ring','Eine pinke Schräge']},
+{q:'Schräge rot, Hochschicht gelb im Kligler-Agar. Was bedeutet das?',a:'Nur Glukose wurde vergoren, Laktose nicht',w:['Laktose und Glukose wurden vergoren','Es wurde kein Zucker vergoren','Der Keim bildet nur H₂S']},
+{q:'Wie sieht ein positiver Urease-Nachweis im Kligler-Eisen-Harnstoff-Agar aus?',a:'Pink; starke Urease kann Gelb überdecken',w:['Schwarz in der Hochschicht','Gelb in der ganzen Röhre','Blasen im Agar']},
+{q:'Wie sieht ein positiver Indol-Test nach Zugabe von Kovacs-Reagenz aus?',a:'Roter Ring',w:['Blauer Ring','Schwarze Zone','Gelbe Trübung']},
+{q:'Was zeigt eine diffuse Trübung um den Stich im SIM-Agar?',a:'Der Keim ist beweglich',w:['Der Keim bildet H₂S','Der Keim ist Indol-positiv','Der Keim ist Urease-positiv']},
+{q:'Welche Merkmale haben alle Enterobakterien gemeinsam?',a:'Gramnegative Stäbchen, fakultativ anaerob, Oxidase −, Glukose-Vergärer',w:['Grampositive Kokken, Katalase −','Gramnegative Stäbchen, strikt aerob, Oxidase +','Sporenbildende Stäbchen, Katalase +']},
+{q:'Wie sehen Laktose-positive Kolonien auf MacConkey-Agar und CLED aus?',a:'MacConkey rosa, CLED gelb',w:['MacConkey farblos, CLED blaugrün','MacConkey schwarz, CLED rot','MacConkey gelb, CLED rosa']},
+{q:'Welcher Keim ist Laktose + und Indol +?',a:'Escherichia coli',w:['Salmonella enterica','Shigella sonnei','Proteus mirabilis']},
+{q:'Welche Kombination ist typisch für Proteus?',a:'H₂S + und Urease +',w:['H₂S − und Urease −','Laktose + und Indol +','Oxidase + und Gas −']},
+{q:'Glukose +, Laktose −, Gas +, H₂S +, Urease −. Welcher Keim passt?',a:'Salmonella enterica',w:['Escherichia coli','Shigella sonnei','Proteus mirabilis']},
+{q:'Glukose +, Laktose +, Gas +, H₂S +, Indol −, Urease −. Welcher Keim passt?',a:'Citrobacter freundii',w:['Escherichia coli','Salmonella enterica','Shigella sonnei']},
+{q:'Welcher dieser Keime ist ein obligat pathogener Enterobakterien-Erreger?',a:'Shigella sonnei',w:['Escherichia coli','Proteus mirabilis','Enterobacter cloacae']},
+{q:'Welcher Enterobakterien-Keim bildet bei Raumtemperatur ein rotes Pigment?',a:'Serratia marcescens',w:['Proteus vulgaris','Citrobacter freundii','Shigella sonnei']},
+{q:'Welcher Enterobakterien-Keim wächst noch bei 4 °C (Kälteanreicherung)?',a:'Yersinia enterocolitica',w:['Escherichia coli','Klebsiella oxytoca','Salmonella enterica']},
+{q:'Wodurch unterscheidet sich Klebsiella oxytoca von Klebsiella pneumoniae?',a:'Indol: K. oxytoca ist positiv, K. pneumoniae negativ',w:['Beweglichkeit: K. oxytoca ist beweglich','Oxidase: K. oxytoca ist positiv','Gasbildung: K. oxytoca bildet kein Gas']},
+{q:'Was unterscheidet Staphylokokken von Micrococcus luteus?',a:'Staphylokokken vergären Glukose, Micrococcus luteus ist strikt aerob und vergärt nicht',w:['Micrococcus luteus ist Katalase-negativ','Staphylokokken sind gramnegativ','Micrococcus luteus bildet Koagulase']},
+{q:'Wofür dient 3 %iges Wasserstoffperoxid im Labor?',a:'Für den Katalase-Test, Bläschen bedeuten positiv',w:['Für den Oxidase-Test','Für die Gram-Färbung','Für den CAMP-Test']},
+{q:'Was zeigt ein gelber Hof auf Mannit-Kochsalz-Agar?',a:'Mannit wurde vergoren, typisch für S. aureus',w:['Die Kolonie ist Koagulase-negativ','Der Keim ist ein Streptokokkus','Es ist Optochin-empfindlich']},
+{q:'Welche Farbe haben MRSA-Kolonien auf CHROMagar MRSA?',a:'Mauve (malvenfarben)',w:['Blau','Farblos','Gelb']},
+{q:'Wofür ist CNA-Agar (mit Colistin und Nalidixinsäure) gut?',a:'Er hemmt Gramnegative und fördert grampositive Kokken',w:['Er hemmt Grampositive','Er zeigt nur Laktose-Fermenter','Er dient dem Nachweis von Gas']},
+{q:'α-hämolysierend, Optochin-resistent, Äskulin + und Wachstum in 6,5 % NaCl. Welcher Keim?',a:'Enterococcus faecium (Gruppe D)',w:['Streptococcus pneumoniae','Streptococcus agalactiae','Staphylococcus aureus']},
+{q:'β-hämolysierend, Bacitracin-resistent, CAMP-negativ. Welche Gruppe ist wahrscheinlich?',a:'Gruppe C (z. B. Streptococcus dysgalactiae)',w:['Gruppe A (S. pyogenes)','Gruppe B (S. agalactiae)','Gruppe D (Enterokokken)']}].forEach(function(q){QS.push(q)});
+
+/* --- Verdrahtung: Kligler und API in den Techniken, Lernziele in Mein Stand, Übersicht in Nachschlagen --- */
 
 learn();pick();
 </script>
