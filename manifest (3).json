@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Labor-Detektiv",
+  "short_name": "Labor-Detektiv",
+  "description": "Lernspiel für die MTL-Ausbildung: Mikrobiologie und Klinische Chemie",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e6f0ed",
+  "theme_color": "#0f766e",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
